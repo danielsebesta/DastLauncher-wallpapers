@@ -11,9 +11,19 @@ interface Props {
 
 const { locale, strings } = Astro.props;
 const { apps, time, date, letters } = homeScreen(locale, strings);
+const digits = time
+  .filter(({ type }) => type !== 'dayPeriod')
+  .map(({ value }) => value)
+  .join('')
+  .trim();
 ---
 
 <div class="home" aria-hidden="true">
+  <p class="status">
+    <span>{digits}</span>
+    <Icon name="wifi" />
+    <Icon name="battery" />
+  </p>
   <p class="clock">
     {
       time.map(({ type, value }) =>
@@ -40,6 +50,7 @@ const { apps, time, date, letters } = homeScreen(locale, strings);
     <li><Icon name="settings" /></li>
   </ul>
   <span class="action"><Icon name="search" /></span>
+  <span class="handle"></span>
 </div>
 
 <style>
@@ -57,6 +68,27 @@ const { apps, time, date, letters } = homeScreen(locale, strings);
     forced-color-adjust: none;
     user-select: none;
     pointer-events: none;
+  }
+
+  .status {
+    position: absolute;
+    inset-block-start: calc(16 * var(--dp));
+    inset-inline: calc(30 * var(--dp));
+    display: flex;
+    align-items: center;
+    gap: calc(4 * var(--dp));
+    font-size: calc(14 * var(--dp));
+    font-weight: 500;
+    line-height: calc(20 * var(--dp));
+  }
+
+  .status span {
+    margin-inline-end: auto;
+  }
+
+  .status :global(.icon) {
+    inline-size: calc(16 * var(--dp));
+    block-size: calc(16 * var(--dp));
   }
 
   .clock,
@@ -105,8 +137,8 @@ const { apps, time, date, letters } = homeScreen(locale, strings);
     inline-size: calc(40 * var(--dp));
     block-size: calc(40 * var(--dp));
     border-radius: 50%;
-    background: var(--md-primary-fixed-dim);
-    color: var(--md-on-primary-fixed);
+    background: var(--md-on-primary-fixed-variant);
+    color: var(--md-primary-fixed);
   }
 
   .app :global(.icon) {
@@ -122,14 +154,14 @@ const { apps, time, date, letters } = homeScreen(locale, strings);
 
   .rail {
     position: absolute;
-    inset-block-start: 35.3%;
+    inset-block-start: 36.5%;
     inset-inline-end: 0;
     display: flex;
     flex-direction: column;
     justify-content: space-between;
     inline-size: calc(48 * var(--dp));
-    block-size: 49.8%;
-    font-size: calc(14 * var(--dp));
+    block-size: 51.2%;
+    font-size: calc(15 * var(--dp));
     font-weight: 500;
     line-height: 1;
     text-align: center;
@@ -143,13 +175,17 @@ const { apps, time, date, letters } = homeScreen(locale, strings);
   }
 
   .rail :global(.icon) {
-    inline-size: calc(15 * var(--dp));
-    block-size: calc(15 * var(--dp));
+    inline-size: calc(20 * var(--dp));
+    block-size: calc(20 * var(--dp));
+  }
+
+  .rail :global(.icon-star) {
+    color: var(--md-primary-fixed-dim);
   }
 
   .action {
     position: absolute;
-    inset-block-start: 86.9%;
+    inset-block-start: 89.5%;
     inset-inline-end: calc(20 * var(--dp));
     display: grid;
     place-items: center;
@@ -163,5 +199,15 @@ const { apps, time, date, letters } = homeScreen(locale, strings);
   .action :global(.icon) {
     inline-size: calc(24 * var(--dp));
     block-size: calc(24 * var(--dp));
+  }
+
+  .handle {
+    position: absolute;
+    inset-block-end: calc(8 * var(--dp));
+    inset-inline: 35%;
+    block-size: calc(4 * var(--dp));
+    border-radius: calc(2 * var(--dp));
+    background: currentcolor;
+    opacity: 0.86;
   }
 </style>

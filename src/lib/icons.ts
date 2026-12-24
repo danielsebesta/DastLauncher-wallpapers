@@ -21,6 +21,9 @@ export const ICONS = {
   maps: '<path d="M12 20.5c4-4.3 6-7.7 6-10.3a6 6 0 0 0-12 0c0 2.6 2 6 6 10.3Z"/><circle cx="12" cy="10.2" r="2"/>',
   homeScreen:
     '<rect x="6" y="3" width="12" height="18" rx="2.5"/><path d="M10 8h4M10 12h4M10 16h4"/>',
+  wifi: '<path fill="currentColor" stroke="none" d="M12 20 2 8.6a14.4 14.4 0 0 1 20 0Z"/>',
+  battery:
+    '<path fill="currentColor" stroke="none" d="M10 2.5h4v2h1.5a1.5 1.5 0 0 1 1.5 1.5v14a1.5 1.5 0 0 1-1.5 1.5h-7A1.5 1.5 0 0 1 7 20V6a1.5 1.5 0 0 1 1.5-1.5H10Z"/>',
   picture:
     '<rect x="4" y="4" width="16" height="16" rx="2.5"/><path d="m5 17.5 4.5-5 3.5 3.5 2-2 4 4M15 8.8v.01"/>',
 } as const;

@@ -20,7 +20,7 @@ const { locale, strings, wallpaper } = Astro.props;
     alt={strings.named('detail.alt', nameIn(locale, wallpaper))}
     width={720}
     widths={[320, 480, 640, 720, 960]}
-    sizes="(min-width: 720px) min(342px, 40vw, 45vh - 50px), min(306px, 100vw - 32px, 45vh - 106px)"
+    sizes="(min-width: 720px) min(342px, 40vw, 45vh - 50px), min(306px, 100vw - 32px, 45vh - 92px)"
     formats={['avif']}
     fallbackFormat="webp"
     quality={65}
@@ -32,14 +32,14 @@ const { locale, strings, wallpaper } = Astro.props;
 
 <style>
   .screen {
-    --chrome: 236px;
+    --chrome: 204px;
     --widest: 306px;
 
     position: relative;
     inline-size: clamp(162px, (100svh - var(--chrome)) * 0.45, var(--widest));
     max-inline-size: 100%;
     aspect-ratio: 9 / 20;
-    border-radius: 28px;
+    border-radius: 9% / 4.05%;
     overflow: hidden;
     container-type: inline-size;
     view-transition-name: wallpaper;

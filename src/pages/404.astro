@@ -13,7 +13,7 @@ import { LOCALES } from '../lib/locales.mjs';
   <main>
     <img src={file('icon.svg')} alt="" width="48" height="48" />
     <h1>Page not found</h1>
-    <a href={pageLink(LOCALES[0]!)}>All wallpapers</a>
+    <a class="state" href={pageLink(LOCALES[0]!)}>All wallpapers</a>
   </main>
 </Document>
 
@@ -36,6 +36,11 @@ import { LOCALES } from '../lib/locales.mjs';
     display: flex;
     align-items: center;
     min-block-size: var(--target);
+    padding: 8px 24px;
+    border-radius: 24px;
+    background: var(--md-secondary-container);
+    color: var(--md-on-secondary-container);
     font: var(--label-large);
+    text-decoration: none;
   }
 </style>

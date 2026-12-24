@@ -1,4 +1,4 @@
-const tileOf = (url) => document.querySelector(`.grid a[href="${new URL(url).pathname}"] img`);
+const tileOf = (url) => document.querySelector(`.grid a[href="${new URL(url).pathname}"]`);
 
 const shareTile = async (transition, url, phase) => {
   transition?.ready.catch(() => {});

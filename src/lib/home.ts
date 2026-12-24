@@ -2,7 +2,7 @@ import type { IconName } from './icons';
 import type { Locale } from './locale';
 import type { Translator } from './strings';
 
-const SHOWN_AT = new Date(Date.UTC(2026, 4, 12, 9, 41));
+const SHOWN_AT = new Date(Date.UTC(2026, 4, 12, 10, 8));
 
 const LETTERS: Record<string, string> = {
   Latn: 'ABCDFGKMNPSTVWY',

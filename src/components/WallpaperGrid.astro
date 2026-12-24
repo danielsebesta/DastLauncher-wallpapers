@@ -17,7 +17,7 @@ const FIRST_SCREEN = 4;
   {
     wallpapers.map((wallpaper, index) => (
       <li data-color={wallpaper.color}>
-        <a class="tile state" href={pageLink(locale, wallpaper.slug)} style={`background:${wallpaper.seed}`}>
+        <a class="tile state" href={pageLink(locale, wallpaper.slug)} style={`--seed:${wallpaper.seed}`}>
           <Picture
             src={wallpaper.image}
             alt={nameIn(locale, wallpaper)}
@@ -47,6 +47,33 @@ const FIRST_SCREEN = 4;
     display: block;
     border-radius: 20px;
     color: #fff;
+    isolation: isolate;
+  }
+
+  .tile::before {
+    content: '';
+    position: absolute;
+    inset: 1px;
+    z-index: -1;
+    border-radius: 19px;
+    background: var(--seed);
+  }
+
+  .tile:hover:not(:active)::after {
+    opacity: 0;
+  }
+
+  :global(main:has(input:focus)) li {
+    transition:
+      opacity var(--spring-default-effects-duration) var(--spring-default-effects),
+      scale var(--spring-standard-default-spatial-duration) var(--spring-standard-default-spatial);
+  }
+
+  @starting-style {
+    :global(main:has(input:focus)) li {
+      opacity: 0;
+      scale: 0.96;
+    }
   }
 
   .tile,
