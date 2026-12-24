@@ -1,0 +1,17 @@
+export const LOCALES = [
+  { path: 'en', lang: 'en', dir: 'ltr', name: 'English' },
+  { path: 'cs', lang: 'cs', dir: 'ltr', name: 'Čeština' },
+  { path: 'sk', lang: 'sk', dir: 'ltr', name: 'Slovenčina' },
+  { path: 'de', lang: 'de', dir: 'ltr', name: 'Deutsch' },
+  { path: 'es', lang: 'es', dir: 'ltr', name: 'Español' },
+  { path: 'fr', lang: 'fr', dir: 'ltr', name: 'Français' },
+  { path: 'hu', lang: 'hu', dir: 'ltr', name: 'Magyar' },
+  { path: 'it', lang: 'it', dir: 'ltr', name: 'Italiano' },
+  { path: 'nl', lang: 'nl', dir: 'ltr', name: 'Nederlands' },
+  { path: 'pl', lang: 'pl', dir: 'ltr', name: 'Polski' },
+  { path: 'pt-br', lang: 'pt-BR', dir: 'ltr', name: 'Português (Brasil)' },
+  { path: 'tr', lang: 'tr', dir: 'ltr', name: 'Türkçe' },
+  { path: 'uk', lang: 'uk', dir: 'ltr', name: 'Українська' },
+  { path: 'ar', lang: 'ar', dir: 'rtl', name: 'العربية' },
+  { path: 'he', lang: 'he', dir: 'rtl', name: 'עברית' },
+];

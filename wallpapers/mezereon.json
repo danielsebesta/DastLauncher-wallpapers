@@ -1,0 +1,21 @@
+{
+  "name": {
+    "en": "Mezereon",
+    "ar": "مازريون",
+    "cs": "Lýkovec",
+    "de": "Seidelbast",
+    "es": "Mezereón",
+    "fr": "Bois-joli",
+    "he": "דפנה מזריאון",
+    "hu": "Farkasboroszlán",
+    "it": "Fior di stecco",
+    "nl": "Peperboompje",
+    "pl": "Wawrzynek wilczełyko",
+    "pt-BR": "Mezereão",
+    "sk": "Lykovec",
+    "tr": "Mezeryon",
+    "uk": "Вовче лико"
+  },
+  "color": "pink",
+  "seed": "#823634"
+}

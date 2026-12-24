@@ -1,0 +1,21 @@
+{
+  "name": {
+    "en": "Sunflower",
+    "ar": "عباد الشمس",
+    "cs": "Slunečnice",
+    "de": "Sonnenblume",
+    "es": "Girasol",
+    "fr": "Tournesol",
+    "he": "חמנית",
+    "hu": "Napraforgó",
+    "it": "Girasole",
+    "nl": "Zonnebloem",
+    "pl": "Słonecznik",
+    "pt-BR": "Girassol",
+    "sk": "Slnečnica",
+    "tr": "Ayçiçeği",
+    "uk": "Соняшник"
+  },
+  "color": "orange",
+  "seed": "#8e4515"
+}

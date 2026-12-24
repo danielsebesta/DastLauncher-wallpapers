@@ -1,0 +1,30 @@
+{
+  "name": "dastlauncher-wallpapers",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Gallery of the official wallpapers for DastLauncher",
+  "license": "Apache-2.0",
+  "type": "module",
+  "engines": {
+    "node": ">=24"
+  },
+  "scripts": {
+    "dev": "astro dev",
+    "build": "astro build",
+    "preview": "astro preview",
+    "types": "astro check",
+    "add": "node scripts/add-wallpaper.mjs",
+    "test": "node scripts/check-content.mjs && astro check && astro build && node scripts/check-dist.mjs"
+  },
+  "dependencies": {
+    "@astrojs/sitemap": "3.7.8",
+    "@material/material-color-utilities": "0.4.0",
+    "astro": "7.5.3",
+    "sharp": "0.35.6"
+  },
+  "devDependencies": {
+    "@astrojs/check": "0.9.12",
+    "@types/node": "24.19.5",
+    "typescript": "6.0.3"
+  }
+}

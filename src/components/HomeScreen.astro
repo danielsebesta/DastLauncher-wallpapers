@@ -1,0 +1,167 @@
+---
+import Icon from './Icon.astro';
+import { homeScreen } from '../lib/home';
+import type { Locale } from '../lib/locale';
+import type { Translator } from '../lib/strings';
+
+interface Props {
+  locale: Locale;
+  strings: Translator;
+}
+
+const { locale, strings } = Astro.props;
+const { apps, time, date, letters } = homeScreen(locale, strings);
+---
+
+<div class="home" aria-hidden="true">
+  <p class="clock">
+    {
+      time.map(({ type, value }) =>
+        type === 'dayPeriod' ? <span class="period">{value}</span> : <Fragment>{value}</Fragment>,
+      )
+    }
+  </p>
+  <p class="date">{date}</p>
+  <ul class="apps">
+    {
+      apps.map(({ icon, name }) => (
+        <li>
+          <span class="app">
+            <Icon name={icon} />
+          </span>
+          <span class="name">{name}</span>
+        </li>
+      ))
+    }
+  </ul>
+  <ul class="rail">
+    <li><Icon name="star" /></li>
+    {letters.map((letter) => <li>{letter}</li>)}
+    <li><Icon name="settings" /></li>
+  </ul>
+  <span class="action"><Icon name="search" /></span>
+</div>
+
+<style>
+  .home {
+    --dp: calc(100cqi / 411);
+
+    position: absolute;
+    inset: 0;
+    background:
+      linear-gradient(rgb(0 0 0 / 0.32), transparent) top / 100% calc(77 * var(--dp)) no-repeat,
+      rgb(0 0 0 / 0.25);
+    color: #fff;
+    font-family: var(--font-text);
+    text-shadow: 0 calc(1 * var(--dp)) calc(4 * var(--dp)) rgb(0 0 0 / 0.48);
+    forced-color-adjust: none;
+    user-select: none;
+    pointer-events: none;
+  }
+
+  .clock,
+  .date,
+  .apps {
+    position: absolute;
+    inset-inline: calc(24 * var(--dp)) calc(48 * var(--dp));
+  }
+
+  .clock {
+    inset-block-start: calc(93 * var(--dp));
+    font: 800 calc(36 * var(--dp)) / calc(48 * var(--dp)) var(--font-clock);
+    font-variant-numeric: tabular-nums;
+    white-space: nowrap;
+  }
+
+  .period {
+    font-size: calc(18 * var(--dp));
+  }
+
+  .date {
+    inset-block-start: calc(149 * var(--dp));
+    font-size: calc(15 * var(--dp));
+    line-height: calc(22 * var(--dp));
+    opacity: 0.86;
+  }
+
+  .apps {
+    inset-block-start: calc(195 * var(--dp));
+  }
+
+  .apps li {
+    display: flex;
+    align-items: center;
+    gap: calc(16 * var(--dp));
+    block-size: calc(56 * var(--dp));
+    font-size: calc(15 * var(--dp));
+    font-weight: 500;
+    line-height: calc(22 * var(--dp));
+  }
+
+  .app {
+    display: grid;
+    place-items: center;
+    flex: none;
+    inline-size: calc(40 * var(--dp));
+    block-size: calc(40 * var(--dp));
+    border-radius: 50%;
+    background: var(--md-primary-fixed-dim);
+    color: var(--md-on-primary-fixed);
+  }
+
+  .app :global(.icon) {
+    inline-size: calc(22 * var(--dp));
+    block-size: calc(22 * var(--dp));
+  }
+
+  .name {
+    overflow: hidden;
+    text-overflow: ellipsis;
+    white-space: nowrap;
+  }
+
+  .rail {
+    position: absolute;
+    inset-block-start: 35.3%;
+    inset-inline-end: 0;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    inline-size: calc(48 * var(--dp));
+    block-size: 49.8%;
+    font-size: calc(14 * var(--dp));
+    font-weight: 500;
+    line-height: 1;
+    text-align: center;
+    opacity: 0.8;
+  }
+
+  .rail li {
+    display: grid;
+    place-items: center;
+    flex: 1;
+  }
+
+  .rail :global(.icon) {
+    inline-size: calc(15 * var(--dp));
+    block-size: calc(15 * var(--dp));
+  }
+
+  .action {
+    position: absolute;
+    inset-block-start: 86.9%;
+    inset-inline-end: calc(20 * var(--dp));
+    display: grid;
+    place-items: center;
+    inline-size: calc(56 * var(--dp));
+    block-size: calc(56 * var(--dp));
+    border-radius: calc(20 * var(--dp));
+    background: var(--md-on-primary-fixed-variant);
+    color: var(--md-primary-fixed);
+  }
+
+  .action :global(.icon) {
+    inline-size: calc(24 * var(--dp));
+    block-size: calc(24 * var(--dp));
+  }
+</style>

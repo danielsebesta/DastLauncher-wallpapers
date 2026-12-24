@@ -1,0 +1,21 @@
+{
+  "name": {
+    "en": "Lavender",
+    "ar": "خزامى",
+    "cs": "Levandule",
+    "de": "Lavendel",
+    "es": "Lavanda",
+    "fr": "Lavande",
+    "he": "לבנדר",
+    "hu": "Levendula",
+    "it": "Lavanda",
+    "nl": "Lavendel",
+    "pl": "Lawenda",
+    "pt-BR": "Lavanda",
+    "sk": "Levanduľa",
+    "tr": "Lavanta",
+    "uk": "Лаванда"
+  },
+  "color": "violet",
+  "seed": "#64435d"
+}

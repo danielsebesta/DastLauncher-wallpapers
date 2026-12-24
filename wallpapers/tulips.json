@@ -1,0 +1,21 @@
+{
+  "name": {
+    "en": "Tulips",
+    "ar": "زهور التوليب",
+    "cs": "Tulipány",
+    "de": "Tulpen",
+    "es": "Tulipanes",
+    "fr": "Tulipes",
+    "he": "צבעונים",
+    "hu": "Tulipánok",
+    "it": "Tulipani",
+    "nl": "Tulpen",
+    "pl": "Tulipany",
+    "pt-BR": "Tulipas",
+    "sk": "Tulipány",
+    "tr": "Laleler",
+    "uk": "Тюльпани"
+  },
+  "color": "red",
+  "seed": "#a93724"
+}

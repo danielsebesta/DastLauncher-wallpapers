@@ -1,0 +1,152 @@
+---
+import Icon from './Icon.astro';
+import { pageLink } from '../lib/links';
+import type { Locale } from '../lib/locale';
+import { LOCALES } from '../lib/locales.mjs';
+
+interface Props {
+  current: Locale;
+  slug: string;
+  label: string;
+}
+
+const { current, slug, label } = Astro.props;
+---
+
+<button class="icon-button state" type="button" popovertarget="languages" aria-label={label}>
+  <Icon name="language" />
+</button>
+<nav id="languages" popover aria-label={label}>
+  <ul>
+    {
+      LOCALES.map((locale) => (
+        <li>
+          <a
+            class="state"
+            href={pageLink(locale, slug)}
+            lang={locale.lang}
+            hreflang={locale.lang}
+            aria-current={locale.path === current.path ? 'page' : undefined}
+          >
+            <bdi>{locale.name}</bdi>
+            {locale.path === current.path && <Icon name="check" />}
+          </a>
+        </li>
+      ))
+    }
+  </ul>
+</nav>
+
+<style>
+  button {
+    margin-inline: auto -12px;
+  }
+
+  nav {
+    padding: 8px;
+    border: 0;
+    background: var(--md-surface-container-low);
+    color: var(--md-on-surface);
+  }
+
+  ul {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(min(9.5rem, 100%), 1fr));
+    gap: 2px;
+  }
+
+  a {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 8px;
+    min-block-size: var(--target);
+    padding: 8px 12px;
+    border-radius: 12px;
+    color: inherit;
+    text-decoration: none;
+  }
+
+  a:focus-visible {
+    outline-offset: -3px;
+  }
+
+  a[aria-current] {
+    background: var(--md-secondary-container);
+    color: var(--md-on-secondary-container);
+  }
+
+  a :global(.icon) {
+    inline-size: 18px;
+    block-size: 18px;
+  }
+
+  nav[popover] {
+    position: fixed;
+    inset: auto 0 0;
+    inline-size: 100%;
+    max-inline-size: 640px;
+    max-block-size: calc(100dvh - 72px);
+    margin: 0 auto;
+    padding: 28px 16px max(16px, env(safe-area-inset-bottom));
+    border-radius: 28px 28px 0 0;
+    overflow: auto;
+    overscroll-behavior: contain;
+    translate: 0 100%;
+    transition:
+      translate var(--spring-fast-effects-duration) var(--spring-fast-effects),
+      overlay var(--spring-fast-effects-duration) allow-discrete,
+      display var(--spring-fast-effects-duration) allow-discrete;
+  }
+
+  nav[popover]:popover-open {
+    translate: 0 0;
+    transition-duration: var(--spring-standard-default-spatial-duration);
+    transition-timing-function: var(--spring-standard-default-spatial);
+  }
+
+  nav[popover]::backdrop {
+    background: rgb(0 0 0 / 0.32);
+  }
+
+  @starting-style {
+    nav[popover]:popover-open {
+      translate: 0 100%;
+    }
+  }
+
+  @media (min-width: 600px) {
+    nav[popover] {
+      position: absolute;
+      inset-block: 60px auto;
+      inset-inline: auto max(var(--margin), (100% - var(--page, 1200px)) / 2);
+      inline-size: 360px;
+      max-block-size: calc(100dvh - 76px);
+      margin: 0;
+      padding: 8px;
+      border-radius: 20px;
+      background: var(--md-surface-container-high);
+      translate: 0 0;
+      opacity: 0;
+      transition:
+        opacity var(--spring-fast-effects-duration) var(--spring-fast-effects),
+        overlay var(--spring-fast-effects-duration) allow-discrete,
+        display var(--spring-fast-effects-duration) allow-discrete;
+    }
+
+    nav[popover]:popover-open {
+      opacity: 1;
+    }
+
+    nav[popover]::backdrop {
+      background: none;
+    }
+
+    @starting-style {
+      nav[popover]:popover-open {
+        translate: 0 0;
+        opacity: 0;
+      }
+    }
+  }
+</style>

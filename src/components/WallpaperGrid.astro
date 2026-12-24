@@ -1,0 +1,86 @@
+---
+import { Picture } from 'astro:assets';
+import { pageLink } from '../lib/links';
+import type { Locale } from '../lib/locale';
+import { nameIn, type Wallpaper } from '../lib/wallpapers';
+
+interface Props {
+  locale: Locale;
+  wallpapers: Wallpaper[];
+}
+
+const { locale, wallpapers } = Astro.props;
+const FIRST_SCREEN = 4;
+---
+
+<ul class="grid">
+  {
+    wallpapers.map((wallpaper, index) => (
+      <li data-color={wallpaper.color}>
+        <a class="tile state" href={pageLink(locale, wallpaper.slug)} style={`background:${wallpaper.seed}`}>
+          <Picture
+            src={wallpaper.image}
+            alt={nameIn(locale, wallpaper)}
+            width={480}
+            widths={[200, 320, 400, 480, 640]}
+            sizes="(min-width: 1248px) 190px, (min-width: 1072px) 20vw, (min-width: 600px) 25vw, 50vw"
+            formats={['avif']}
+            fallbackFormat="webp"
+            quality={60}
+            loading={index < FIRST_SCREEN ? 'eager' : 'lazy'}
+            fetchpriority={index < FIRST_SCREEN ? 'high' : 'auto'}
+          />
+        </a>
+      </li>
+    ))
+  }
+</ul>
+
+<style>
+  .grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(min(var(--tile, 150px), 100%), 1fr));
+    gap: 8px;
+  }
+
+  .tile {
+    display: block;
+    border-radius: 20px;
+    color: #fff;
+  }
+
+  .tile,
+  .tile :global(img) {
+    transition: border-radius var(--spring-standard-fast-spatial-duration)
+      var(--spring-standard-fast-spatial);
+  }
+
+  .tile :global(img) {
+    inline-size: 100%;
+    block-size: auto;
+    aspect-ratio: 9 / 20;
+    border-radius: 20px;
+    object-fit: cover;
+  }
+
+  .tile:active,
+  .tile:active :global(img) {
+    border-radius: 12px;
+  }
+
+  @media (min-width: 600px) {
+    .grid {
+      --tile: 160px;
+
+      gap: 12px;
+    }
+  }
+
+  @media (min-width: 1072px) {
+    .grid {
+      --tile: 180px;
+
+      gap: 16px;
+    }
+  }
+</style>

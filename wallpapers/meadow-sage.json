@@ -1,0 +1,21 @@
+{
+  "name": {
+    "en": "Meadow sage",
+    "ar": "قصعين حقلي",
+    "cs": "Šalvěj luční",
+    "de": "Wiesensalbei",
+    "es": "Salvia de los prados",
+    "fr": "Sauge des prés",
+    "he": "מרוות האחו",
+    "hu": "Mezei zsálya",
+    "it": "Salvia dei prati",
+    "nl": "Veldsalie",
+    "pl": "Szałwia łąkowa",
+    "pt-BR": "Sálvia-dos-prados",
+    "sk": "Šalvia lúčna",
+    "tr": "Çayır adaçayı",
+    "uk": "Шавлія лучна"
+  },
+  "color": "violet",
+  "seed": "#665b8a"
+}

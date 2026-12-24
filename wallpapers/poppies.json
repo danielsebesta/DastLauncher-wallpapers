@@ -1,0 +1,21 @@
+{
+  "name": {
+    "en": "Poppies",
+    "ar": "زهور الخشخاش",
+    "cs": "Vlčí máky",
+    "de": "Mohnblumen",
+    "es": "Amapolas",
+    "fr": "Coquelicots",
+    "he": "פרגים",
+    "hu": "Pipacsok",
+    "it": "Papaveri",
+    "nl": "Klaprozen",
+    "pl": "Maki",
+    "pt-BR": "Papoulas",
+    "sk": "Vlčie maky",
+    "tr": "Gelincikler",
+    "uk": "Маки"
+  },
+  "color": "red",
+  "seed": "#992423"
+}

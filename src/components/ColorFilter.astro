@@ -1,0 +1,173 @@
+---
+import Icon from './Icon.astro';
+import { COLORS } from '../lib/colors';
+import type { Translator } from '../lib/strings';
+import type { Wallpaper } from '../lib/wallpapers';
+
+interface Props {
+  strings: Translator;
+  wallpapers: Wallpaper[];
+}
+
+const { strings, wallpapers } = Astro.props;
+const options = [
+  { value: 'all', label: strings.text('filter.all'), size: wallpapers.length },
+  ...COLORS.map((color) => ({
+    value: color,
+    label: strings.text(`color.${color}`),
+    size: wallpapers.filter((wallpaper) => wallpaper.color === color).length,
+  })),
+].filter(({ size }) => size > 0);
+---
+
+<fieldset>
+  <legend class="visually-hidden">{strings.text('filter.label')}</legend>
+  {
+    options.map(({ value, label, size }) => (
+      <label>
+        <input
+          type="radio"
+          name="color"
+          id={`color-${value}`}
+          value={value}
+          checked={value === 'all'}
+          data-count={strings.count(size)}
+        />
+        <span class="chip state">
+          <span class="mark" data-swatch={value}>
+            <Icon name="check" />
+          </span>
+          {label}
+        </span>
+      </label>
+    ))
+  }
+</fieldset>
+<p id="count" class="visually-hidden" role="status"></p>
+
+<style>
+  fieldset {
+    display: flex;
+    flex-wrap: wrap;
+    column-gap: 8px;
+    min-inline-size: 0;
+    margin: 0;
+    padding: 0;
+    border: 0;
+  }
+
+  label {
+    position: relative;
+    padding-block: 4px;
+    cursor: pointer;
+  }
+
+  input {
+    position: absolute;
+    inset: 0;
+    inline-size: 100%;
+    block-size: 100%;
+    margin: 0;
+    opacity: 0;
+    cursor: pointer;
+  }
+
+  .chip {
+    display: flex;
+    align-items: center;
+    gap: 6px;
+    min-block-size: 40px;
+    padding-block: 8px;
+    padding-inline: 8px 12px;
+    border-radius: 20px;
+    background: var(--md-surface-container-high);
+    color: var(--md-on-surface-variant);
+    font: var(--label-large);
+  }
+
+
+  .mark {
+    display: grid;
+    place-items: center;
+    inline-size: 16px;
+    block-size: 16px;
+  }
+
+  .mark::before {
+    content: '';
+    inline-size: 12px;
+    block-size: 12px;
+    border-radius: 50%;
+    background: var(--swatch);
+    forced-color-adjust: none;
+  }
+
+  .mark :global(.icon) {
+    display: none;
+    inline-size: 16px;
+    block-size: 16px;
+  }
+
+  input:checked + .chip {
+    background: var(--md-secondary-container);
+    color: var(--md-on-secondary-container);
+  }
+
+  input:checked + .chip .mark::before {
+    display: none;
+  }
+
+  input:checked + .chip :global(.icon) {
+    display: block;
+  }
+
+  input:focus-visible + .chip {
+    outline: 3px solid var(--md-secondary);
+    outline-offset: 2px;
+  }
+
+  fieldset {
+    --red: #c5302b;
+    --pink: #cf4a8b;
+    --orange: #e0791b;
+    --green: #5d8036;
+    --violet: #7259c4;
+  }
+
+  [data-swatch='all']::before {
+    border-radius: 0;
+    background:
+      radial-gradient(circle at 3px 3px, var(--red) 2.2px, transparent 2.8px),
+      radial-gradient(circle at 9px 3px, var(--orange) 2.2px, transparent 2.8px),
+      radial-gradient(circle at 3px 9px, var(--violet) 2.2px, transparent 2.8px),
+      radial-gradient(circle at 9px 9px, var(--green) 2.2px, transparent 2.8px);
+  }
+
+  [data-swatch='red'] {
+    --swatch: var(--red);
+  }
+
+  [data-swatch='pink'] {
+    --swatch: var(--pink);
+  }
+
+  [data-swatch='orange'] {
+    --swatch: var(--orange);
+  }
+
+  [data-swatch='green'] {
+    --swatch: var(--green);
+  }
+
+  [data-swatch='violet'] {
+    --swatch: var(--violet);
+  }
+
+  [data-swatch='white'] {
+    --swatch: #fff;
+  }
+
+  [data-swatch='white']::before {
+    border: 1px solid var(--md-outline);
+  }
+</style>

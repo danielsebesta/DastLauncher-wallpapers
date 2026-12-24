@@ -1,0 +1,21 @@
+{
+  "name": {
+    "en": "Lilies",
+    "ar": "زنابق",
+    "cs": "Lilie",
+    "de": "Lilien",
+    "es": "Azucenas",
+    "fr": "Lys",
+    "he": "פרחי שושן",
+    "hu": "Liliomok",
+    "it": "Gigli",
+    "nl": "Lelies",
+    "pl": "Lilie",
+    "pt-BR": "Lírios",
+    "sk": "Ľalie",
+    "tr": "Zambaklar",
+    "uk": "Лілії"
+  },
+  "color": "orange",
+  "seed": "#5c2d10"
+}

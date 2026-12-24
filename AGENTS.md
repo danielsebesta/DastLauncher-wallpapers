@@ -1,0 +1,44 @@
+# Agent guide
+
+Rules for coding agents and people working in this repository. [README.md](README.md) explains what it is and how to run it.
+
+## Commands
+
+- `npm test` checks the content, the types, the build and the built site. Run it before you call work done.
+- `npm run dev` serves the site at `http://localhost:4321/DastLauncher-wallpapers/`.
+- `npm run add` adds a wallpaper. Do not create the two files by hand.
+
+## Where things are
+
+| Path | Content |
+|---|---|
+| `wallpapers/` | One WebP and one JSON file for each wallpaper |
+| `src/i18n/` | The texts, one file for each language, with the same keys in all of them |
+| `src/lib/locales.mjs` | The list of languages |
+| `src/pages/`, `src/components/`, `src/styles/` | The Astro site |
+| `scripts/` | The checks and the command that adds a wallpaper |
+
+## Rules
+
+1. **The pictures are the page.** No hero, no slogans, no feature cards, no theme switch.
+2. **Adding a wallpaper means adding its two files.** Never write code that needs another edit for a new one.
+3. **It works without JavaScript.** Scripts only improve it, and all of them together stay under 3 kB.
+4. **No request to another origin.** No analytics, no web fonts from elsewhere. Plain links to github.com are fine.
+5. **No UI library, no Tailwind, no client framework.** The site is Astro with its own CSS.
+6. **Every address contains the base path.** Astro does not add it to links you write; use the helpers in `src/lib/links.ts`. GitHub Pages is strict about letter case and the closing slash.
+7. **Colours, type, shapes and motion come from the tokens in `src/styles/`.** The page of a wallpaper takes its colours from the `seed` in its JSON file.
+8. **Everyone can use it.** Logical CSS properties, right-to-left layout for Arabic and Hebrew, text sizes in `rem`, targets of at least 48 px, WCAG AA contrast in the light and the dark theme, no movement when the visitor asks for reduced motion.
+9. **Be honest about the pictures.** They were generated with Google Gemini and upscaled with Upscayl. Never call them photographs or handmade.
+10. **Downloads stay byte for byte the files in `wallpapers/`.**
+
+## Style
+
+- No comments in code. Names carry the meaning, and the reasoning goes into the commit message.
+- Small files and small functions. No dead code, no TODOs, no placeholder text.
+- English everywhere except in translations. Every visible text is a key in `src/i18n/`, in all languages; only the 404 page is English.
+- Exact versions in `package.json`, with the lockfile committed. TypeScript stays on version 6 until `@astrojs/check` accepts 7.
+- Actions are pinned to a commit, with the version in a comment behind it.
+
+## Git
+
+Conventional Commits with a summary of at most 72 characters: `feat(wallpapers): add wild rose`, `fix(i18n): correct the Polish plural`. No co-author or tool attribution trailers. Never force-push `main`.

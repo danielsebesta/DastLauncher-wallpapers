@@ -1,0 +1,21 @@
+{
+  "name": {
+    "en": "Meadow bouquet",
+    "ar": "باقة زهور المروج",
+    "cs": "Luční kytice",
+    "de": "Wiesenstrauß",
+    "es": "Ramo de flores silvestres",
+    "fr": "Bouquet champêtre",
+    "he": "זר פרחי שדה",
+    "hu": "Mezei csokor",
+    "it": "Mazzo di fiori di campo",
+    "nl": "Veldboeket",
+    "pl": "Łąkowy bukiet",
+    "pt-BR": "Buquê de flores do campo",
+    "sk": "Lúčna kytica",
+    "tr": "Kır çiçekleri buketi",
+    "uk": "Польовий букет"
+  },
+  "color": "orange",
+  "seed": "#331c16"
+}

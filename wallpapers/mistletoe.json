@@ -1,0 +1,21 @@
+{
+  "name": {
+    "en": "Mistletoe",
+    "ar": "هدال",
+    "cs": "Jmelí",
+    "de": "Mistel",
+    "es": "Muérdago",
+    "fr": "Gui",
+    "he": "דבקון",
+    "hu": "Fagyöngy",
+    "it": "Vischio",
+    "nl": "Maretak",
+    "pl": "Jemioła",
+    "pt-BR": "Visco",
+    "sk": "Imelo",
+    "tr": "Ökse otu",
+    "uk": "Омела"
+  },
+  "color": "green",
+  "seed": "#472f23"
+}

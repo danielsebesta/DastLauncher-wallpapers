@@ -1,0 +1,69 @@
+---
+import ColorFilter from '../../components/ColorFilter.astro';
+import WallpaperGrid from '../../components/WallpaperGrid.astro';
+import Page from '../../layouts/Page.astro';
+import { file } from '../../lib/links';
+import { localePaths, type Locale } from '../../lib/locale';
+import { stringsFor } from '../../lib/strings';
+import { wallpapers } from '../../lib/wallpapers';
+
+export const getStaticPaths = localePaths;
+
+interface Props {
+  locale: Locale;
+}
+
+const { locale } = Astro.props;
+const strings = stringsFor(locale);
+const title = strings.text('site.title');
+---
+
+<Page
+  locale={locale}
+  strings={strings}
+  title={title}
+  description={strings.text('site.description')}
+  image={{ src: file('og/gallery.jpg'), alt: title }}
+>
+  <Fragment slot="bar">
+    <img src={file('icon.svg')} alt="DastLauncher" width="32" height="32" />
+    <h1>{strings.text('gallery.heading')}</h1>
+  </Fragment>
+  <main>
+    {
+      wallpapers.length > 0 ? (
+        <>
+          <ColorFilter strings={strings} wallpapers={wallpapers} />
+          <WallpaperGrid locale={locale} wallpapers={wallpapers} />
+        </>
+      ) : (
+        <p>{strings.count(0)}</p>
+      )
+    }
+  </main>
+</Page>
+
+<style>
+  h1 {
+    font: var(--title-large);
+  }
+
+  main {
+    max-inline-size: calc(var(--page, 1200px) + 2 * var(--margin));
+    margin-inline: auto;
+    padding-inline: var(--margin);
+  }
+
+  main > :global(.grid) {
+    margin-block-start: 8px;
+  }
+
+  main:has(#color-red:checked) :global(li:not([data-color='red'])),
+  main:has(#color-pink:checked) :global(li:not([data-color='pink'])),
+  main:has(#color-orange:checked) :global(li:not([data-color='orange'])),
+  main:has(#color-green:checked) :global(li:not([data-color='green'])),
+  main:has(#color-violet:checked) :global(li:not([data-color='violet'])),
+  main:has(#color-white:checked) :global(li:not([data-color='white'])) {
+    display: none;
+  }
+</style>

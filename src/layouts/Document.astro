@@ -1,0 +1,49 @@
+---
+import '../styles/tokens.css';
+import '../styles/base.css';
+import '../styles/transitions.css';
+import { fontCss, textFontUrl } from '../lib/fonts';
+import { file } from '../lib/links';
+import { DEFAULT_SEED, schemeCss, schemeFrom } from '../lib/scheme';
+import viewTransition from '../styles/view-transition.css?raw';
+
+interface Props {
+  lang: string;
+  dir?: string;
+  title: string;
+  description: string;
+  seed?: string;
+}
+
+const { lang, dir = 'ltr', title, description, seed = DEFAULT_SEED } = Astro.props;
+const textFont = textFontUrl(lang);
+---
+
+<!doctype html>
+<html lang={lang} dir={dir}>
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <style is:inline set:html={schemeCss(seed) + viewTransition + fontCss}></style>
+    <title>{title}</title>
+    <meta name="description" content={description} />
+    <meta name="color-scheme" content="light dark" />
+    <meta name="text-scale" content="scale" />
+    <meta
+      name="theme-color"
+      content={schemeFrom(seed, false).surface}
+      media="(prefers-color-scheme: light)"
+    />
+    <meta
+      name="theme-color"
+      content={schemeFrom(seed, true).surface}
+      media="(prefers-color-scheme: dark)"
+    />
+    <link rel="icon" href={file('icon.svg')} type="image/svg+xml" />
+    {textFont && <link rel="preload" as="font" type="font/woff2" href={textFont} crossorigin />}
+    <slot name="head" />
+  </head>
+  <body>
+    <slot />
+  </body>
+</html>

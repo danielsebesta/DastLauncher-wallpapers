@@ -1,0 +1,21 @@
+{
+  "name": {
+    "en": "Daisies",
+    "ar": "زهور الأقحوان",
+    "cs": "Kopretiny",
+    "de": "Margeriten",
+    "es": "Margaritas",
+    "fr": "Marguerites",
+    "he": "חינניות",
+    "hu": "Margaréták",
+    "it": "Margherite",
+    "nl": "Margrieten",
+    "pl": "Margerytki",
+    "pt-BR": "Margaridas",
+    "sk": "Margaréty",
+    "tr": "Papatyalar",
+    "uk": "Ромашки"
+  },
+  "color": "white",
+  "seed": "#a09372"
+}

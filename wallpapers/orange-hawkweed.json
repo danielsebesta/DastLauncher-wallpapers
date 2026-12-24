@@ -1,0 +1,21 @@
+{
+  "name": {
+    "en": "Orange hawkweed",
+    "ar": "باشقية برتقالية",
+    "cs": "Chlupáček oranžový",
+    "de": "Orangerotes Habichtskraut",
+    "es": "Vellosilla naranja",
+    "fr": "Épervière orangée",
+    "he": "הירציום כתום",
+    "hu": "Rezes hölgymál",
+    "it": "Pelosella arancione",
+    "nl": "Oranje havikskruid",
+    "pl": "Kosmaczek pomarańczowy",
+    "pt-BR": "Pilosela-laranja",
+    "sk": "Chlpánik oranžový",
+    "tr": "Turuncu şahin otu",
+    "uk": "Нечуйвітер оранжево-червоний"
+  },
+  "color": "orange",
+  "seed": "#9c2210"
+}

@@ -1,0 +1,21 @@
+{
+  "name": {
+    "en": "Fern",
+    "ar": "سرخس",
+    "cs": "Kapradí",
+    "de": "Farn",
+    "es": "Helecho",
+    "fr": "Fougère",
+    "he": "שרך",
+    "hu": "Páfrány",
+    "it": "Felce",
+    "nl": "Varen",
+    "pl": "Paproć",
+    "pt-BR": "Samambaia",
+    "sk": "Papraď",
+    "tr": "Eğrelti otu",
+    "uk": "Папороть"
+  },
+  "color": "green",
+  "seed": "#251a14"
+}

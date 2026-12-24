@@ -1,0 +1,21 @@
+{
+  "name": {
+    "en": "Thyme",
+    "ar": "زعتر",
+    "cs": "Mateřídouška",
+    "de": "Thymian",
+    "es": "Tomillo",
+    "fr": "Thym",
+    "he": "קורנית",
+    "hu": "Kakukkfű",
+    "it": "Timo",
+    "nl": "Tijm",
+    "pl": "Macierzanka",
+    "pt-BR": "Tomilho",
+    "sk": "Materina dúška",
+    "tr": "Kekik",
+    "uk": "Чебрець"
+  },
+  "color": "pink",
+  "seed": "#b3748a"
+}

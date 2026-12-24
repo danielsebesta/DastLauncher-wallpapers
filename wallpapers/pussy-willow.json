@@ -1,0 +1,21 @@
+{
+  "name": {
+    "en": "Pussy willow",
+    "ar": "زهور الصفصاف",
+    "cs": "Kočičky",
+    "de": "Weidenkätzchen",
+    "es": "Sauce cabruno",
+    "fr": "Chatons de saule",
+    "he": "עגילי ערבה",
+    "hu": "Barka",
+    "it": "Gattini di salice",
+    "nl": "Wilgenkatjes",
+    "pl": "Bazie",
+    "pt-BR": "Salgueiro em flor",
+    "sk": "Bahniatka",
+    "tr": "Keçi söğüdü",
+    "uk": "Вербові котики"
+  },
+  "color": "white",
+  "seed": "#2b3e51"
+}

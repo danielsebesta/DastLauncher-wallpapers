@@ -1,0 +1,72 @@
+---
+import { Picture } from 'astro:assets';
+import HomeScreen from './HomeScreen.astro';
+import type { Locale } from '../lib/locale';
+import type { Translator } from '../lib/strings';
+import { nameIn, type Wallpaper } from '../lib/wallpapers';
+
+interface Props {
+  locale: Locale;
+  strings: Translator;
+  wallpaper: Wallpaper;
+}
+
+const { locale, strings, wallpaper } = Astro.props;
+---
+
+<div class="screen" style={`background:${wallpaper.seed}`}>
+  <Picture
+    src={wallpaper.image}
+    alt={strings.named('detail.alt', nameIn(locale, wallpaper))}
+    width={720}
+    widths={[320, 480, 640, 720, 960]}
+    sizes="(min-width: 720px) min(342px, 40vw, 45vh - 50px), min(306px, 100vw - 32px, 45vh - 106px)"
+    formats={['avif']}
+    fallbackFormat="webp"
+    quality={65}
+    loading="eager"
+    fetchpriority="high"
+  />
+  <HomeScreen locale={locale} strings={strings} />
+</div>
+
+<style>
+  .screen {
+    --chrome: 236px;
+    --widest: 306px;
+
+    position: relative;
+    inline-size: clamp(162px, (100svh - var(--chrome)) * 0.45, var(--widest));
+    max-inline-size: 100%;
+    aspect-ratio: 9 / 20;
+    border-radius: 28px;
+    overflow: hidden;
+    container-type: inline-size;
+    view-transition-name: wallpaper;
+  }
+
+  .screen :global(img) {
+    inline-size: 100%;
+    block-size: 100%;
+    object-fit: cover;
+  }
+
+  .screen :global(.home) {
+    transition: opacity var(--spring-default-effects-duration) var(--spring-default-effects);
+  }
+
+  @media (prefers-color-scheme: dark) {
+    .screen {
+      outline: 1px solid var(--md-outline-variant);
+    }
+  }
+
+  @media (min-width: 720px) {
+    .screen {
+      --chrome: 112px;
+      --widest: min(342px, 40vw);
+
+      max-inline-size: none;
+    }
+  }
+</style>

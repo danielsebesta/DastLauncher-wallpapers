@@ -1,0 +1,21 @@
+{
+  "name": {
+    "en": "Hepatica and violets",
+    "ar": "شقار كبدي وبنفسج",
+    "cs": "Jaterníky a violky",
+    "de": "Leberblümchen und Veilchen",
+    "es": "Hepáticas y violetas",
+    "fr": "Hépatiques et violettes",
+    "he": "כלניות כחולות וסיגליות",
+    "hu": "Májvirágok és ibolyák",
+    "it": "Erba trinità e violette",
+    "nl": "Leverbloempjes en viooltjes",
+    "pl": "Przylaszczki i fiołki",
+    "pt-BR": "Anêmonas-hepáticas e violetas",
+    "sk": "Pečeňovníky a fialky",
+    "tr": "Ciğer otu ve menekşe",
+    "uk": "Печіночниці та фіалки"
+  },
+  "color": "violet",
+  "seed": "#271b19"
+}

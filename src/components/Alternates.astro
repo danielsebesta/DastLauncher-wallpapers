@@ -1,0 +1,13 @@
+---
+import { alternates } from '../lib/links';
+
+interface Props {
+  canonical: string;
+  slug?: string;
+}
+
+const { canonical, slug = '' } = Astro.props;
+---
+
+<link rel="canonical" href={canonical} />
+{alternates(slug).map(({ lang, href }) => <link rel="alternate" hreflang={lang} href={href} />)}

@@ -1,0 +1,114 @@
+---
+import Icon from './Icon.astro';
+import type { IconName } from '../lib/icons';
+import type { Translator } from '../lib/strings';
+
+interface Props {
+  strings: Translator;
+}
+
+const { strings } = Astro.props;
+const options: { id: string; icon: IconName; label: string }[] = [
+  { id: 'preview-home', icon: 'homeScreen', label: strings.text('detail.previewHome') },
+  { id: 'preview-wallpaper', icon: 'picture', label: strings.text('detail.previewWallpaper') },
+];
+---
+
+<fieldset>
+  <legend class="visually-hidden">{strings.text('detail.previewLabel')}</legend>
+  {
+    options.map(({ id, icon, label }, index) => (
+      <label>
+        <input type="radio" name="preview" id={id} checked={index === 0} />
+        <span class="option state">
+          <Icon name={icon} />
+          <Icon name="check" />
+          {label}
+        </span>
+      </label>
+    ))
+  }
+</fieldset>
+
+<style>
+  fieldset {
+    display: flex;
+    gap: 2px;
+    min-inline-size: 0;
+    margin: 0;
+    padding: 0;
+    border: 0;
+  }
+
+  label {
+    position: relative;
+    display: grid;
+    flex: 1 1 auto;
+    min-inline-size: 0;
+    cursor: pointer;
+  }
+
+  input {
+    position: absolute;
+    inset: 0;
+    inline-size: 100%;
+    block-size: 100%;
+    margin: 0;
+    opacity: 0;
+    cursor: pointer;
+  }
+
+  .option {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 8px;
+    min-block-size: var(--target);
+    padding: 8px 12px;
+    border-radius: 4px;
+    background: var(--md-surface-container-high);
+    color: var(--md-on-surface-variant);
+    font: var(--label-large);
+    text-align: center;
+    hyphens: auto;
+    overflow-wrap: anywhere;
+    transition: border-radius var(--spring-standard-fast-spatial-duration)
+      var(--spring-standard-fast-spatial);
+  }
+
+  label:first-of-type .option {
+    border-start-start-radius: 20px;
+    border-end-start-radius: 20px;
+  }
+
+  label:last-of-type .option {
+    border-start-end-radius: 20px;
+    border-end-end-radius: 20px;
+  }
+
+  label .option:active,
+  label input:checked + .option {
+    border-radius: 24px;
+  }
+
+  input:checked + .option {
+    background: var(--md-secondary-container);
+    color: var(--md-on-secondary-container);
+  }
+
+  .option :global(.icon) {
+    inline-size: 18px;
+    block-size: 18px;
+  }
+
+  input:not(:checked) + .option :global(.icon-check),
+  input:checked + .option :global(.icon:not(.icon-check)) {
+    display: none;
+  }
+
+  input:focus-visible + .option {
+    z-index: 1;
+    outline: 3px solid var(--md-secondary);
+    outline-offset: 2px;
+  }
+</style>

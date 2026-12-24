@@ -1,0 +1,51 @@
+---
+import { LAUNCHER, REPOSITORY, file } from '../lib/links';
+import type { Translator } from '../lib/strings';
+
+interface Props {
+  strings: Translator;
+}
+
+const { strings } = Astro.props;
+const links = [
+  { href: LAUNCHER, text: strings.text('footer.launcher') },
+  { href: REPOSITORY, text: strings.text('footer.source') },
+  { href: file('fonts/allo-OFL.txt'), text: strings.text('footer.font') },
+];
+---
+
+<footer>
+  <p>{strings.text('footer.ai')} {strings.text('footer.licence')}</p>
+  <ul>
+    {links.map(({ href, text }) => <li><a href={href}>{text}</a></li>)}
+  </ul>
+</footer>
+
+<style>
+  footer {
+    max-inline-size: calc(var(--page, 1200px) + 2 * var(--margin));
+    margin-inline: auto;
+    padding: 32px var(--margin) 24px;
+    color: var(--md-on-surface-variant);
+    font: var(--body-medium);
+  }
+
+  ul {
+    display: flex;
+    flex-wrap: wrap;
+    column-gap: 24px;
+    margin-block-start: 4px;
+  }
+
+  a {
+    display: flex;
+    align-items: center;
+    min-block-size: var(--target);
+    font: var(--label-large);
+    text-decoration: none;
+  }
+
+  a:hover {
+    text-decoration: underline;
+  }
+</style>

@@ -1,0 +1,97 @@
+import { readdir, readFile, stat } from 'node:fs/promises';
+import { join } from 'node:path';
+import sharp from 'sharp';
+import { COLORS } from '../../src/lib/colors.ts';
+import { LOCALES } from '../../src/lib/locales.mjs';
+import { parseObject } from './json.mjs';
+import { hashDistance, pictureHash } from './picture-hash.mjs';
+import { isSrgbProfile } from './srgb-profile.mjs';
+import { HEIGHT, MAX_BYTES, SEED, SLUG, SLUG_HINT, WIDTH } from './wallpaper-rules.mjs';
+
+const FOLDER = 'wallpapers';
+const WALLPAPER_FILE = /^(.+)\.(webp|json)$/;
+const DETAIL_KEYS = ['name', 'color', 'seed'];
+const LANGUAGES = LOCALES.map((locale) => locale.lang);
+const NEAR_DUPLICATE_DISTANCE = 10;
+
+export async function checkWallpapers(root, report) {
+  const folder = join(root, FOLDER);
+  const files = (await readdir(folder)).filter((file) => file !== 'LICENSE' && !file.startsWith('.'));
+  const add = (file, sentence) => report.add(`${FOLDER}/${file}`, sentence);
+
+  for (const file of files.filter((name) => !WALLPAPER_FILE.test(name))) {
+    add(file, 'Only <slug>.webp, <slug>.json and LICENSE belong in this folder.');
+  }
+  const slugs = [...new Set(files.map((file) => WALLPAPER_FILE.exec(file)?.[1]).filter(Boolean))];
+  if (slugs.length === 0) report.add(FOLDER, 'There is no wallpaper in this folder.');
+
+  const checked = await Promise.all(
+    slugs.map(async (slug) => {
+      const picture = `${slug}.webp`;
+      const details = `${slug}.json`;
+      if (!SLUG.test(slug)) {
+        add(files.includes(picture) ? picture : details, `The name is not a valid slug; ${SLUG_HINT}.`);
+      }
+      if (files.includes(details)) checkDetails(await readFile(join(folder, details), 'utf8'), details, add);
+      else add(picture, `The file ${details} is missing.`);
+      if (files.includes(picture)) return checkPicture(join(folder, picture), picture, add);
+      add(details, `The picture ${picture} is missing.`);
+    }),
+  );
+  reportNearDuplicates(checked.filter(Boolean), add);
+  return slugs.length;
+}
+
+async function checkPicture(path, file, add) {
+  try {
+    const { format, width, height, icc } = await sharp(path).metadata();
+    const { size } = await stat(path);
+    if (format !== 'webp') add(file, `The picture is ${format}, not WebP.`);
+    if (width !== WIDTH || height !== HEIGHT) add(file, `The picture is ${width}x${height}, not ${WIDTH}x${HEIGHT}.`);
+    if (size > MAX_BYTES) add(file, `The file has ${size} bytes; the limit is ${MAX_BYTES}.`);
+    if (icc && !isSrgbProfile(icc)) add(file, 'The embedded colour profile is not sRGB; convert the picture to sRGB.');
+    return { file, hash: await pictureHash(path) };
+  } catch (error) {
+    add(file, `The picture cannot be read: ${error.message.trim()}.`);
+  }
+}
+
+function checkDetails(text, file, add) {
+  const details = parseObject(text);
+  if (!details) {
+    add(file, 'The file is not a valid JSON object.');
+    return;
+  }
+  for (const key of Object.keys(details).filter((key) => !DETAIL_KEYS.includes(key))) {
+    add(file, `The key "${key}" is not allowed; use only ${DETAIL_KEYS.join(', ')}.`);
+  }
+  if (!COLORS.includes(details.color)) {
+    add(file, `The color ${JSON.stringify(details.color)} is not one of ${COLORS.join(', ')}.`);
+  }
+  if (!SEED.test(details.seed)) {
+    add(file, `The seed ${JSON.stringify(details.seed)} is not a six-digit color such as "#992422".`);
+  }
+  checkNames(details.name, file, add);
+}
+
+function checkNames(names, file, add) {
+  if (!names?.en) add(file, 'The English name, name.en, is missing.');
+  for (const [language, name] of Object.entries(names ?? {})) {
+    if (!LANGUAGES.includes(language)) {
+      add(file, `The language tag "${language}" is not one of ${LANGUAGES.join(', ')}.`);
+    }
+    if (typeof name !== 'string' || name.trim() !== name || name === '') {
+      add(file, `The name for "${language}" is empty, is not text or has spaces around it.`);
+    }
+  }
+}
+
+function reportNearDuplicates(pictures, add) {
+  pictures.forEach((picture, index) => {
+    for (const earlier of pictures.slice(0, index)) {
+      if (hashDistance(picture.hash, earlier.hash) <= NEAR_DUPLICATE_DISTANCE) {
+        add(picture.file, `The picture looks almost the same as ${earlier.file}.`);
+      }
+    }
+  });
+}

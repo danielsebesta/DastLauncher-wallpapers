@@ -1,0 +1,16 @@
+::view-transition-group(*) {
+  animation-duration: var(--spring-standard-default-spatial-duration);
+  animation-timing-function: var(--spring-standard-default-spatial);
+}
+
+::view-transition-old(*),
+::view-transition-new(*) {
+  animation-duration: var(--spring-default-effects-duration);
+  animation-timing-function: var(--spring-default-effects);
+}
+
+::view-transition-old(wallpaper),
+::view-transition-new(wallpaper) {
+  block-size: 100%;
+  object-fit: cover;
+}

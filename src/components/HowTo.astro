@@ -1,0 +1,49 @@
+---
+import type { Translator } from '../lib/strings';
+
+interface Props {
+  strings: Translator;
+}
+
+const { strings } = Astro.props;
+const steps = [strings.text('detail.how1'), strings.text('detail.how2'), strings.text('detail.how3')];
+---
+
+<section>
+  <h2>{strings.text('detail.howTitle')}</h2>
+  <ol class="rows">
+    {steps.map((step) => <li><span>{step}</span></li>)}
+  </ol>
+</section>
+
+<style>
+  h2 {
+    display: flex;
+    align-items: center;
+    min-block-size: 32px;
+    padding-inline: 16px;
+    color: var(--md-primary);
+    font: var(--label-large);
+  }
+
+  ol {
+    counter-reset: step;
+  }
+
+  li {
+    counter-increment: step;
+  }
+
+  span {
+    min-inline-size: 0;
+    overflow-wrap: anywhere;
+  }
+
+  li::before {
+    content: counter(step);
+    flex: none;
+    inline-size: 1rem;
+    color: var(--md-primary);
+    font: var(--title-medium);
+  }
+</style>

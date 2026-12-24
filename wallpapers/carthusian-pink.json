@@ -1,0 +1,21 @@
+{
+  "name": {
+    "en": "Carthusian pink",
+    "ar": "قرنفل كارثوسي",
+    "cs": "Hvozdík kartouzek",
+    "de": "Kartäusernelke",
+    "es": "Clavelina de los cartujos",
+    "fr": "Œillet des chartreux",
+    "he": "ציפורן קרטוזיאני",
+    "hu": "Barátszegfű",
+    "it": "Garofano dei certosini",
+    "nl": "Kartuizer anjer",
+    "pl": "Goździk kartuzek",
+    "pt-BR": "Cravo-dos-cartuxos",
+    "sk": "Klinček kartuziánsky",
+    "tr": "Dağ karanfili",
+    "uk": "Гвоздика картузійська"
+  },
+  "color": "pink",
+  "seed": "#932452"
+}

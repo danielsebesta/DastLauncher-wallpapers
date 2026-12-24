@@ -1,0 +1,57 @@
+---
+import Document from './Document.astro';
+import Alternates from '../components/Alternates.astro';
+import Footer from '../components/Footer.astro';
+import LanguageMenu from '../components/LanguageMenu.astro';
+import OpenGraph from '../components/OpenGraph.astro';
+import { absolutePage } from '../lib/links';
+import type { Locale } from '../lib/locale';
+import type { Translator } from '../lib/strings';
+import navigation from '../scripts/navigation.js?raw';
+
+interface Props {
+  locale: Locale;
+  strings: Translator;
+  title: string;
+  description: string;
+  image: { src: string; alt: string };
+  slug?: string;
+  seed?: string;
+}
+
+const { locale, strings, title, description, image, slug = '', seed } = Astro.props;
+const url = absolutePage(locale, slug);
+---
+
+<Document lang={locale.lang} dir={locale.dir} title={title} description={description} {...seed && { seed }}>
+  <Fragment slot="head">
+    <Alternates canonical={url} slug={slug} />
+    <OpenGraph
+      locale={locale}
+      siteName={strings.text('site.title')}
+      title={title}
+      description={description}
+      url={url}
+      image={image}
+    />
+    <script is:inline set:html={navigation}></script>
+  </Fragment>
+  <header class="bar">
+    <slot name="bar" />
+    <LanguageMenu current={locale} slug={slug} label={strings.text('language.label')} />
+  </header>
+  <slot />
+  <Footer strings={strings} />
+</Document>
+
+<style>
+  .bar {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    max-inline-size: calc(var(--page, 1200px) + 2 * var(--margin));
+    min-block-size: var(--bar);
+    margin-inline: auto;
+    padding: 8px var(--margin);
+  }
+</style>
