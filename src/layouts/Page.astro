@@ -8,6 +8,7 @@ import { absolutePage } from '../lib/links';
 import type { Locale } from '../lib/locale';
 import type { Translator } from '../lib/strings';
 import navigation from '../scripts/navigation.js?raw';
+import viewTransition from '../styles/view-transition.css?raw';
 
 interface Props {
   locale: Locale;
@@ -34,6 +35,7 @@ const url = absolutePage(locale, slug);
       url={url}
       image={image}
     />
+    <style is:inline set:html={viewTransition}></style>
     <script is:inline set:html={navigation}></script>
   </Fragment>
   <header class="bar">

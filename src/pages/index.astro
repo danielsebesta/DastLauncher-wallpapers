@@ -6,6 +6,7 @@ import { LOCALES } from '../lib/locales.mjs';
 import chooseLanguage from '../scripts/language.js?raw';
 
 const names = LOCALES.map((locale) => locale.name).join(', ');
+const paths = LOCALES.map((locale) => locale.path).join(' ');
 ---
 
 <Document
@@ -13,15 +14,18 @@ const names = LOCALES.map((locale) => locale.name).join(', ');
   title="Language – DastLauncher Wallpapers"
   description={`Official wallpapers for DastLauncher in ${LOCALES.length} languages: ${names}.`}
 >
-  <Alternates slot="head" canonical={absoluteFile(import.meta.env.BASE_URL)} />
+  <Fragment slot="head">
+    <Alternates canonical={absoluteFile(import.meta.env.BASE_URL)} />
+    <script is:inline data-locales={paths} set:html={chooseLanguage}></script>
+  </Fragment>
   <main>
     <img src={file('icon.svg')} alt="" width="48" height="48" />
     <h1>DastLauncher Wallpapers</h1>
     <ul class="rows">
       {
-        LOCALES.map(({ path, lang, name }, index) => (
+        LOCALES.map(({ lang, name }, index) => (
           <li>
-            <a href={pageLink(LOCALES[index]!)} lang={lang} hreflang={lang} data-locale={path}>
+            <a href={pageLink(LOCALES[index]!)} lang={lang} hreflang={lang}>
               <bdi>{name}</bdi>
             </a>
           </li>
@@ -29,7 +33,6 @@ const names = LOCALES.map((locale) => locale.name).join(', ');
       }
     </ul>
   </main>
-  <script is:inline set:html={chooseLanguage}></script>
 </Document>
 
 <style>

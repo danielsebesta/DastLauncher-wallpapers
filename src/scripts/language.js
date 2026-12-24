@@ -1,5 +1,4 @@
-const links = document.querySelectorAll('a[data-locale]');
-const locales = [...links].map((link) => link.dataset.locale);
+const locales = document.currentScript.dataset.locales.split(' ');
 
 const pathOf = (tag) => {
   const language = tag.toLowerCase().split('-')[0];
