@@ -31,7 +31,7 @@
   "mock.music": "Zene",
   "mock.maps": "Térképek",
   "language.label": "Nyelv",
-  "footer.ai": "A képek a Google Geminivel készültek, a felbontásukat az Upscayl növelte meg.",
+  "footer.ai": "A képek a Nano Banana 3 (Google Gemini) modellel készültek, a felbontásukat az Upscayl növelte meg.",
   "footer.licence": "A képek bármire szabadon felhasználhatók (CC0).",
   "footer.launcher": "DastLauncher letöltése",
   "footer.source": "Forráskód",

@@ -33,7 +33,7 @@
   "mock.music": "Muzyka",
   "mock.maps": "Mapy",
   "language.label": "Język",
-  "footer.ai": "Obrazy powstały w Google Gemini, a ich rozdzielczość zwiększył Upscayl.",
+  "footer.ai": "Obrazy stworzył model Nano Banana 3 (Google Gemini), a ich rozdzielczość zwiększył Upscayl.",
   "footer.licence": "Obrazów możesz używać do dowolnych celów (CC0).",
   "footer.launcher": "Pobierz DastLaunchera",
   "footer.source": "Kod źródłowy",

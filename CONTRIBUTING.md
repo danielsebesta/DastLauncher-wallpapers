@@ -10,7 +10,7 @@ New wallpapers, better translations and fixes are welcome. Run `npm test` before
 4. Run `npm run dev` and look at the page of the wallpaper with the home screen preview on. The clock and the app names must stay easy to read.
 5. Say in the pull request how the picture was made: the camera, the program or the AI model, and any upscaling.
 
-The site says that its pictures were generated with Google Gemini and upscaled with Upscayl. If yours was made another way, say so in the pull request, because that sentence then has to change too.
+The site says that its pictures were generated with Nano Banana 3 (Google Gemini) and upscaled with Upscayl. If yours was made another way, say so in the pull request, because that sentence then has to change too.
 
 ## Fix a translation
 

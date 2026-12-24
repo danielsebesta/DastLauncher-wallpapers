@@ -28,7 +28,7 @@ Rules for coding agents and people working in this repository. [README.md](READM
 6. **Every address contains the base path.** Astro does not add it to links you write; use the helpers in `src/lib/links.ts`. GitHub Pages is strict about letter case and the closing slash.
 7. **Colours, type, shapes and motion come from the tokens in `src/styles/`.** The page of a wallpaper takes its colours from the `seed` in its JSON file.
 8. **Everyone can use it.** Logical CSS properties, right-to-left layout for Arabic and Hebrew, text sizes in `rem`, targets of at least 48 px, WCAG AA contrast in the light and the dark theme, no movement when the visitor asks for reduced motion.
-9. **Be honest about the pictures.** They were generated with Google Gemini and upscaled with Upscayl. Never call them photographs or handmade.
+9. **Be honest about the pictures.** They were generated with Nano Banana 3 (Google Gemini) and upscaled with Upscayl. Never call them photographs or handmade.
 10. **Downloads stay byte for byte the files in `wallpapers/`.**
 
 ## Style

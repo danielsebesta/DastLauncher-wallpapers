@@ -57,7 +57,7 @@ The site speaks the 15 languages of the launcher: English, Czech, Slovak, German
 
 ## Licences and origin
 
-The pictures were generated with Google Gemini and upscaled with [Upscayl](https://github.com/upscayl/upscayl). They are not photographs.
+The pictures were generated with Nano Banana 3 (Google Gemini) and upscaled with [Upscayl](https://github.com/upscayl/upscayl). They are not photographs.
 
 | Part | Licence |
 |---|---|

@@ -33,7 +33,7 @@
   "mock.music": "Музика",
   "mock.maps": "Карти",
   "language.label": "Мова",
-  "footer.ai": "Зображення створено в Google Gemini, роздільну здатність збільшено в Upscayl.",
+  "footer.ai": "Зображення створила модель Nano Banana 3 (Google Gemini), роздільну здатність збільшено в Upscayl.",
   "footer.licence": "Зображення можна вільно використовувати з будь-якою метою (CC0).",
   "footer.launcher": "Завантажити DastLauncher",
   "footer.source": "Вихідний код",
