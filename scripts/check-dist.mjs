@@ -1,6 +1,6 @@
 import { readFile, readdir } from 'node:fs/promises';
 import { join, resolve } from 'node:path';
-import { checkPages, expectedPages, readPage } from './lib/check-pages.mjs';
+import { checkPages, checkSitemap, expectedPages, readPage } from './lib/check-pages.mjs';
 import { checkDownloads, checkFontLicence } from './lib/check-published-files.mjs';
 import { checkScripts } from './lib/check-scripts.mjs';
 import { parseElements } from './lib/html.mjs';
@@ -27,6 +27,8 @@ report.finish(`The built site is valid: ${files.size} files, ${slugs.length} wal
 async function checkSite() {
   const pages = await readExpectedPages();
   checkPages(pages, report);
+  const sitemaps = (await readAll('.xml')).filter(({ file }) => /^sitemap-\d+\.xml$/.test(file));
+  checkSitemap(sitemaps.map(({ text }) => text).join(''), pages, report);
   for (const page of pages) checkReferences(page.file, page.elements.flatMap(referencesOf));
   checkNotFoundPage(pages.find((page) => page.file === NOT_FOUND));
   for (const { file, text } of await readAll('.css')) {

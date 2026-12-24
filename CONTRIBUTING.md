@@ -22,4 +22,4 @@ The texts are in `src/i18n/<language>.json`, the names of the wallpapers in `wal
 
 ## Licence
 
-By contributing you agree that your pictures are published under [CC0 1.0](LICENSES/CC0-1.0.txt) and your code and texts under the [Apache License 2.0](LICENSE), and you confirm that you have the right to submit them.
+By contributing you agree that your pictures and their JSON files are published under [CC0 1.0](LICENSES/CC0-1.0.txt) and your code and other texts under the [Apache License 2.0](LICENSE), and you confirm that you have the right to submit them.

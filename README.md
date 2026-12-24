@@ -49,7 +49,7 @@ Names in other languages go into the same JSON file. A language without a name s
 
 Every push to `main` runs [the Pages workflow](.github/workflows/pages.yml): it tests the site, builds it and publishes it to GitHub Pages. Pull requests are only tested.
 
-A new copy of the repository needs one setting: **Settings > Pages > Source: GitHub Actions**. If its address differs, change it in `astro.config.mjs` and in `scripts/lib/site.mjs`.
+A new copy of the repository needs one setting: **Settings > Pages > Source: GitHub Actions**. If its address differs, change it in `astro.config.mjs` and `scripts/lib/site.mjs`, and the link to the repository in `src/lib/links.ts`.
 
 ## Languages
 
@@ -61,6 +61,6 @@ The pictures were generated with Nano Banana 3 (Google Gemini) and upscaled with
 
 | Part | Licence |
 |---|---|
-| Pictures, in `wallpapers/` | [CC0 1.0](LICENSES/CC0-1.0.txt): use them for anything, without asking and without credit |
-| Code and texts | [Apache-2.0](LICENSE) |
+| Pictures and their JSON files, in `wallpapers/` | [CC0 1.0](LICENSES/CC0-1.0.txt): use them for anything, without asking and without credit |
+| Code and other texts | [Apache-2.0](LICENSE) |
 | [Allo](https://github.com/joshpuckett/allo), the font of the site | [OFL 1.1](LICENSES/OFL-1.1-Allo.txt) |

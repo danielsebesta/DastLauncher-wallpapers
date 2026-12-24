@@ -24,6 +24,7 @@ export function readPage(expected, html) {
     title: decodeCharacters(elements.find((element) => element.name === 'title')?.text ?? '').trim(),
     description: (all('meta').find((meta) => meta.name === 'description')?.content ?? '').trim(),
     images: all('img'),
+    shared: all('meta').filter((meta) => meta.property === 'og:image').length,
     canonicals: links.filter((link) => link.rel === 'canonical').map((link) => link.href),
     alternates: links
       .filter((link) => link.rel === 'alternate' && link.hreflang)
@@ -36,10 +37,19 @@ export function checkPages(pages, report) {
     const add = (sentence) => report.add(page.file, sentence);
     checkLanguage(page, add);
     checkImages(page, add);
+    if (page.file.includes('/') && page.shared !== 1) add(`The page has ${page.shared} og:image tags instead of one.`);
     if (page.file !== NOT_FOUND) checkAddresses(page, pages, add);
   }
   checkUnique(pages, 'title', report);
   checkUnique(pages, 'description', report);
+}
+
+export function checkSitemap(text, pages, report) {
+  const listed = new Set(Array.from(text.matchAll(/<loc>([^<]*)<\/loc>/g), ([, address]) => address));
+  for (const { file } of pages.filter((page) => page.file !== NOT_FOUND)) {
+    if (!listed.delete(addressOf(file))) report.add(file, 'The page is missing in the sitemap.');
+  }
+  for (const address of listed) report.add('sitemap', `The address "${address}" belongs to no page.`);
 }
 
 function checkLanguage({ root, lang, dir }, add) {

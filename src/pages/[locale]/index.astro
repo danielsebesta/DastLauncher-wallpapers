@@ -2,6 +2,7 @@
 import ColorFilter from '../../components/ColorFilter.astro';
 import WallpaperGrid from '../../components/WallpaperGrid.astro';
 import Page from '../../layouts/Page.astro';
+import { COLORS } from '../../lib/colors';
 import { file } from '../../lib/links';
 import { localePaths, type Locale } from '../../lib/locale';
 import { stringsFor } from '../../lib/strings';
@@ -16,6 +17,9 @@ interface Props {
 const { locale } = Astro.props;
 const strings = stringsFor(locale);
 const title = strings.text('site.title');
+const hiddenTiles = COLORS.map(
+  (color) => `main:has(#color-${color}:checked) .grid li:not([data-color=${color}])`,
+);
 ---
 
 <Page
@@ -25,6 +29,7 @@ const title = strings.text('site.title');
   description={strings.text('site.description')}
   image={{ src: file('og/gallery.jpg'), alt: title }}
 >
+  <style is:inline slot="head" set:html={`${hiddenTiles}{display:none}`}></style>
   <Fragment slot="bar">
     <img src={file('icon.svg')} alt="DastLauncher" width="32" height="32" />
     <h1>{strings.text('gallery.heading')}</h1>
@@ -56,14 +61,5 @@ const title = strings.text('site.title');
 
   main > :global(.grid) {
     margin-block-start: 8px;
-  }
-
-  main:has(#color-red:checked) :global(li:not([data-color='red'])),
-  main:has(#color-pink:checked) :global(li:not([data-color='pink'])),
-  main:has(#color-orange:checked) :global(li:not([data-color='orange'])),
-  main:has(#color-green:checked) :global(li:not([data-color='green'])),
-  main:has(#color-violet:checked) :global(li:not([data-color='violet'])),
-  main:has(#color-white:checked) :global(li:not([data-color='white'])) {
-    display: none;
   }
 </style>

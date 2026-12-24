@@ -37,6 +37,7 @@ const url = absolutePage(locale, slug);
     />
     <style is:inline set:html={viewTransition}></style>
     <script is:inline set:html={navigation}></script>
+    <slot name="head" />
   </Fragment>
   <header class="bar">
     <slot name="bar" />
