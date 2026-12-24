@@ -2,7 +2,7 @@
 
 The official wallpapers for [DastLauncher](https://github.com/danielsebesta/DastLauncher), a list-first Android launcher, in a static gallery.
 
-**[Open the gallery](https://danielsebesta.github.io/DastLauncher-wallpapers/)**
+**[Open the gallery](https://dast.ovh/DastLauncher-wallpapers/)**
 
 ![Sixteen wallpapers with flowers and plants on dark backgrounds](docs/wallpapers.webp)
 
@@ -49,7 +49,7 @@ Names in other languages go into the same JSON file. A language without a name s
 
 Every push to `main` runs [the Pages workflow](.github/workflows/pages.yml): it tests the site, builds it and publishes it to GitHub Pages. Pull requests are only tested.
 
-A new copy of the repository needs one setting: **Settings > Pages > Source: GitHub Actions**. If its owner or name differs, change the address in `astro.config.mjs` and in `scripts/lib/site.mjs`.
+A new copy of the repository needs one setting: **Settings > Pages > Source: GitHub Actions**. If its address differs, change it in `astro.config.mjs` and in `scripts/lib/site.mjs`.
 
 ## Languages
 

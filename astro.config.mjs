@@ -3,7 +3,7 @@ import sitemap from '@astrojs/sitemap';
 import { LOCALES } from './src/lib/locales.mjs';
 
 export default defineConfig({
-  site: 'https://danielsebesta.github.io',
+  site: 'https://dast.ovh',
   base: '/DastLauncher-wallpapers',
   trailingSlash: 'always',
   compressHTML: true,
