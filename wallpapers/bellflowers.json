@@ -1,0 +1,21 @@
+{
+  "name": {
+    "en": "Bellflowers",
+    "ar": "زهور الجريس",
+    "cs": "Zvonky",
+    "de": "Glockenblumen",
+    "es": "Campánulas",
+    "fr": "Campanules",
+    "he": "פעמוניות",
+    "hu": "Harangvirágok",
+    "it": "Campanule",
+    "nl": "Klokjesbloemen",
+    "pl": "Dzwonki",
+    "pt-BR": "Campânulas",
+    "sk": "Zvončeky",
+    "tr": "Çan çiçekleri",
+    "uk": "Дзвоники"
+  },
+  "color": "violet",
+  "seed": "#6d6ba5"
+}

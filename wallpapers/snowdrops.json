@@ -1,0 +1,21 @@
+{
+  "name": {
+    "en": "Snowdrops and crocuses",
+    "ar": "زهرة اللبن والزعفران",
+    "cs": "Sněženky a krokusy",
+    "de": "Schneeglöckchen und Krokusse",
+    "es": "Campanillas de invierno y crocus",
+    "fr": "Perce-neige et crocus",
+    "he": "גלנתוס וכרכום",
+    "hu": "Hóvirágok és krókuszok",
+    "it": "Bucaneve e crocus",
+    "nl": "Sneeuwklokjes en krokussen",
+    "pl": "Przebiśniegi i krokusy",
+    "pt-BR": "Galantos e crocus",
+    "sk": "Snežienky a krokusy",
+    "tr": "Kardelen ve çiğdem",
+    "uk": "Підсніжники та крокуси"
+  },
+  "color": "white",
+  "seed": "#293639"
+}

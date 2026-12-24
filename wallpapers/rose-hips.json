@@ -1,0 +1,21 @@
+{
+  "name": {
+    "en": "Rose hips",
+    "ar": "ثمر الورد البري",
+    "cs": "Šípky",
+    "de": "Hagebutten",
+    "es": "Escaramujos",
+    "fr": "Cynorhodons",
+    "he": "פירות ורד הבר",
+    "hu": "Csipkebogyó",
+    "it": "Bacche di rosa canina",
+    "nl": "Rozenbottels",
+    "pl": "Owoce dzikiej róży",
+    "pt-BR": "Frutos de rosa-mosqueta",
+    "sk": "Šípky",
+    "tr": "Kuşburnu",
+    "uk": "Плоди шипшини"
+  },
+  "color": "red",
+  "seed": "#ae2a22"
+}
