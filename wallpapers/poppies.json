@@ -16,6 +16,8 @@
     "tr": "Gelincikler",
     "uk": "Маки"
   },
+  "collection": "plants",
   "color": "red",
-  "seed": "#992423"
+  "seed": "#992423",
+  "source": "nano-banana-3"
 }

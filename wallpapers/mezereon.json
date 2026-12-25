@@ -16,6 +16,8 @@
     "tr": "Mezeryon",
     "uk": "Вовче лико"
   },
+  "collection": "plants",
   "color": "pink",
-  "seed": "#823634"
+  "seed": "#823634",
+  "source": "nano-banana-3"
 }

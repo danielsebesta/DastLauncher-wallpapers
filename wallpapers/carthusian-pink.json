@@ -16,6 +16,8 @@
     "tr": "Dağ karanfili",
     "uk": "Гвоздика картузійська"
   },
+  "collection": "plants",
   "color": "pink",
-  "seed": "#932452"
+  "seed": "#932452",
+  "source": "nano-banana-3"
 }

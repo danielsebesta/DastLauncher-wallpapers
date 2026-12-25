@@ -16,6 +16,8 @@
     "tr": "Laleler",
     "uk": "Тюльпани"
   },
+  "collection": "plants",
   "color": "red",
-  "seed": "#a93724"
+  "seed": "#a93724",
+  "source": "nano-banana-3"
 }

@@ -16,6 +16,8 @@
     "tr": "Kardelen ve çiğdem",
     "uk": "Підсніжники та крокуси"
   },
+  "collection": "plants",
   "color": "white",
-  "seed": "#293639"
+  "seed": "#293639",
+  "source": "nano-banana-3"
 }

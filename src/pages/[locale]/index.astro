@@ -2,6 +2,7 @@
 import ColorFilter from '../../components/ColorFilter.astro';
 import WallpaperGrid from '../../components/WallpaperGrid.astro';
 import Page from '../../layouts/Page.astro';
+import { COLLECTIONS } from '../../lib/collections';
 import { COLORS } from '../../lib/colors';
 import { file } from '../../lib/links';
 import { localePaths, type Locale } from '../../lib/locale';
@@ -17,9 +18,14 @@ interface Props {
 const { locale } = Astro.props;
 const strings = stringsFor(locale);
 const title = strings.text('site.title');
-const hiddenTiles = COLORS.map(
-  (color) => `main:has(#color-${color}:checked) .grid li:not([data-color=${color}])`,
-);
+const collections = COLLECTIONS.map((id) => ({
+  id,
+  members: wallpapers.filter((wallpaper) => wallpaper.collection === id),
+})).filter(({ members }) => members.length > 0);
+const hidden = COLORS.flatMap((color) => [
+  `main:has(#color-${color}:checked) li:not([data-color=${color}])`,
+  `main:has(#color-${color}:checked) section:not(:has([data-color=${color}]))`,
+]);
 ---
 
 <Page
@@ -29,7 +35,7 @@ const hiddenTiles = COLORS.map(
   description={strings.text('site.description')}
   image={{ src: file('og/gallery.jpg'), alt: title }}
 >
-  <style is:inline slot="head" set:html={`${hiddenTiles}{display:none}`}></style>
+  <style is:inline slot="head" set:html={`${hidden}{display:none}`}></style>
   <Fragment slot="bar">
     <img src={file('icon.svg')} alt="DastLauncher" width="32" height="32" />
     <h1>{strings.text('gallery.heading')}</h1>
@@ -39,7 +45,12 @@ const hiddenTiles = COLORS.map(
       wallpapers.length > 0 ? (
         <>
           <ColorFilter strings={strings} wallpapers={wallpapers} />
-          <WallpaperGrid locale={locale} wallpapers={wallpapers} />
+          {collections.map(({ id, members }, index) => (
+            <section aria-labelledby={id}>
+              <h2 id={id}>{strings.text(`collection.${id}`)}</h2>
+              <WallpaperGrid locale={locale} wallpapers={members} isFirst={index === 0} />
+            </section>
+          ))}
         </>
       ) : (
         <p>{strings.count(0)}</p>
@@ -59,7 +70,8 @@ const hiddenTiles = COLORS.map(
     padding-inline: var(--margin);
   }
 
-  main > :global(.grid) {
-    margin-block-start: 8px;
+  h2 {
+    margin-block: 20px 12px;
+    font: var(--title-medium);
   }
 </style>

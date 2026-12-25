@@ -16,6 +16,8 @@
     "tr": "Çayır adaçayı",
     "uk": "Шавлія лучна"
   },
+  "collection": "plants",
   "color": "violet",
-  "seed": "#665b8a"
+  "seed": "#665b8a",
+  "source": "nano-banana-3"
 }

@@ -16,6 +16,8 @@
     "tr": "Zambaklar",
     "uk": "Лілії"
   },
+  "collection": "plants",
   "color": "orange",
-  "seed": "#5c2d10"
+  "seed": "#5c2d10",
+  "source": "nano-banana-3"
 }

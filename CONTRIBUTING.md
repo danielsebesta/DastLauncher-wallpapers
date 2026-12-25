@@ -4,13 +4,13 @@ New wallpapers, better translations and fixes are welcome. Run `npm test` before
 
 ## Add a wallpaper
 
-1. Make sure you may give the picture away under [CC0 1.0](LICENSES/CC0-1.0.txt). Anyone may then use it for anything, without credit, and you cannot take that back. Do not send other people's pictures, logos or characters.
-2. Run `npm run add -- <picture> <slug> "<English name>" <colour>`. The [README](README.md#add-a-wallpaper) explains the arguments.
+1. Make sure you may give the picture away under [CC0 1.0](LICENSES/CC0-1.0.txt). Anyone may then use it for anything, without credit, and you cannot take that back. Do not send logos, characters or other people's pictures, unless the picture is in the public domain or under CC0.
+2. Run `npm run add -- <picture> <slug> "<English name>" <collection> <colour> <source>`. The [README](README.md#add-a-wallpaper) explains the arguments.
 3. Add the name in the languages you know to `wallpapers/<slug>.json`. Use the common name of the plant or thing, not a word-for-word translation.
 4. Run `npm run dev` and look at the page of the wallpaper with the home screen preview on. The clock and the app names must stay easy to read.
 5. Say in the pull request how the picture was made: the camera, the program or the AI model, and any upscaling.
 
-The site says that its pictures were generated with Nano Banana 3 (Google Gemini) and upscaled with Upscayl. If yours was made another way, say so in the pull request, because that sentence then has to change too.
+The page of every wallpaper names its source. A picture from an archive must be in the public domain or under CC0, for the scan as well as for the work; CC BY is not enough, because the wallpapers are given away without a duty to credit. A picture that was generated with anything other than Nano Banana 3 needs its own sentence on the site, so say it in the pull request.
 
 ## Fix a translation
 

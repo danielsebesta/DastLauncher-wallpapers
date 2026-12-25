@@ -16,6 +16,8 @@
     "tr": "Eğrelti otu",
     "uk": "Папороть"
   },
+  "collection": "plants",
   "color": "green",
-  "seed": "#251a14"
+  "seed": "#251a14",
+  "source": "nano-banana-3"
 }

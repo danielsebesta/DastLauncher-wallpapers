@@ -1,0 +1,22 @@
+---
+import { GENERATED, type Source } from '../lib/sources';
+import type { Translator } from '../lib/strings';
+
+interface Props {
+  strings: Translator;
+  source: Source;
+}
+
+const { strings, source } = Astro.props;
+const [before, after] = strings.text('detail.source').split('{source}');
+---
+
+{
+  source === GENERATED ? (
+    strings.text('detail.generated')
+  ) : (
+    <>
+      {before}<a href={source.url} dir="auto">{source.text}</a>{after}
+    </>
+  )
+}

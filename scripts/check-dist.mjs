@@ -19,6 +19,8 @@ const originals = join(root, 'wallpapers');
 const report = createReport();
 const files = await listFiles(dist);
 const slugs = (await readdir(originals)).filter((file) => file.endsWith('.webp')).map((file) => file.slice(0, -5));
+const sources = new Map(await Promise.all(slugs.map(async (slug) => [slug, await sourceOf(slug)])));
+const sourceAddresses = new Set(Array.from(sources.values(), ({ url }) => url));
 
 if (files.size === 0) report.add('dist', 'The folder is missing or empty; run npm run build first.');
 else await checkSite();
@@ -27,6 +29,7 @@ report.finish(`The built site is valid: ${files.size} files, ${slugs.length} wal
 async function checkSite() {
   const pages = await readExpectedPages();
   checkPages(pages, report);
+  checkSources(pages);
   const sitemaps = (await readAll('.xml')).filter(({ file }) => /^sitemap-\d+\.xml$/.test(file));
   checkSitemap(sitemaps.map(({ text }) => text).join(''), pages, report);
   for (const page of pages) checkReferences(page.file, page.elements.flatMap(referencesOf));
@@ -53,8 +56,22 @@ async function readExpectedPages() {
   });
 }
 
+async function sourceOf(slug) {
+  return JSON.parse(await readFile(join(originals, `${slug}.json`), 'utf8')).source;
+}
+
+function checkSources(pages) {
+  for (const { file, elements } of pages) {
+    const linked = elements.flatMap(referencesOf).map(({ address }) => address).filter((address) => sourceAddresses.has(address));
+    const expected = [sources.get(file.split('/')[1])?.url].filter(Boolean);
+    if (linked.join() !== expected.join()) {
+      report.add(file, `The page links to the sources [${linked.join(', ')}] instead of [${expected.join(', ')}].`);
+    }
+  }
+}
+
 function checkReferences(file, references) {
-  const problems = references.map((reference) => problemWithReference(reference, addressOf(file), files));
+  const problems = references.map((reference) => problemWithReference(reference, addressOf(file), files, sourceAddresses));
   for (const problem of new Set(problems.filter(Boolean))) report.add(file, problem);
 }
 

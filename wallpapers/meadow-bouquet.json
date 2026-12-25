@@ -16,6 +16,8 @@
     "tr": "Kır çiçekleri buketi",
     "uk": "Польовий букет"
   },
+  "collection": "plants",
   "color": "orange",
-  "seed": "#331c16"
+  "seed": "#331c16",
+  "source": "nano-banana-3"
 }

@@ -16,6 +16,8 @@
     "tr": "Ayçiçeği",
     "uk": "Соняшник"
   },
+  "collection": "plants",
   "color": "orange",
-  "seed": "#8e4515"
+  "seed": "#8e4515",
+  "source": "nano-banana-3"
 }

@@ -16,6 +16,8 @@
     "tr": "Papatyalar",
     "uk": "Ромашки"
   },
+  "collection": "plants",
   "color": "white",
-  "seed": "#a09372"
+  "seed": "#a09372",
+  "source": "nano-banana-3"
 }

@@ -33,15 +33,25 @@ npm run dev
 ## Add a wallpaper
 
 ```sh
-npm run add -- picture.png wild-rose "Wild rose" pink
+npm run add -- picture.png wild-rose "Wild rose" plants pink nano-banana-3
+npm run add -- picture.png sea-fan "Sea fan" life red "Ernst Haeckel, Kunstformen der Natur, 1904" https://commons.wikimedia.org/wiki/File:Haeckel_Gorgonida.jpg
 ```
 
-The arguments are the picture, a slug for the address, the English name and a colour: `red`, `pink`, `orange`, `green`, `violet` or `white`. The picture must have the ratio 9:20 and at least 1440 × 3200 pixels.
+The arguments are:
+
+1. the picture
+2. a slug for the address
+3. the English name
+4. the collection: `life` or `plants`
+5. the colour: `red`, `pink`, `orange`, `green`, `blue`, `violet` or `white`
+6. the source: `nano-banana-3` for a generated picture, otherwise the author, the work and the year, followed by the address where the original is
+
+The picture must have the ratio 9:20 and at least 1440 × 3200 pixels.
 
 The command writes two files, and nothing else needs editing:
 
 - `wallpapers/wild-rose.webp`, the picture as visitors download it
-- `wallpapers/wild-rose.json`, its name, its colour and the seed for the colours of its page
+- `wallpapers/wild-rose.json`, its name, collection, colour and source, and the seed for the colours of its page
 
 Names in other languages go into the same JSON file. A language without a name shows the English one. Read [CONTRIBUTING.md](CONTRIBUTING.md) before you open a pull request.
 
@@ -57,7 +67,12 @@ The site speaks the 15 languages of the launcher: English, Czech, Slovak, German
 
 ## Licences and origin
 
-The pictures were generated with Nano Banana 3 (Google Gemini) and upscaled with [Upscayl](https://github.com/upscayl/upscayl). They are not photographs.
+The page of each wallpaper says where its picture comes from, and so does `source` in its JSON file:
+
+- **Generated:** the plants were made with Nano Banana 3 (Google Gemini). They are not photographs.
+- **From open archives:** the other pictures are made from works in the public domain or under CC0. Parts were cut out, recoloured and composed for a phone, so their colours are not the real ones.
+
+All of them were upscaled with [Upscayl](https://github.com/upscayl/upscayl), except DNA, which is drawn from the positions of the atoms in [1BNA](https://www.rcsb.org/structure/1BNA).
 
 | Part | Licence |
 |---|---|

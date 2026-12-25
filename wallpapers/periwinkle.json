@@ -16,6 +16,8 @@
     "tr": "Cezayir menekşesi",
     "uk": "Барвінок"
   },
+  "collection": "plants",
   "color": "violet",
-  "seed": "#2f283c"
+  "seed": "#2f283c",
+  "source": "nano-banana-3"
 }

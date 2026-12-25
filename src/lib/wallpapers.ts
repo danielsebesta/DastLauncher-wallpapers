@@ -1,12 +1,16 @@
 import type { ImageMetadata } from 'astro';
 import { root } from 'astro:config/server';
+import type { Collection } from './collections';
 import type { Color } from './colors';
 import type { Locale } from './locale';
+import type { Source } from './sources';
 
 interface Details {
   name: { en: string } & Record<string, string>;
+  collection: Collection;
   color: Color;
   seed: string;
+  source: Source;
 }
 
 export interface Wallpaper extends Details {

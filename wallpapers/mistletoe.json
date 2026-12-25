@@ -16,6 +16,8 @@
     "tr": "Ökse otu",
     "uk": "Омела"
   },
+  "collection": "plants",
   "color": "green",
-  "seed": "#472f23"
+  "seed": "#472f23",
+  "source": "nano-banana-3"
 }

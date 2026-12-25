@@ -16,6 +16,8 @@
     "tr": "Kuşburnu",
     "uk": "Плоди шипшини"
   },
+  "collection": "plants",
   "color": "red",
-  "seed": "#ae2a22"
+  "seed": "#ae2a22",
+  "source": "nano-banana-3"
 }

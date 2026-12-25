@@ -16,6 +16,8 @@
     "tr": "Çan çiçekleri",
     "uk": "Дзвоники"
   },
+  "collection": "plants",
   "color": "violet",
-  "seed": "#6d6ba5"
+  "seed": "#6d6ba5",
+  "source": "nano-banana-3"
 }

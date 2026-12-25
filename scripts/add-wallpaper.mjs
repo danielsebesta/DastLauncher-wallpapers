@@ -1,12 +1,14 @@
 import { access, writeFile } from 'node:fs/promises';
 import { join, relative, resolve } from 'node:path';
 import sharp from 'sharp';
+import { COLLECTIONS } from '../src/lib/collections.ts';
 import { COLORS } from '../src/lib/colors.ts';
+import { GENERATED } from '../src/lib/sources.ts';
 import { encodeWallpaper } from './lib/encode-wallpaper.mjs';
 import { seedOf } from './lib/seed.mjs';
 import { HEIGHT, MAX_BYTES, SLUG, SLUG_HINT, WIDTH } from './lib/wallpaper-rules.mjs';
 
-const USAGE = `Usage: npm run add -- <picture> <slug> "<English name>" <${COLORS.join('|')}>`;
+const USAGE = `Usage: npm run add -- <picture> <slug> "<English name>" <${COLLECTIONS.join('|')}> <${COLORS.join('|')}> <${GENERATED} | "<source>" <https address>>`;
 const ROOT = join(import.meta.dirname, '..');
 
 class Refusal extends Error {}
@@ -19,10 +21,15 @@ try {
   process.exitCode = 1;
 }
 
-async function addWallpaper([path, slug, name, color, ...rest]) {
-  if (!color || rest.length > 0) throw new Refusal(USAGE);
+async function addWallpaper([path, slug, name, collection, color, origin, url, ...rest]) {
+  const isGenerated = origin === GENERATED;
+  if (!origin || rest.length > 0 || isGenerated !== (url === undefined)) throw new Refusal(USAGE);
   if (!SLUG.test(slug)) throw new Refusal(`"${slug}" is not a valid slug; ${SLUG_HINT}.`);
   if (name.trim() === '') throw new Refusal('The English name is empty.');
+  if (!COLLECTIONS.includes(collection)) {
+    throw new Refusal(`"${collection}" is not one of ${COLLECTIONS.join(', ')}.`);
+  }
+  if (!isGenerated && URL.parse(url)?.protocol !== 'https:') throw new Refusal(`"${url}" is not an https address.`);
   if (!COLORS.includes(color)) throw new Refusal(`"${color}" is not one of ${COLORS.join(', ')}.`);
 
   const files = ['webp', 'json'].map((extension) => join(ROOT, 'wallpapers', `${slug}.${extension}`));
@@ -37,7 +44,8 @@ async function addWallpaper([path, slug, name, color, ...rest]) {
     throw new Refusal(`The finished WebP has ${wallpaper.length} bytes; the limit is ${MAX_BYTES}.`);
   }
   const seed = await seedOf(wallpaper);
-  const details = { name: { en: name.trim() }, color, seed };
+  const source = isGenerated ? GENERATED : { text: origin.trim(), url };
+  const details = { name: { en: name.trim() }, collection, color, seed, source };
 
   await writeFile(files[0], wallpaper, { flag: 'wx' });
   await writeFile(files[1], `${JSON.stringify(details, null, 2)}\n`, { flag: 'wx' });

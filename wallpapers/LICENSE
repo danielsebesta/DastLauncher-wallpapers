@@ -7,5 +7,6 @@ also commercially, without asking and without credit.
 Full text: LICENSES/CC0-1.0.txt in this repository, or
 https://creativecommons.org/publicdomain/zero/1.0/
 
-The pictures were generated with Nano Banana 3 (Google Gemini) and upscaled with Upscayl.
-They are not photographs.
+The JSON file of each picture says in "source" where the picture comes from. Pictures with
+the source "nano-banana-3" were generated with Nano Banana 3 (Google Gemini) and are not
+photographs. The others are made from works in the public domain or under CC0.

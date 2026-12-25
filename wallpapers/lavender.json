@@ -16,6 +16,8 @@
     "tr": "Lavanta",
     "uk": "Лаванда"
   },
+  "collection": "plants",
   "color": "violet",
-  "seed": "#64435d"
+  "seed": "#64435d",
+  "source": "nano-banana-3"
 }

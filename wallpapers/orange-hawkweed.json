@@ -16,6 +16,8 @@
     "tr": "Turuncu şahin otu",
     "uk": "Нечуйвітер оранжево-червоний"
   },
+  "collection": "plants",
   "color": "orange",
-  "seed": "#9c2210"
+  "seed": "#9c2210",
+  "source": "nano-banana-3"
 }

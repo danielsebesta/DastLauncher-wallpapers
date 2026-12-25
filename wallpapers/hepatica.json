@@ -16,6 +16,8 @@
     "tr": "Ciğer otu ve menekşe",
     "uk": "Печіночниці та фіалки"
   },
+  "collection": "plants",
   "color": "violet",
-  "seed": "#271b19"
+  "seed": "#271b19",
+  "source": "nano-banana-3"
 }

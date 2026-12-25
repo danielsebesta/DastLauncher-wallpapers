@@ -7,10 +7,11 @@ import { nameIn, type Wallpaper } from '../lib/wallpapers';
 interface Props {
   locale: Locale;
   wallpapers: Wallpaper[];
+  isFirst: boolean;
 }
 
-const { locale, wallpapers } = Astro.props;
-const FIRST_SCREEN = 4;
+const { locale, wallpapers, isFirst } = Astro.props;
+const eager = isFirst ? 4 : 0;
 ---
 
 <ul class="grid">
@@ -27,8 +28,8 @@ const FIRST_SCREEN = 4;
             formats={['avif']}
             fallbackFormat="webp"
             quality={60}
-            loading={index < FIRST_SCREEN ? 'eager' : 'lazy'}
-            fetchpriority={index < FIRST_SCREEN ? 'high' : 'auto'}
+            loading={index < eager ? 'eager' : 'lazy'}
+            fetchpriority={index < eager ? 'high' : 'auto'}
           />
         </a>
       </li>

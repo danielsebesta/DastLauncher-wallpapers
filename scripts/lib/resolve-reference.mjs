@@ -2,7 +2,7 @@ import { BASE, ORIGIN } from './site.mjs';
 
 const LINK_HOST = 'github.com';
 
-export function problemWithReference({ kind, address }, from, files) {
+export function problemWithReference({ kind, address }, from, files, sources) {
   if (address === '' && kind !== 'link') return 'An address is empty.';
   if (address.startsWith('data:') && kind === 'load') return null;
   const url = URL.parse(address, from);
@@ -10,7 +10,7 @@ export function problemWithReference({ kind, address }, from, files) {
   if (kind === 'address' && !address.startsWith(`${ORIGIN}/`)) {
     return `The address "${address}" must be absolute and start with ${ORIGIN}/.`;
   }
-  if (url.origin !== ORIGIN) return problemWithForeignAddress(kind, address, url);
+  if (url.origin !== ORIGIN) return problemWithForeignAddress(kind, address, url, sources);
   if (!url.pathname.startsWith(BASE)) return `The address "${address}" is outside ${BASE}.`;
 
   const path = decodePath(url.pathname.slice(BASE.length));
@@ -23,10 +23,12 @@ export function problemWithReference({ kind, address }, from, files) {
     : `The address "${address}" leads to no file.`;
 }
 
-function problemWithForeignAddress(kind, address, url) {
+function problemWithForeignAddress(kind, address, url, sources) {
   if (kind !== 'link') return `"${address}" loads from another origin.`;
-  const isAllowedLink = url.protocol === 'https:' && url.hostname === LINK_HOST;
-  return isAllowedLink ? null : `The link "${address}" leaves the site; only links to ${LINK_HOST} are allowed.`;
+  const isAllowedLink = sources.has(address) || (url.protocol === 'https:' && url.hostname === LINK_HOST);
+  return isAllowedLink
+    ? null
+    : `The link "${address}" leads neither to ${LINK_HOST} nor to the source of a wallpaper.`;
 }
 
 function decodePath(path) {

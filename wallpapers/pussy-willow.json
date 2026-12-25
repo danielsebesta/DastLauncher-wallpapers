@@ -16,6 +16,8 @@
     "tr": "Keçi söğüdü",
     "uk": "Вербові котики"
   },
+  "collection": "plants",
   "color": "white",
-  "seed": "#2b3e51"
+  "seed": "#2b3e51",
+  "source": "nano-banana-3"
 }

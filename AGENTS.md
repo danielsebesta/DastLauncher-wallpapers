@@ -23,12 +23,12 @@ Rules for coding agents and people working in this repository. [README.md](READM
 1. **The pictures are the page.** No hero, no slogans, no feature cards, no theme switch.
 2. **Adding a wallpaper means adding its two files.** Never write code that needs another edit for a new one.
 3. **It works without JavaScript.** Scripts only improve it, and all of them together stay under 3 kB.
-4. **No request to another origin.** No analytics, no web fonts from elsewhere. Plain links to github.com are fine.
+4. **No request to another origin.** No analytics, no web fonts from elsewhere. Plain links to github.com and to the source of a wallpaper are fine.
 5. **No UI library, no Tailwind, no client framework.** The site is Astro with its own CSS.
 6. **Every address contains the base path.** Astro does not add it to links you write; use the helpers in `src/lib/links.ts`. GitHub Pages is strict about letter case and the closing slash.
 7. **Colours, type, shapes and motion come from the tokens in `src/styles/`.** The page of a wallpaper takes its colours from the `seed` in its JSON file.
 8. **Everyone can use it.** Logical CSS properties, right-to-left layout for Arabic and Hebrew, text sizes in `rem`, targets of at least 48 px, WCAG AA contrast in the light and the dark theme, no movement when the visitor asks for reduced motion.
-9. **Be honest about the pictures.** They were generated with Nano Banana 3 (Google Gemini) and upscaled with Upscayl. Never call them photographs or handmade.
+9. **Be honest about the pictures.** Every JSON file names its `source`, and the page of the wallpaper shows it. Only works in the public domain or under CC0 may be used. Never call a generated picture a photograph or handmade.
 10. **Downloads stay byte for byte the files in `wallpapers/`.**
 
 ## Style

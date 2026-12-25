@@ -1,8 +1,10 @@
 import { readdir, readFile, stat } from 'node:fs/promises';
 import { join } from 'node:path';
 import sharp from 'sharp';
+import { COLLECTIONS } from '../../src/lib/collections.ts';
 import { COLORS } from '../../src/lib/colors.ts';
 import { LOCALES } from '../../src/lib/locales.mjs';
+import { GENERATED } from '../../src/lib/sources.ts';
 import { parseObject } from './json.mjs';
 import { hashDistance, pictureHash } from './picture-hash.mjs';
 import { isSrgbProfile } from './srgb-profile.mjs';
@@ -10,7 +12,7 @@ import { HEIGHT, MAX_BYTES, SEED, SLUG, SLUG_HINT, WIDTH } from './wallpaper-rul
 
 const FOLDER = 'wallpapers';
 const WALLPAPER_FILE = /^(.+)\.(webp|json)$/;
-const DETAIL_KEYS = ['name', 'color', 'seed'];
+const DETAIL_KEYS = ['name', 'collection', 'color', 'seed', 'source'];
 const LANGUAGES = LOCALES.map((locale) => locale.lang);
 const NEAR_DUPLICATE_DISTANCE = 10;
 
@@ -65,13 +67,26 @@ function checkDetails(text, file, add) {
   for (const key of Object.keys(details).filter((key) => !DETAIL_KEYS.includes(key))) {
     add(file, `The key "${key}" is not allowed; use only ${DETAIL_KEYS.join(', ')}.`);
   }
+  if (!COLLECTIONS.includes(details.collection)) {
+    add(file, `The collection ${JSON.stringify(details.collection)} is not one of ${COLLECTIONS.join(', ')}.`);
+  }
   if (!COLORS.includes(details.color)) {
     add(file, `The color ${JSON.stringify(details.color)} is not one of ${COLORS.join(', ')}.`);
   }
   if (!SEED.test(details.seed)) {
     add(file, `The seed ${JSON.stringify(details.seed)} is not a six-digit color such as "#992422".`);
   }
+  if (!isSource(details.source)) {
+    add(file, `The source is neither "${GENERATED}" nor an object with a text and an https url.`);
+  }
   checkNames(details.name, file, add);
+}
+
+function isSource(source) {
+  if (source === GENERATED) return true;
+  const { text, url, ...rest } = source ?? {};
+  const hasText = typeof text === 'string' && text !== '' && text.trim() === text;
+  return hasText && URL.parse(url)?.protocol === 'https:' && Object.keys(rest).length === 0;
 }
 
 function checkNames(names, file, add) {

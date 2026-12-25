@@ -16,6 +16,8 @@
     "tr": "Kekik",
     "uk": "Чебрець"
   },
+  "collection": "plants",
   "color": "pink",
-  "seed": "#b3748a"
+  "seed": "#b3748a",
+  "source": "nano-banana-3"
 }

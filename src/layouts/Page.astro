@@ -6,6 +6,7 @@ import LanguageMenu from '../components/LanguageMenu.astro';
 import OpenGraph from '../components/OpenGraph.astro';
 import { absolutePage } from '../lib/links';
 import type { Locale } from '../lib/locale';
+import type { Source } from '../lib/sources';
 import type { Translator } from '../lib/strings';
 import navigation from '../scripts/navigation.js?raw';
 import viewTransition from '../styles/view-transition.css?raw';
@@ -18,9 +19,10 @@ interface Props {
   image: { src: string; alt: string };
   slug?: string;
   seed?: string;
+  source?: Source;
 }
 
-const { locale, strings, title, description, image, slug = '', seed } = Astro.props;
+const { locale, strings, title, description, image, slug = '', seed, source } = Astro.props;
 const url = absolutePage(locale, slug);
 ---
 
@@ -44,7 +46,7 @@ const url = absolutePage(locale, slug);
     <LanguageMenu current={locale} slug={slug} label={strings.text('language.label')} />
   </header>
   <slot />
-  <Footer strings={strings} />
+  <Footer strings={strings} {...source && { source }} />
 </Document>
 
 <style>
