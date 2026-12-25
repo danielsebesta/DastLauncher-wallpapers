@@ -1,0 +1,27 @@
+{
+  "name": {
+    "en": "Ribosome",
+    "ar": "ريبوسوم",
+    "cs": "Ribozom",
+    "de": "Ribosom",
+    "es": "Ribosoma",
+    "fr": "Ribosome",
+    "he": "ריבוזום",
+    "hu": "Riboszóma",
+    "it": "Ribosoma",
+    "nl": "Ribosoom",
+    "pl": "Rybosom",
+    "pt-BR": "Ribossomo",
+    "sk": "Ribozóm",
+    "tr": "Ribozom",
+    "uk": "Рибосома"
+  },
+  "collection": "molecules",
+  "color": "white",
+  "seed": "#f0e7d7",
+  "tone": "light",
+  "source": {
+    "text": "Protein Data Bank, 4V9D, bacterial ribosome, Dunkle et al., 2011",
+    "url": "https://www.rcsb.org/structure/4V9D"
+  }
+}

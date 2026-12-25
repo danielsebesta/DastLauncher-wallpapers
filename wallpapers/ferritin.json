@@ -1,0 +1,27 @@
+{
+  "name": {
+    "en": "Ferritin",
+    "ar": "فيريتين",
+    "cs": "Ferritin",
+    "de": "Ferritin",
+    "es": "Ferritina",
+    "fr": "Ferritine",
+    "he": "פריטין",
+    "hu": "Ferritin",
+    "it": "Ferritina",
+    "nl": "Ferritine",
+    "pl": "Ferrytyna",
+    "pt-BR": "Ferritina",
+    "sk": "Feritín",
+    "tr": "Ferritin",
+    "uk": "Феритин"
+  },
+  "collection": "molecules",
+  "color": "blue",
+  "seed": "#adc1e2",
+  "tone": "light",
+  "source": {
+    "text": "Protein Data Bank, 2FHA, human H ferritin, Hempstead et al., 1997",
+    "url": "https://www.rcsb.org/structure/2FHA"
+  }
+}

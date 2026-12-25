@@ -1,0 +1,28 @@
+{
+  "name": {
+    "en": "Reykjanes Ridge",
+    "ar": "حيد ريكيانيس",
+    "cs": "Reykjaneský hřbet",
+    "de": "Reykjanesrücken",
+    "es": "Dorsal de Reykjanes",
+    "fr": "Dorsale de Reykjanes",
+    "he": "רכס רייקיאנס",
+    "hu": "Reykjanes-hátság",
+    "it": "Dorsale di Reykjanes",
+    "nl": "Reykjanesrug",
+    "pl": "Grzbiet Reykjanes",
+    "pt-BR": "Dorsal de Reykjanes",
+    "sk": "Reykjaneský chrbát",
+    "tr": "Reykjanes Sırtı",
+    "uk": "Хребет Рейк'янес"
+  },
+  "collection": "sea-floor",
+  "color": "blue",
+  "seed": "#4690e9",
+  "tone": "dark",
+  "source": {
+    "text": "NOAA ETOPO 2022, Reykjanes Ridge",
+    "url": "https://www.ncei.noaa.gov/products/etopo-global-relief-model",
+    "rights": "https://doi.org/10.25921/fd45-gt74"
+  }
+}

@@ -21,6 +21,8 @@ export const COLLECTIONS = [
   'ukiyo-e',
   'birds',
   'earth',
+  'sea-floor',
+  'molecules',
   'butterflies',
   'snowflakes',
   'star-maps',

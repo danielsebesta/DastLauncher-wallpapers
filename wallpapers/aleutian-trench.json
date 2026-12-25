@@ -1,0 +1,28 @@
+{
+  "name": {
+    "en": "Aleutian Trench",
+    "ar": "خندق ألوشيان",
+    "cs": "Aleutský příkop",
+    "de": "Aleutengraben",
+    "es": "Fosa de las Aleutianas",
+    "fr": "Fosse des Aléoutiennes",
+    "he": "שקע האלאוטים",
+    "hu": "Aleut-árok",
+    "it": "Fossa delle Aleutine",
+    "nl": "Aleoetentrog",
+    "pl": "Rów Aleucki",
+    "pt-BR": "Fossa das Aleutas",
+    "sk": "Aleutská priekopa",
+    "tr": "Aleut Çukuru",
+    "uk": "Алеутський жолоб"
+  },
+  "collection": "sea-floor",
+  "color": "green",
+  "seed": "#148b57",
+  "tone": "dark",
+  "source": {
+    "text": "NOAA ETOPO 2022, Aleutian Trench",
+    "url": "https://www.ncei.noaa.gov/products/etopo-global-relief-model",
+    "rights": "https://doi.org/10.25921/fd45-gt74"
+  }
+}

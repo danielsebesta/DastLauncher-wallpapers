@@ -1,0 +1,28 @@
+{
+  "name": {
+    "en": "Mariana Trench",
+    "ar": "خندق ماريانا",
+    "cs": "Marianský příkop",
+    "de": "Marianengraben",
+    "es": "Fosa de las Marianas",
+    "fr": "Fosse des Mariannes",
+    "he": "שקע מריאנה",
+    "hu": "Mariana-árok",
+    "it": "Fossa delle Marianne",
+    "nl": "Marianentrog",
+    "pl": "Rów Mariański",
+    "pt-BR": "Fossa das Marianas",
+    "sk": "Mariánska priekopa",
+    "tr": "Mariana Çukuru",
+    "uk": "Маріанський жолоб"
+  },
+  "collection": "sea-floor",
+  "color": "green",
+  "seed": "#0a6472",
+  "tone": "dark",
+  "source": {
+    "text": "NOAA ETOPO 2022, Mariana Trench",
+    "url": "https://www.ncei.noaa.gov/products/etopo-global-relief-model",
+    "rights": "https://doi.org/10.25921/fd45-gt74"
+  }
+}

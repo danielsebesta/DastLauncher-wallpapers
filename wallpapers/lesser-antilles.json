@@ -1,0 +1,28 @@
+{
+  "name": {
+    "en": "Lesser Antilles",
+    "ar": "جزر الأنتيل الصغرى",
+    "cs": "Malé Antily",
+    "de": "Kleine Antillen",
+    "es": "Antillas Menores",
+    "fr": "Petites Antilles",
+    "he": "האנטילים הקטנים",
+    "hu": "Kis-Antillák",
+    "it": "Piccole Antille",
+    "nl": "Kleine Antillen",
+    "pl": "Małe Antyle",
+    "pt-BR": "Pequenas Antilhas",
+    "sk": "Malé Antily",
+    "tr": "Küçük Antiller",
+    "uk": "Малі Антильські острови"
+  },
+  "collection": "sea-floor",
+  "color": "pink",
+  "seed": "#aa3866",
+  "tone": "dark",
+  "source": {
+    "text": "NOAA ETOPO 2022, Lesser Antilles",
+    "url": "https://www.ncei.noaa.gov/products/etopo-global-relief-model",
+    "rights": "https://doi.org/10.25921/fd45-gt74"
+  }
+}

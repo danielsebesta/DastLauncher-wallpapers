@@ -1,0 +1,27 @@
+{
+  "name": {
+    "en": "Collagen",
+    "ar": "كولاجين",
+    "cs": "Kolagen",
+    "de": "Kollagen",
+    "es": "Colágeno",
+    "fr": "Collagène",
+    "he": "קולגן",
+    "hu": "Kollagén",
+    "it": "Collagene",
+    "nl": "Collageen",
+    "pl": "Kolagen",
+    "pt-BR": "Colágeno",
+    "sk": "Kolagén",
+    "tr": "Kollajen",
+    "uk": "Колаген"
+  },
+  "collection": "molecules",
+  "color": "red",
+  "seed": "#522c34",
+  "tone": "dark",
+  "source": {
+    "text": "Protein Data Bank, 1CAG, collagen-like peptide, Bella et al., 1994",
+    "url": "https://www.rcsb.org/structure/1CAG"
+  }
+}

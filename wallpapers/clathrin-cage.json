@@ -1,0 +1,27 @@
+{
+  "name": {
+    "en": "Clathrin cage",
+    "ar": "قفص الكلاثرين",
+    "cs": "Klathrinová klec",
+    "de": "Clathrin-Käfig",
+    "es": "Jaula de clatrina",
+    "fr": "Cage de clathrine",
+    "he": "כלוב קלתרין",
+    "hu": "Klatrin ketrec",
+    "it": "Gabbia di clatrina",
+    "nl": "Clathrinekooi",
+    "pl": "Klatrynowa klatka",
+    "pt-BR": "Gaiola de clatrina",
+    "sk": "Klathrínová klietka",
+    "tr": "Klatrin kafesi",
+    "uk": "Клатринова клітка"
+  },
+  "collection": "molecules",
+  "color": "yellow",
+  "seed": "#f08937",
+  "tone": "dark",
+  "source": {
+    "text": "Protein Data Bank, 1XI4, clathrin coat, Fotin et al., 2004",
+    "url": "https://www.rcsb.org/structure/1XI4"
+  }
+}

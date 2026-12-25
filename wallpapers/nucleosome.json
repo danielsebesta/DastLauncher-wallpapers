@@ -1,0 +1,27 @@
+{
+  "name": {
+    "en": "Nucleosome",
+    "ar": "جسيم نووي",
+    "cs": "Nukleozom",
+    "de": "Nukleosom",
+    "es": "Nucleosoma",
+    "fr": "Nucléosome",
+    "he": "נוקלאוזום",
+    "hu": "Nukleoszóma",
+    "it": "Nucleosoma",
+    "nl": "Nucleosoom",
+    "pl": "Nukleosom",
+    "pt-BR": "Nucleossomo",
+    "sk": "Nukleozóm",
+    "tr": "Nükleozom",
+    "uk": "Нуклеосома"
+  },
+  "collection": "molecules",
+  "color": "pink",
+  "seed": "#8a7edc",
+  "tone": "dark",
+  "source": {
+    "text": "Protein Data Bank, 1KX5, nucleosome core particle, Davey et al., 2002",
+    "url": "https://www.rcsb.org/structure/1KX5"
+  }
+}

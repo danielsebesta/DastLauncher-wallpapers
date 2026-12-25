@@ -1,0 +1,28 @@
+{
+  "name": {
+    "en": "Hawaii",
+    "ar": "هاواي",
+    "cs": "Havaj",
+    "de": "Hawaii",
+    "es": "Hawái",
+    "fr": "Hawaï",
+    "he": "הוואי",
+    "hu": "Hawaii",
+    "it": "Hawaii",
+    "nl": "Hawaï",
+    "pl": "Hawaje",
+    "pt-BR": "Havaí",
+    "sk": "Havaj",
+    "tr": "Hawaii",
+    "uk": "Гаваї"
+  },
+  "collection": "sea-floor",
+  "color": "blue",
+  "seed": "#78a8c8",
+  "tone": "light",
+  "source": {
+    "text": "NOAA ETOPO 2022, Hawaii",
+    "url": "https://www.ncei.noaa.gov/products/etopo-global-relief-model",
+    "rights": "https://doi.org/10.25921/fd45-gt74"
+  }
+}

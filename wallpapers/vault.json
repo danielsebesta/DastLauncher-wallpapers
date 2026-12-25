@@ -1,0 +1,27 @@
+{
+  "name": {
+    "en": "Molecular vault",
+    "ar": "خزنة جزيئية",
+    "cs": "Molekulární trezor",
+    "de": "Vault-Partikel",
+    "es": "Bóveda molecular",
+    "fr": "Voûte moléculaire",
+    "he": "כספת מולקולרית",
+    "hu": "Molekuláris vault",
+    "it": "Vault molecolare",
+    "nl": "Moleculair vault",
+    "pl": "Molekularny skarbiec",
+    "pt-BR": "Cofre molecular",
+    "sk": "Molekulárny trezor",
+    "tr": "Moleküler kasa",
+    "uk": "Молекулярний звід"
+  },
+  "collection": "molecules",
+  "color": "orange",
+  "seed": "#051f29",
+  "tone": "dark",
+  "source": {
+    "text": "Protein Data Bank, 4V60, vault particle, Kato et al., 2014",
+    "url": "https://www.rcsb.org/structure/4V60"
+  }
+}

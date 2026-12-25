@@ -1,0 +1,28 @@
+{
+  "name": {
+    "en": "Tonga Trench",
+    "ar": "خندق تونغا",
+    "cs": "Tonžský příkop",
+    "de": "Tongagraben",
+    "es": "Fosa de Tonga",
+    "fr": "Fosse des Tonga",
+    "he": "שקע טונגה",
+    "hu": "Tonga-árok",
+    "it": "Fossa delle Tonga",
+    "nl": "Tongatrog",
+    "pl": "Rów Tonga",
+    "pt-BR": "Fossa de Tonga",
+    "sk": "Tonžská priekopa",
+    "tr": "Tonga Çukuru",
+    "uk": "Жолоб Тонга"
+  },
+  "collection": "sea-floor",
+  "color": "violet",
+  "seed": "#7a3dce",
+  "tone": "dark",
+  "source": {
+    "text": "NOAA ETOPO 2022, Tonga Trench",
+    "url": "https://www.ncei.noaa.gov/products/etopo-global-relief-model",
+    "rights": "https://doi.org/10.25921/fd45-gt74"
+  }
+}

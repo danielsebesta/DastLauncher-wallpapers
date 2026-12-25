@@ -1,0 +1,28 @@
+{
+  "name": {
+    "en": "Red Sea",
+    "ar": "البحر الأحمر",
+    "cs": "Rudé moře",
+    "de": "Rotes Meer",
+    "es": "Mar Rojo",
+    "fr": "Mer Rouge",
+    "he": "ים סוף",
+    "hu": "Vörös-tenger",
+    "it": "Mar Rosso",
+    "nl": "Rode Zee",
+    "pl": "Morze Czerwone",
+    "pt-BR": "Mar Vermelho",
+    "sk": "Červené more",
+    "tr": "Kızıldeniz",
+    "uk": "Червоне море"
+  },
+  "collection": "sea-floor",
+  "color": "red",
+  "seed": "#ff6249",
+  "tone": "dark",
+  "source": {
+    "text": "NOAA ETOPO 2022, the Red Sea",
+    "url": "https://www.ncei.noaa.gov/products/etopo-global-relief-model",
+    "rights": "https://doi.org/10.25921/fd45-gt74"
+  }
+}

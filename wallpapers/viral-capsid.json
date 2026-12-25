@@ -1,0 +1,27 @@
+{
+  "name": {
+    "en": "Viral capsid",
+    "ar": "قفيصة فيروسية",
+    "cs": "Virová kapsida",
+    "de": "Virale Kapsid",
+    "es": "Cápside viral",
+    "fr": "Capside virale",
+    "he": "קפסיד נגיפי",
+    "hu": "Víruskapszid",
+    "it": "Capside virale",
+    "nl": "Virale capside",
+    "pl": "Kapsyd wirusowy",
+    "pt-BR": "Cápside viral",
+    "sk": "Vírusová kapsida",
+    "tr": "Viral kapsit",
+    "uk": "Вірусний капсид"
+  },
+  "collection": "molecules",
+  "color": "blue",
+  "seed": "#4180ec",
+  "tone": "dark",
+  "source": {
+    "text": "Protein Data Bank, 1OHG, bacteriophage HK97 capsid, Helgstrand et al., 2003",
+    "url": "https://www.rcsb.org/structure/1OHG"
+  }
+}

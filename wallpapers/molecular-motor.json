@@ -1,0 +1,27 @@
+{
+  "name": {
+    "en": "Molecular motor",
+    "ar": "محرك جزيئي",
+    "cs": "Molekulární motor",
+    "de": "Molekularmotor",
+    "es": "Motor molecular",
+    "fr": "Moteur moléculaire",
+    "he": "מנוע מולקולרי",
+    "hu": "Molekuláris motor",
+    "it": "Motore molecolare",
+    "nl": "Moleculaire motor",
+    "pl": "Motor molekularny",
+    "pt-BR": "Motor molecular",
+    "sk": "Molekulárny motor",
+    "tr": "Moleküler motor",
+    "uk": "Молекулярний мотор"
+  },
+  "collection": "molecules",
+  "color": "orange",
+  "seed": "#5b51b2",
+  "tone": "dark",
+  "source": {
+    "text": "Protein Data Bank, 6N2Y, ATP synthase, Guo & Rubinstein, 2019",
+    "url": "https://www.rcsb.org/structure/6N2Y"
+  }
+}

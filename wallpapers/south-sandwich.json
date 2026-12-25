@@ -1,0 +1,28 @@
+{
+  "name": {
+    "en": "South Sandwich Trench",
+    "ar": "خندق ساندويتش الجنوبي",
+    "cs": "Jihosandwichský příkop",
+    "de": "Süd-Sandwich-Graben",
+    "es": "Fosa de las Sandwich del Sur",
+    "fr": "Fosse des Sandwich du Sud",
+    "he": "שקע דרום סנדוויץ",
+    "hu": "Déli-Sandwich-árok",
+    "it": "Fossa delle Sandwich Australi",
+    "nl": "Zuid-Sandwichtrog",
+    "pl": "Rów Sandwichu Południowego",
+    "pt-BR": "Fossa Sandwich do Sul",
+    "sk": "Južnosandwichská priekopa",
+    "tr": "Güney Sandwich Çukuru",
+    "uk": "Південносандвічів жолоб"
+  },
+  "collection": "sea-floor",
+  "color": "orange",
+  "seed": "#d95a1f",
+  "tone": "dark",
+  "source": {
+    "text": "NOAA ETOPO 2022, South Sandwich arc",
+    "url": "https://www.ncei.noaa.gov/products/etopo-global-relief-model",
+    "rights": "https://doi.org/10.25921/fd45-gt74"
+  }
+}

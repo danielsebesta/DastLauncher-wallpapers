@@ -1,0 +1,27 @@
+{
+  "name": {
+    "en": "Microtubule",
+    "ar": "أنيبيب دقيق",
+    "cs": "Mikrotubulus",
+    "de": "Mikrotubulus",
+    "es": "Microtúbulo",
+    "fr": "Microtubule",
+    "he": "מיקרוטובולים",
+    "hu": "Mikrotubulus",
+    "it": "Microtubulo",
+    "nl": "Microtubulus",
+    "pl": "Mikrotubula",
+    "pt-BR": "Microtúbulo",
+    "sk": "Mikrotubul",
+    "tr": "Mikrotübül",
+    "uk": "Мікротрубочка"
+  },
+  "collection": "molecules",
+  "color": "green",
+  "seed": "#417c71",
+  "tone": "dark",
+  "source": {
+    "text": "Protein Data Bank, 6DPV, undecorated GDP microtubule, Zhang et al., 2018",
+    "url": "https://www.rcsb.org/structure/6DPV"
+  }
+}
