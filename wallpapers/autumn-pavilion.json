@@ -1,0 +1,27 @@
+{
+  "name": {
+    "en": "Autumn pavilion",
+    "ar": "جناح خريفي",
+    "cs": "Podzimní altán",
+    "de": "Herbstpavillon",
+    "es": "Pabellón de otoño",
+    "fr": "Pavillon d’automne",
+    "he": "ביתן בסתיו",
+    "hu": "Őszi pavilon",
+    "it": "Padiglione d’autunno",
+    "nl": "Herfstpaviljoen",
+    "pl": "Jesienny pawilon",
+    "pt-BR": "Pavilhão de outono",
+    "sk": "Jesenný altánok",
+    "tr": "Sonbahar köşkü",
+    "uk": "Осіння альтанка"
+  },
+  "collection": "kimono",
+  "color": "green",
+  "seed": "#5b6e6b",
+  "tone": "dark",
+  "source": {
+    "text": "Anonymous, Japan, silk kosode fragment, small house with autumn leaves on blue-green, 1781-1789; Rijksmuseum, AK-MAK-476",
+    "url": "https://www.rijksmuseum.nl/en/collection/AK-MAK-476"
+  }
+}

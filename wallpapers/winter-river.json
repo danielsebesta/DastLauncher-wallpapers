@@ -1,0 +1,27 @@
+{
+  "name": {
+    "en": "Winter river",
+    "ar": "نهر في الشتاء",
+    "cs": "Zimní řeka",
+    "de": "Winterfluss",
+    "es": "Río en invierno",
+    "fr": "Rivière en hiver",
+    "he": "נהר בחורף",
+    "hu": "Téli folyó",
+    "it": "Fiume d'inverno",
+    "nl": "Winterrivier",
+    "pl": "Zimowa rzeka",
+    "pt-BR": "Rio no inverno",
+    "sk": "Zimná rieka",
+    "tr": "Kış nehri",
+    "uk": "Зимова річка"
+  },
+  "collection": "sekka",
+  "color": "blue",
+  "seed": "#435f5e",
+  "tone": "dark",
+  "source": {
+    "text": "Kamisaka Sekka, Momoyogusa (A World of Things), 1909–1910",
+    "url": "https://clevelandart.org/art/1988.23.3.19"
+  }
+}

@@ -1,0 +1,27 @@
+{
+  "name": {
+    "en": "Deer",
+    "ar": "أيائل",
+    "cs": "Jeleni",
+    "de": "Hirsche",
+    "es": "Ciervos",
+    "fr": "Cerfs",
+    "he": "איילים",
+    "hu": "Szarvasok",
+    "it": "Cervi",
+    "nl": "Herten",
+    "pl": "Jelenie",
+    "pt-BR": "Cervos",
+    "sk": "Jelene",
+    "tr": "Geyikler",
+    "uk": "Олені"
+  },
+  "collection": "sekka",
+  "color": "green",
+  "seed": "#d7c9ac",
+  "tone": "light",
+  "source": {
+    "text": "Kamisaka Sekka, Momoyogusa (A World of Things), 1909–1910",
+    "url": "https://clevelandart.org/art/1988.23.1.5"
+  }
+}

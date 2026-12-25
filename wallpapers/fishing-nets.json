@@ -1,0 +1,27 @@
+{
+  "name": {
+    "en": "Fishing nets",
+    "ar": "شباك الصيد",
+    "cs": "Rybářské sítě",
+    "de": "Fischernetze",
+    "es": "Redes de pesca",
+    "fr": "Filets de pêche",
+    "he": "רשתות דיג",
+    "hu": "Halászhálók",
+    "it": "Reti da pesca",
+    "nl": "Visnetten",
+    "pl": "Sieci rybackie",
+    "pt-BR": "Redes de pesca",
+    "sk": "Rybárske siete",
+    "tr": "Balık ağları",
+    "uk": "Рибальські сіті"
+  },
+  "collection": "sekka",
+  "color": "blue",
+  "seed": "#354c5f",
+  "tone": "dark",
+  "source": {
+    "text": "Kamisaka Sekka, Momoyogusa (A World of Things), 1909–1910",
+    "url": "https://clevelandart.org/art/1988.23.1.4"
+  }
+}

@@ -1,0 +1,27 @@
+{
+  "name": {
+    "en": "Starry sea",
+    "ar": "بحر تحت النجوم",
+    "cs": "Moře pod hvězdami",
+    "de": "Sternenmeer",
+    "es": "Mar estrellado",
+    "fr": "Mer étoilée",
+    "he": "ים זרוע כוכבים",
+    "hu": "Csillagos tenger",
+    "it": "Mare stellato",
+    "nl": "Zee onder sterren",
+    "pl": "Morze pod gwiazdami",
+    "pt-BR": "Mar estrelado",
+    "sk": "More pod hviezdami",
+    "tr": "Yıldızlı deniz",
+    "uk": "Море під зорями"
+  },
+  "collection": "riviere",
+  "color": "blue",
+  "seed": "#3d8097",
+  "tone": "dark",
+  "source": {
+    "text": "Henri Rivière, La Marche à l'étoile, 1890",
+    "url": "https://clevelandart.org/art/2003.395.e"
+  }
+}

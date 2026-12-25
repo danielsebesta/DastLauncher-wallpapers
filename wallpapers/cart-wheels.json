@@ -1,0 +1,27 @@
+{
+  "name": {
+    "en": "Cart wheels",
+    "ar": "عجلات العربة",
+    "cs": "Kola od vozu",
+    "de": "Wagenräder",
+    "es": "Ruedas de carro",
+    "fr": "Roues de char",
+    "he": "גלגלי עגלה",
+    "hu": "Szekérkerekek",
+    "it": "Ruote di carro",
+    "nl": "Karrenwielen",
+    "pl": "Koła wozu",
+    "pt-BR": "Rodas de carroça",
+    "sk": "Kolesá voza",
+    "tr": "Araba tekerlekleri",
+    "uk": "Колеса воза"
+  },
+  "collection": "kimono",
+  "color": "white",
+  "seed": "#b0a284",
+  "tone": "dark",
+  "source": {
+    "text": "Anonymous, Japan, silk kosode fragment, embroidery and shibori on black silk damask, 1688-1703; Rijksmuseum, AK-MAK-414",
+    "url": "https://www.rijksmuseum.nl/en/collection/AK-MAK-414"
+  }
+}

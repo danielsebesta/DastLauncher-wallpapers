@@ -1,0 +1,28 @@
+{
+  "name": {
+    "en": "Columbine",
+    "ar": "الأنقولية",
+    "cs": "Orlíček",
+    "de": "Akelei",
+    "es": "Aguileña",
+    "fr": "Ancolie",
+    "he": "אקווילגיה",
+    "hu": "Harangláb",
+    "it": "Aquilegia",
+    "nl": "Akelei",
+    "pl": "Orlik",
+    "pt-BR": "Aquilégia",
+    "sk": "Orlíček",
+    "tr": "Hasekiküpesi",
+    "uk": "Орлики"
+  },
+  "collection": "art-nouveau",
+  "color": "blue",
+  "seed": "#7b948d",
+  "tone": "dark",
+  "source": {
+    "text": "Maurice Pillard Verneuil, in Eugène Grasset, La plante et ses applications ornementales, 1896, plate 11",
+    "url": "https://archive.org/details/planteetsesappl00Gras/page/n26",
+    "rights": "https://library.si.edu/digital-library/book/planteetsesappl00gras"
+  }
+}

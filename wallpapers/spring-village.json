@@ -1,0 +1,27 @@
+{
+  "name": {
+    "en": "Village in spring",
+    "ar": "قرية في الربيع",
+    "cs": "Jarní vesnice",
+    "de": "Dorf im Frühling",
+    "es": "Aldea en primavera",
+    "fr": "Village au printemps",
+    "he": "כפר באביב",
+    "hu": "Falu tavasszal",
+    "it": "Villaggio in primavera",
+    "nl": "Dorp in de lente",
+    "pl": "Wiosenna wioska",
+    "pt-BR": "Vila na primavera",
+    "sk": "Jarná dedina",
+    "tr": "Baharda köy",
+    "uk": "Весняне село"
+  },
+  "collection": "sekka",
+  "color": "yellow",
+  "seed": "#d8caa0",
+  "tone": "light",
+  "source": {
+    "text": "Kamisaka Sekka, Momoyogusa (A World of Things), 1909–1910",
+    "url": "https://clevelandart.org/art/1988.23.3.1"
+  }
+}

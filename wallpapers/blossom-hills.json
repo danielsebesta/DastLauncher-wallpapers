@@ -1,0 +1,27 @@
+{
+  "name": {
+    "en": "Blossom hills",
+    "ar": "تلال مزهرة",
+    "cs": "Rozkvetlé kopce",
+    "de": "Blühende Hügel",
+    "es": "Colinas en flor",
+    "fr": "Collines en fleurs",
+    "he": "גבעות פורחות",
+    "hu": "Virágzó dombok",
+    "it": "Colline in fiore",
+    "nl": "Bloeiende heuvels",
+    "pl": "Kwitnące wzgórza",
+    "pt-BR": "Colinas floridas",
+    "sk": "Rozkvitnuté kopce",
+    "tr": "Çiçekli tepeler",
+    "uk": "Квітучі пагорби"
+  },
+  "collection": "sekka",
+  "color": "green",
+  "seed": "#d8c3a2",
+  "tone": "light",
+  "source": {
+    "text": "Kamisaka Sekka, Momoyogusa (A World of Things), 1909–1910",
+    "url": "https://clevelandart.org/art/1988.23.3.14"
+  }
+}

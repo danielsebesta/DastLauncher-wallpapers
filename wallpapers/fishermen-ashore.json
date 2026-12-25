@@ -1,0 +1,27 @@
+{
+  "name": {
+    "en": "Fishermen ashore",
+    "ar": "صيادون على الشاطئ",
+    "cs": "Rybáři na břehu",
+    "de": "Fischer am Ufer",
+    "es": "Pescadores en la orilla",
+    "fr": "Pêcheurs sur la grève",
+    "he": "דייגים על החוף",
+    "hu": "Halászok a parton",
+    "it": "Pescatori a riva",
+    "nl": "Vissers aan wal",
+    "pl": "Rybacy na brzegu",
+    "pt-BR": "Pescadores na praia",
+    "sk": "Rybári na brehu",
+    "tr": "Kıyıda balıkçılar",
+    "uk": "Рибалки на березі"
+  },
+  "collection": "riviere",
+  "color": "white",
+  "seed": "#c1baa8",
+  "tone": "light",
+  "source": {
+    "text": "Henri Rivière, Le Juif errant (Clairs de lune), 1896",
+    "url": "https://clevelandart.org/art/2003.397.6"
+  }
+}

@@ -1,0 +1,27 @@
+{
+  "name": {
+    "en": "Mount Fuji",
+    "ar": "جبل فوجي",
+    "cs": "Fudži",
+    "de": "Fudschi",
+    "es": "Monte Fuji",
+    "fr": "Mont Fuji",
+    "he": "הר פוג'י",
+    "hu": "Fudzsi",
+    "it": "Monte Fuji",
+    "nl": "Fuji",
+    "pl": "Góra Fudżi",
+    "pt-BR": "Monte Fuji",
+    "sk": "Fudži",
+    "tr": "Fuji Dağı",
+    "uk": "Фудзі"
+  },
+  "collection": "sekka",
+  "color": "orange",
+  "seed": "#c5a779",
+  "tone": "light",
+  "source": {
+    "text": "Kamisaka Sekka, Momoyogusa (A World of Things), 1909–1910",
+    "url": "https://clevelandart.org/art/1988.23.1.13"
+  }
+}

@@ -1,0 +1,28 @@
+{
+  "name": {
+    "en": "Boat at sunset",
+    "ar": "قارب عند الغروب",
+    "cs": "Loďka při západu",
+    "de": "Boot im Abendrot",
+    "es": "Barca al atardecer",
+    "fr": "Barque au couchant",
+    "he": "סירה בשקיעה",
+    "hu": "Csónak naplementekor",
+    "it": "Barca al tramonto",
+    "nl": "Boot bij zonsondergang",
+    "pl": "Łódź o zachodzie słońca",
+    "pt-BR": "Barco ao pôr do sol",
+    "sk": "Čln pri západe slnka",
+    "tr": "Gün batımında tekne",
+    "uk": "Човен на заході сонця"
+  },
+  "collection": "riviere",
+  "color": "green",
+  "seed": "#bbc297",
+  "tone": "light",
+  "source": {
+    "text": "Henri Rivière, Sunset, from The Enchanted Hours, 1901",
+    "url": "https://collections.artsmia.org/art/115009",
+    "rights": "https://search.artsmia.org/id/115009"
+  }
+}

@@ -1,0 +1,27 @@
+{
+  "name": {
+    "en": "Fan and flowers",
+    "ar": "مروحة وأزهار",
+    "cs": "Vějíř a květy",
+    "de": "Fächer und Blüten",
+    "es": "Abanico y flores",
+    "fr": "Éventail et fleurs",
+    "he": "מניפה ופרחים",
+    "hu": "Legyező és virágok",
+    "it": "Ventaglio e fiori",
+    "nl": "Waaier en bloemen",
+    "pl": "Wachlarz i kwiaty",
+    "pt-BR": "Leque e flores",
+    "sk": "Vejár a kvety",
+    "tr": "Yelpaze ve çiçekler",
+    "uk": "Віяло та квіти"
+  },
+  "collection": "kimono",
+  "color": "blue",
+  "seed": "#405264",
+  "tone": "dark",
+  "source": {
+    "text": "Anonymous, Japan, silk kosode fragment, flowers and leaves on blue, 1736-1740; Rijksmuseum, AK-MAK-477",
+    "url": "https://www.rijksmuseum.nl/en/collection/AK-MAK-477"
+  }
+}

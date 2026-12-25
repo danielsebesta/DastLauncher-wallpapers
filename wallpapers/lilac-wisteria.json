@@ -1,0 +1,28 @@
+{
+  "name": {
+    "en": "Wisteria",
+    "ar": "الوستارية",
+    "cs": "Vistárie",
+    "de": "Blauregen",
+    "es": "Glicinia",
+    "fr": "Glycine",
+    "he": "ויסטריה",
+    "hu": "Lilaakác",
+    "it": "Glicine",
+    "nl": "Blauweregen",
+    "pl": "Glicynia",
+    "pt-BR": "Glicínia",
+    "sk": "Vistéria",
+    "tr": "Mor salkım",
+    "uk": "Гліцинія"
+  },
+  "collection": "art-nouveau",
+  "color": "violet",
+  "seed": "#a4a07b",
+  "tone": "dark",
+  "source": {
+    "text": "Maurice Pillard Verneuil, in Eugène Grasset, La plante et ses applications ornementales, 1896, plate 47",
+    "url": "https://archive.org/details/planteetsesappl00Gras/page/n88",
+    "rights": "https://library.si.edu/digital-library/book/planteetsesappl00gras"
+  }
+}

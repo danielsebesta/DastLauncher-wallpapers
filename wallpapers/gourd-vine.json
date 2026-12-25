@@ -1,0 +1,28 @@
+{
+  "name": {
+    "en": "Gourds",
+    "ar": "قرع",
+    "cs": "Tykve",
+    "de": "Kürbisse",
+    "es": "Calabazas",
+    "fr": "Coloquintes",
+    "he": "דלועים",
+    "hu": "Lopótökök",
+    "it": "Zucche",
+    "nl": "Kalebassen",
+    "pl": "Tykwy",
+    "pt-BR": "Cabaças",
+    "sk": "Tekvice",
+    "tr": "Su kabakları",
+    "uk": "Гарбузи"
+  },
+  "collection": "art-nouveau",
+  "color": "green",
+  "seed": "#e5bf38",
+  "tone": "dark",
+  "source": {
+    "text": "Maurice Pillard Verneuil, in Eugène Grasset, La plante et ses applications ornementales, 1896, plate 14",
+    "url": "https://archive.org/details/planteetsesappl00Gras/page/n32",
+    "rights": "https://library.si.edu/digital-library/book/planteetsesappl00gras"
+  }
+}

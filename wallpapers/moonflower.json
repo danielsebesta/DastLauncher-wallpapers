@@ -1,0 +1,27 @@
+{
+  "name": {
+    "en": "Moonflower",
+    "ar": "زهرة القمر",
+    "cs": "Měsíční květ",
+    "de": "Mondblume",
+    "es": "Flor de luna",
+    "fr": "Fleur de lune",
+    "he": "פרח הירח",
+    "hu": "Holdvirág",
+    "it": "Fiore di luna",
+    "nl": "Maanbloem",
+    "pl": "Księżycowy kwiat",
+    "pt-BR": "Flor-da-lua",
+    "sk": "Mesačný kvet",
+    "tr": "Ay çiçeği",
+    "uk": "Місячна квітка"
+  },
+  "collection": "art-nouveau",
+  "color": "orange",
+  "seed": "#cd7e41",
+  "tone": "dark",
+  "source": {
+    "text": "Koloman Moser, pattern design for the furnishing fabric \"Mondblume\", for Die Quelle, about 1901; MAK, Vienna",
+    "url": "https://sammlung.mak.at/de/collect/musterentwurf-zu-moebelstoff-mondblume-meauquettes-weberei-fuer-martin-gerlachs-die-quelle_126624"
+  }
+}

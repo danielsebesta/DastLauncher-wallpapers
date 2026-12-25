@@ -1,0 +1,27 @@
+{
+  "name": {
+    "en": "Swallows",
+    "ar": "السنونو",
+    "cs": "Vlaštovky",
+    "de": "Schwalben",
+    "es": "Golondrinas",
+    "fr": "Hirondelles",
+    "he": "סנוניות",
+    "hu": "Fecskék",
+    "it": "Rondini",
+    "nl": "Zwaluwen",
+    "pl": "Jaskółki",
+    "pt-BR": "Andorinhas",
+    "sk": "Lastovičky",
+    "tr": "Kırlangıçlar",
+    "uk": "Ластівки"
+  },
+  "collection": "art-nouveau",
+  "color": "yellow",
+  "seed": "#080912",
+  "tone": "dark",
+  "source": {
+    "text": "Koloman Moser, pattern design for the decorated paper \"Ein Marientag\", for Die Quelle, 1901; MAK, Vienna",
+    "url": "https://sammlung.mak.at/de/collect/musterentwurf-zu-ein-marientag-buntpapier-fuer-martin-gerlachs-die-quelle_151027"
+  }
+}

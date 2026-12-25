@@ -1,0 +1,27 @@
+{
+  "name": {
+    "en": "Moon and wave",
+    "ar": "القمر والموجة",
+    "cs": "Měsíc a vlna",
+    "de": "Mond und Welle",
+    "es": "Luna y ola",
+    "fr": "Lune et vague",
+    "he": "ירח וגל",
+    "hu": "Hold és hullám",
+    "it": "Luna e onda",
+    "nl": "Maan en golf",
+    "pl": "Księżyc i fala",
+    "pt-BR": "Lua e onda",
+    "sk": "Mesiac a vlna",
+    "tr": "Ay ve dalga",
+    "uk": "Місяць і хвиля"
+  },
+  "collection": "sekka",
+  "color": "blue",
+  "seed": "#273a44",
+  "tone": "dark",
+  "source": {
+    "text": "Kamisaka Sekka, Momoyogusa (A World of Things), 1909–1910",
+    "url": "https://clevelandart.org/art/1988.23.1.7"
+  }
+}

@@ -1,0 +1,27 @@
+{
+  "name": {
+    "en": "Tree at dusk",
+    "ar": "شجرة عند الغسق",
+    "cs": "Strom za soumraku",
+    "de": "Baum in der Dämmerung",
+    "es": "Árbol al anochecer",
+    "fr": "Arbre au crépuscule",
+    "he": "עץ בין ערביים",
+    "hu": "Fa alkonyatkor",
+    "it": "Albero al crepuscolo",
+    "nl": "Boom in de schemering",
+    "pl": "Drzewo o zmierzchu",
+    "pt-BR": "Árvore ao anoitecer",
+    "sk": "Strom za súmraku",
+    "tr": "Alacakaranlıkta ağaç",
+    "uk": "Дерево в сутінках"
+  },
+  "collection": "riviere",
+  "color": "blue",
+  "seed": "#3e4850",
+  "tone": "dark",
+  "source": {
+    "text": "Henri Rivière, L'Enfant prodigue, 1895",
+    "url": "https://clevelandart.org/art/2003.396.h"
+  }
+}

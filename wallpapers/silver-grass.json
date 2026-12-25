@@ -1,0 +1,27 @@
+{
+  "name": {
+    "en": "Silver grass",
+    "ar": "عشب فضي",
+    "cs": "Ozdobnice",
+    "de": "Chinaschilf",
+    "es": "Hierba plateada",
+    "fr": "Herbes argentées",
+    "he": "עשב כסוף",
+    "hu": "Ezüstfű",
+    "it": "Erba d'argento",
+    "nl": "Zilvergras",
+    "pl": "Miskant",
+    "pt-BR": "Capim prateado",
+    "sk": "Ozdobnica",
+    "tr": "Gümüş otu",
+    "uk": "Міскантус"
+  },
+  "collection": "sekka",
+  "color": "white",
+  "seed": "#6f6a5e",
+  "tone": "light",
+  "source": {
+    "text": "Kamisaka Sekka, Momoyogusa (A World of Things), 1909–1910",
+    "url": "https://clevelandart.org/art/1988.23.2.9"
+  }
+}

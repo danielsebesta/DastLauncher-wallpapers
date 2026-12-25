@@ -1,0 +1,28 @@
+{
+  "name": {
+    "en": "Nasturtium",
+    "ar": "أبو خنجر",
+    "cs": "Lichořeřišnice",
+    "de": "Kapuzinerkresse",
+    "es": "Capuchina",
+    "fr": "Capucine",
+    "he": "כובע הנזיר",
+    "hu": "Sarkantyúka",
+    "it": "Nasturzio",
+    "nl": "Oost-Indische kers",
+    "pl": "Nasturcja",
+    "pt-BR": "Capuchinha",
+    "sk": "Kapucínka",
+    "tr": "Latin çiçeği",
+    "uk": "Красоля"
+  },
+  "collection": "art-nouveau",
+  "color": "green",
+  "seed": "#838632",
+  "tone": "dark",
+  "source": {
+    "text": "Maurice Pillard Verneuil, in Eugène Grasset, La plante et ses applications ornementales, 1896, plate 41",
+    "url": "https://archive.org/details/planteetsesappl00Gras/page/n80",
+    "rights": "https://library.si.edu/digital-library/book/planteetsesappl00gras"
+  }
+}

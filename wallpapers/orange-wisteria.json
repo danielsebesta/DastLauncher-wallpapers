@@ -1,0 +1,27 @@
+{
+  "name": {
+    "en": "Orange wisteria",
+    "ar": "وستارية برتقالية",
+    "cs": "Oranžová vistárie",
+    "de": "Oranger Blauregen",
+    "es": "Glicinia naranja",
+    "fr": "Glycine orange",
+    "he": "ויסטריה כתומה",
+    "hu": "Narancsszín lilaakác",
+    "it": "Glicine arancione",
+    "nl": "Oranje blauweregen",
+    "pl": "Pomarańczowa glicynia",
+    "pt-BR": "Glicínia laranja",
+    "sk": "Oranžová vistéria",
+    "tr": "Turuncu salkım",
+    "uk": "Помаранчева гліцинія"
+  },
+  "collection": "kimono",
+  "color": "orange",
+  "seed": "#9a693c",
+  "tone": "dark",
+  "source": {
+    "text": "Anonymous, Japan, silk kosode fragment, flowers and leaves on dark brown, 1772-1781; Rijksmuseum, AK-MAK-473",
+    "url": "https://www.rijksmuseum.nl/en/collection/AK-MAK-473"
+  }
+}

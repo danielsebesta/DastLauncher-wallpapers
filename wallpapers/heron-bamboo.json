@@ -1,0 +1,27 @@
+{
+  "name": {
+    "en": "Herons and bamboo",
+    "ar": "مالك الحزين والخيزران",
+    "cs": "Volavky a bambus",
+    "de": "Reiher und Bambus",
+    "es": "Garzas y bambú",
+    "fr": "Hérons et bambou",
+    "he": "אנפות ובמבוק",
+    "hu": "Gémek és bambusz",
+    "it": "Aironi e bambù",
+    "nl": "Reigers en bamboe",
+    "pl": "Czaple i bambus",
+    "pt-BR": "Garças e bambu",
+    "sk": "Volavky a bambus",
+    "tr": "Balıkçıllar ve bambu",
+    "uk": "Чаплі й бамбук"
+  },
+  "collection": "kimono",
+  "color": "blue",
+  "seed": "#3c5164",
+  "tone": "dark",
+  "source": {
+    "text": "Anonymous, Japan, silk kosode fragment, bamboo, plum blossom and herons on blue, 1864; Rijksmuseum, AK-MAK-464",
+    "url": "https://www.rijksmuseum.nl/en/collection/AK-MAK-464"
+  }
+}

@@ -1,0 +1,27 @@
+{
+  "name": {
+    "en": "Blossom branch",
+    "ar": "غصن مزهر",
+    "cs": "Rozkvetlá větev",
+    "de": "Blütenzweig",
+    "es": "Rama en flor",
+    "fr": "Branche fleurie",
+    "he": "ענף פורח",
+    "hu": "Virágzó ág",
+    "it": "Ramo fiorito",
+    "nl": "Bloesemtak",
+    "pl": "Kwitnąca gałąź",
+    "pt-BR": "Ramo florido",
+    "sk": "Rozkvitnutá vetva",
+    "tr": "Çiçekli dal",
+    "uk": "Квітуча гілка"
+  },
+  "collection": "kimono",
+  "color": "white",
+  "seed": "#928257",
+  "tone": "light",
+  "source": {
+    "text": "Anonymous, Japan, silk kosode fragment, embroidered flowers on beige, 1844-1848; Rijksmuseum, AK-MAK-482",
+    "url": "https://www.rijksmuseum.nl/en/collection/AK-MAK-482"
+  }
+}

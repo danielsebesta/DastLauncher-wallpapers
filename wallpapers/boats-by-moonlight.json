@@ -1,0 +1,27 @@
+{
+  "name": {
+    "en": "Boats by moonlight",
+    "ar": "قوارب في ضوء القمر",
+    "cs": "Lodě v měsíčním světle",
+    "de": "Boote im Mondlicht",
+    "es": "Barcas a la luz de la luna",
+    "fr": "Barques au clair de lune",
+    "he": "סירות לאור ירח",
+    "hu": "Csónakok holdfényben",
+    "it": "Barche al chiaro di luna",
+    "nl": "Boten bij maanlicht",
+    "pl": "Łodzie w świetle księżyca",
+    "pt-BR": "Barcos ao luar",
+    "sk": "Člny v mesačnom svite",
+    "tr": "Ay ışığında tekneler",
+    "uk": "Човни в місячному світлі"
+  },
+  "collection": "riviere",
+  "color": "blue",
+  "seed": "#236884",
+  "tone": "dark",
+  "source": {
+    "text": "Henri Rivière, La Marche à l'étoile, 1890",
+    "url": "https://clevelandart.org/art/2003.395.n"
+  }
+}

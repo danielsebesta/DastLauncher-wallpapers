@@ -1,0 +1,27 @@
+{
+  "name": {
+    "en": "Cranes and pines",
+    "ar": "كراكي وصنوبر",
+    "cs": "Jeřábi v borovicích",
+    "de": "Kraniche und Kiefern",
+    "es": "Grullas y pinos",
+    "fr": "Grues et pins",
+    "he": "עגורים ואורנים",
+    "hu": "Darvak és fenyők",
+    "it": "Gru e pini",
+    "nl": "Kraanvogels en dennen",
+    "pl": "Żurawie i sosny",
+    "pt-BR": "Grous e pinheiros",
+    "sk": "Žeriavy v boroviciach",
+    "tr": "Turnalar ve çamlar",
+    "uk": "Журавлі та сосни"
+  },
+  "collection": "sekka",
+  "color": "orange",
+  "seed": "#c5b08e",
+  "tone": "light",
+  "source": {
+    "text": "Kamisaka Sekka, Momoyogusa (A World of Things), 1909–1910",
+    "url": "https://clevelandart.org/art/1988.23.2.8"
+  }
+}

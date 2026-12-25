@@ -1,0 +1,27 @@
+{
+  "name": {
+    "en": "Tie-dye lattice",
+    "ar": "شبكة مصبوغة بالربط",
+    "cs": "Batikovaná mříž",
+    "de": "Batikgitter",
+    "es": "Rombos teñidos",
+    "fr": "Treillis noué-teint",
+    "he": "סריג בצביעת קשירה",
+    "hu": "Batikolt rácsminta",
+    "it": "Reticolo tie-dye",
+    "nl": "Geknoopverfd ruitwerk",
+    "pl": "Batikowana krata",
+    "pt-BR": "Treliça tie-dye",
+    "sk": "Batikovaná mriežka",
+    "tr": "Bağlama boyalı kafes",
+    "uk": "Вузликовий візерунок"
+  },
+  "collection": "kimono",
+  "color": "white",
+  "seed": "#887b4c",
+  "tone": "dark",
+  "source": {
+    "text": "Anonymous, Japan, silk kosode fragment, geometric motifs and embroidery on black silk damask, 1624-1643; Rijksmuseum, AK-MAK-401",
+    "url": "https://www.rijksmuseum.nl/en/collection/AK-MAK-401"
+  }
+}

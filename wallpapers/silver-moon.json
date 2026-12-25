@@ -1,0 +1,27 @@
+{
+  "name": {
+    "en": "Silver moon",
+    "ar": "قمر فضي",
+    "cs": "Stříbrný měsíc",
+    "de": "Silbermond",
+    "es": "Luna de plata",
+    "fr": "Lune d'argent",
+    "he": "ירח כסוף",
+    "hu": "Ezüst hold",
+    "it": "Luna d'argento",
+    "nl": "Zilveren maan",
+    "pl": "Srebrny księżyc",
+    "pt-BR": "Lua prateada",
+    "sk": "Strieborný mesiac",
+    "tr": "Gümüş ay",
+    "uk": "Срібний місяць"
+  },
+  "collection": "sekka",
+  "color": "white",
+  "seed": "#cebb8d",
+  "tone": "light",
+  "source": {
+    "text": "Kamisaka Sekka, Momoyogusa (A World of Things), 1909–1910",
+    "url": "https://clevelandart.org/art/1988.23.1.11"
+  }
+}

@@ -1,0 +1,27 @@
+{
+  "name": {
+    "en": "Full moon",
+    "ar": "البدر",
+    "cs": "Úplněk",
+    "de": "Vollmond",
+    "es": "Luna llena",
+    "fr": "Pleine lune",
+    "he": "ירח מלא",
+    "hu": "Telihold",
+    "it": "Luna piena",
+    "nl": "Volle maan",
+    "pl": "Pełnia",
+    "pt-BR": "Lua cheia",
+    "sk": "Spln",
+    "tr": "Dolunay",
+    "uk": "Повний місяць"
+  },
+  "collection": "riviere",
+  "color": "blue",
+  "seed": "#1d496d",
+  "tone": "dark",
+  "source": {
+    "text": "Henri Rivière, La Marche à l'étoile, 1890",
+    "url": "https://clevelandart.org/art/2003.395.o"
+  }
+}

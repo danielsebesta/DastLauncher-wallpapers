@@ -1,0 +1,27 @@
+{
+  "name": {
+    "en": "Small waves",
+    "ar": "أمواج صغيرة",
+    "cs": "Drobné vlny",
+    "de": "Kleine Wellen",
+    "es": "Olas pequeñas",
+    "fr": "Vaguelettes",
+    "he": "גלים קטנים",
+    "hu": "Apró hullámok",
+    "it": "Piccole onde",
+    "nl": "Kleine golven",
+    "pl": "Drobne fale",
+    "pt-BR": "Pequenas ondas",
+    "sk": "Drobné vlny",
+    "tr": "Küçük dalgalar",
+    "uk": "Дрібні хвилі"
+  },
+  "collection": "sekka",
+  "color": "white",
+  "seed": "#a49c8a",
+  "tone": "light",
+  "source": {
+    "text": "Kamisaka Sekka, Momoyogusa (A World of Things), 1909–1910",
+    "url": "https://clevelandart.org/art/1988.23.2.20"
+  }
+}

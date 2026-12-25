@@ -1,0 +1,28 @@
+{
+  "name": {
+    "en": "Lighthouse",
+    "ar": "منارة",
+    "cs": "Maják",
+    "de": "Leuchtturm",
+    "es": "Faro",
+    "fr": "Phare",
+    "he": "מגדלור",
+    "hu": "Világítótorony",
+    "it": "Faro",
+    "nl": "Vuurtoren",
+    "pl": "Latarnia morska",
+    "pt-BR": "Farol",
+    "sk": "Maják",
+    "tr": "Deniz feneri",
+    "uk": "Маяк"
+  },
+  "collection": "riviere",
+  "color": "yellow",
+  "seed": "#e3ca99",
+  "tone": "light",
+  "source": {
+    "text": "Henri Rivière, Le Calme plat, La Féerie des heures, 1902",
+    "url": "https://collections.artsmia.org/art/114945",
+    "rights": "https://search.artsmia.org/id/114945"
+  }
+}

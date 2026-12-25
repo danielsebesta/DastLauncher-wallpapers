@@ -1,0 +1,27 @@
+{
+  "name": {
+    "en": "Weeping willow",
+    "ar": "صفصاف باك",
+    "cs": "Smuteční vrba",
+    "de": "Trauerweide",
+    "es": "Sauce llorón",
+    "fr": "Saule pleureur",
+    "he": "ערבה בוכייה",
+    "hu": "Szomorúfűz",
+    "it": "Salice piangente",
+    "nl": "Treurwilg",
+    "pl": "Wierzba płacząca",
+    "pt-BR": "Salgueiro-chorão",
+    "sk": "Smútočná vŕba",
+    "tr": "Salkım söğüt",
+    "uk": "Плакуча верба"
+  },
+  "collection": "kimono",
+  "color": "green",
+  "seed": "#5c6958",
+  "tone": "dark",
+  "source": {
+    "text": "Anonymous, Japan, silk kosode fragment, weeping willow and other plants on green crêpe, 1781-1789; Rijksmuseum, AK-MAK-486",
+    "url": "https://www.rijksmuseum.nl/en/collection/AK-MAK-486"
+  }
+}

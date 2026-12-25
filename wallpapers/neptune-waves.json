@@ -1,0 +1,27 @@
+{
+  "name": {
+    "en": "Neptune",
+    "ar": "نبتون",
+    "cs": "Neptun",
+    "de": "Neptun",
+    "es": "Neptuno",
+    "fr": "Neptune",
+    "he": "נפטון",
+    "hu": "Neptun",
+    "it": "Nettuno",
+    "nl": "Neptunus",
+    "pl": "Neptun",
+    "pt-BR": "Netuno",
+    "sk": "Neptún",
+    "tr": "Neptün",
+    "uk": "Нептун"
+  },
+  "collection": "art-nouveau",
+  "color": "blue",
+  "seed": "#3275b1",
+  "tone": "dark",
+  "source": {
+    "text": "Koloman Moser, design for a woven floor covering \"Neptun\", about 1900; MAK, Vienna",
+    "url": "https://sammlung.mak.at/de/collect/entwurf-fuer-ein-muster-fuer-den-gewebten-bodenbelag-neptun_158470"
+  }
+}

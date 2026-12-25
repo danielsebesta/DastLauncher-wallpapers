@@ -1,0 +1,27 @@
+{
+  "name": {
+    "en": "Ships in fog",
+    "ar": "سفن في الضباب",
+    "cs": "Lodě v mlze",
+    "de": "Schiffe im Nebel",
+    "es": "Barcos en la niebla",
+    "fr": "Bateaux dans la brume",
+    "he": "ספינות בערפל",
+    "hu": "Hajók a ködben",
+    "it": "Navi nella nebbia",
+    "nl": "Schepen in de mist",
+    "pl": "Statki we mgle",
+    "pt-BR": "Barcos na névoa",
+    "sk": "Lode v hmle",
+    "tr": "Sisteki gemiler",
+    "uk": "Кораблі в тумані"
+  },
+  "collection": "riviere",
+  "color": "green",
+  "seed": "#92ada1",
+  "tone": "light",
+  "source": {
+    "text": "Henri Rivière, L'Enfant prodigue, 1895",
+    "url": "https://clevelandart.org/art/2003.396.l"
+  }
+}

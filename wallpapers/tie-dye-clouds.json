@@ -1,0 +1,27 @@
+{
+  "name": {
+    "en": "Tie-dye clouds",
+    "ar": "غيوم مصبوغة بالربط",
+    "cs": "Batikované mraky",
+    "de": "Batikwolken",
+    "es": "Nubes teñidas",
+    "fr": "Nuages noués-teints",
+    "he": "עננים בצביעת קשירה",
+    "hu": "Batikolt felhők",
+    "it": "Nuvole tie-dye",
+    "nl": "Geknoopverfde wolken",
+    "pl": "Batikowane chmury",
+    "pt-BR": "Nuvens tie-dye",
+    "sk": "Batikované oblaky",
+    "tr": "Bağlama boyalı bulutlar",
+    "uk": "Вузликові хмари"
+  },
+  "collection": "kimono",
+  "color": "orange",
+  "seed": "#956235",
+  "tone": "dark",
+  "source": {
+    "text": "Anonymous, Japan, silk kosode fragment, printed and tie-dyed decoration on red-brown, 1688-1703; Rijksmuseum, AK-MAK-488",
+    "url": "https://www.rijksmuseum.nl/en/collection/AK-MAK-488"
+  }
+}

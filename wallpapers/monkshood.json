@@ -1,0 +1,28 @@
+{
+  "name": {
+    "en": "Monkshood",
+    "ar": "خانق الذئب",
+    "cs": "Oměj",
+    "de": "Eisenhut",
+    "es": "Acónito",
+    "fr": "Aconit",
+    "he": "אקוניטון",
+    "hu": "Sisakvirág",
+    "it": "Aconito",
+    "nl": "Monnikskap",
+    "pl": "Tojad",
+    "pt-BR": "Acônito",
+    "sk": "Prilbica",
+    "tr": "Kurtboğan",
+    "uk": "Аконіт"
+  },
+  "collection": "art-nouveau",
+  "color": "green",
+  "seed": "#35230a",
+  "tone": "dark",
+  "source": {
+    "text": "Maurice Pillard Verneuil, in Eugène Grasset, La plante et ses applications ornementales, 1896, plate 56",
+    "url": "https://archive.org/details/planteetsesappl00Gras/page/n104",
+    "rights": "https://library.si.edu/digital-library/book/planteetsesappl00gras"
+  }
+}

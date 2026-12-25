@@ -1,0 +1,27 @@
+{
+  "name": {
+    "en": "Autumn leaves",
+    "ar": "أوراق الخريف",
+    "cs": "Podzimní listí",
+    "de": "Herbstlaub",
+    "es": "Hojas de otoño",
+    "fr": "Feuilles d’automne",
+    "he": "עלי שלכת",
+    "hu": "Őszi levelek",
+    "it": "Foglie d’autunno",
+    "nl": "Herfstbladeren",
+    "pl": "Jesienne liście",
+    "pt-BR": "Folhas de outono",
+    "sk": "Jesenné lístie",
+    "tr": "Sonbahar yaprakları",
+    "uk": "Осіннє листя"
+  },
+  "collection": "kimono",
+  "color": "pink",
+  "seed": "#a46a5c",
+  "tone": "dark",
+  "source": {
+    "text": "Anonymous, Japan, silk kosode fragment, mountain landscape with autumn leaves and bamboo on pink, 1804-1818; Rijksmuseum, AK-MAK-491",
+    "url": "https://www.rijksmuseum.nl/en/collection/AK-MAK-491"
+  }
+}

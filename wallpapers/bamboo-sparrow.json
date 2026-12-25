@@ -1,0 +1,27 @@
+{
+  "name": {
+    "en": "Sparrow and bamboo",
+    "ar": "عصفور وخيزران",
+    "cs": "Vrabec a bambus",
+    "de": "Spatz und Bambus",
+    "es": "Gorrión y bambú",
+    "fr": "Moineau et bambou",
+    "he": "דרור ובמבוק",
+    "hu": "Veréb és bambusz",
+    "it": "Passero e bambù",
+    "nl": "Mus en bamboe",
+    "pl": "Wróbel i bambus",
+    "pt-BR": "Pardal e bambu",
+    "sk": "Vrabec a bambus",
+    "tr": "Serçe ve bambu",
+    "uk": "Горобець і бамбук"
+  },
+  "collection": "sekka",
+  "color": "green",
+  "seed": "#c1b39b",
+  "tone": "light",
+  "source": {
+    "text": "Kamisaka Sekka, Momoyogusa (A World of Things), 1909–1910",
+    "url": "https://clevelandart.org/art/1988.23.1.20"
+  }
+}
