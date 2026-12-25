@@ -1,0 +1,28 @@
+{
+  "name": {
+    "en": "Blue river",
+    "ar": "نهر أزرق",
+    "cs": "Modrá řeka",
+    "de": "Blauer Fluss",
+    "es": "Río azul",
+    "fr": "Rivière bleue",
+    "he": "נהר כחול",
+    "hu": "Kék folyó",
+    "it": "Fiume blu",
+    "nl": "Blauwe rivier",
+    "pl": "Niebieska rzeka",
+    "pt-BR": "Rio azul",
+    "sk": "Modrá rieka",
+    "tr": "Mavi nehir",
+    "uk": "Синя річка"
+  },
+  "collection": "meanders",
+  "color": "blue",
+  "seed": "#2b6dd3",
+  "tone": "dark",
+  "source": {
+    "text": "Harold N. Fisk for the Mississippi River Commission, Geological Investigation of the Alluvial Valley of the Lower Mississippi River, plate 22, sheet 8, 1944",
+    "url": "https://lmvmapping.erdc.usace.army.mil/geologichistory",
+    "rights": "https://lmvmapping.erdc.usace.army.mil/about"
+  }
+}

@@ -1,0 +1,28 @@
+{
+  "name": {
+    "en": "Gullies",
+    "ar": "أخاديد",
+    "cs": "Strže",
+    "de": "Rinnen",
+    "es": "Cárcavas",
+    "fr": "Ravines",
+    "he": "ערוצים",
+    "hu": "Vízmosások",
+    "it": "Canaloni",
+    "nl": "Geulen",
+    "pl": "Żleby",
+    "pt-BR": "Ravinas",
+    "sk": "Strže",
+    "tr": "Oyuntular",
+    "uk": "Яри"
+  },
+  "collection": "mars",
+  "color": "blue",
+  "seed": "#341514",
+  "tone": "dark",
+  "source": {
+    "text": "NASA/JPL-Caltech/University of Arizona, HiRISE PSP_001578_1425, gullies on a crater wall at 37° S 207° E, Mars, 2006",
+    "url": "https://www.uahirise.org/PSP_001578_1425",
+    "rights": "https://www.uahirise.org/media/usage.php"
+  }
+}

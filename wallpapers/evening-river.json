@@ -1,0 +1,28 @@
+{
+  "name": {
+    "en": "Evening river",
+    "ar": "نهر المساء",
+    "cs": "Večerní řeka",
+    "de": "Abendfluss",
+    "es": "Río al atardecer",
+    "fr": "Rivière du soir",
+    "he": "נהר ערב",
+    "hu": "Esti folyó",
+    "it": "Fiume di sera",
+    "nl": "Avondrivier",
+    "pl": "Wieczorna rzeka",
+    "pt-BR": "Rio ao entardecer",
+    "sk": "Večerná rieka",
+    "tr": "Akşam nehri",
+    "uk": "Вечірня річка"
+  },
+  "collection": "meanders",
+  "color": "pink",
+  "seed": "#3b0c27",
+  "tone": "dark",
+  "source": {
+    "text": "Harold N. Fisk for the Mississippi River Commission, Geological Investigation of the Alluvial Valley of the Lower Mississippi River, plate 22, sheet 10, 1944",
+    "url": "https://lmvmapping.erdc.usace.army.mil/geologichistory",
+    "rights": "https://lmvmapping.erdc.usace.army.mil/about"
+  }
+}

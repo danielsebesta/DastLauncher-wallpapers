@@ -1,0 +1,28 @@
+{
+  "name": {
+    "en": "Two rivers",
+    "ar": "نهران",
+    "cs": "Dvě řeky",
+    "de": "Zwei Flüsse",
+    "es": "Dos ríos",
+    "fr": "Deux rivières",
+    "he": "שני נהרות",
+    "hu": "Két folyó",
+    "it": "Due fiumi",
+    "nl": "Twee rivieren",
+    "pl": "Dwie rzeki",
+    "pt-BR": "Dois rios",
+    "sk": "Dve rieky",
+    "tr": "İki nehir",
+    "uk": "Дві річки"
+  },
+  "collection": "meanders",
+  "color": "violet",
+  "seed": "#1a163a",
+  "tone": "dark",
+  "source": {
+    "text": "Harold N. Fisk for the Mississippi River Commission, Geological Investigation of the Alluvial Valley of the Lower Mississippi River, plate 22, sheet 1, 1944",
+    "url": "https://lmvmapping.erdc.usace.army.mil/geologichistory",
+    "rights": "https://lmvmapping.erdc.usace.army.mil/about"
+  }
+}

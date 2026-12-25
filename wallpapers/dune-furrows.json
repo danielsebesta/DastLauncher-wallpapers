@@ -1,0 +1,28 @@
+{
+  "name": {
+    "en": "Dune furrows",
+    "ar": "أخاديد الكثبان",
+    "cs": "Brázdy v duně",
+    "de": "Dünenrinnen",
+    "es": "Surcos de duna",
+    "fr": "Sillons de dune",
+    "he": "חריצים בדיונה",
+    "hu": "Dűnebarázdák",
+    "it": "Solchi di duna",
+    "nl": "Duingeulen",
+    "pl": "Bruzdy na wydmie",
+    "pt-BR": "Sulcos na duna",
+    "sk": "Brázdy v dune",
+    "tr": "Kumul olukları",
+    "uk": "Борозни на дюні"
+  },
+  "collection": "mars",
+  "color": "violet",
+  "seed": "#3d2b5e",
+  "tone": "dark",
+  "source": {
+    "text": "NASA/JPL-Caltech/University of Arizona, HiRISE PSP_004038_1255, dunes in Russell Crater, Mars, 2007",
+    "url": "https://www.uahirise.org/PSP_004038_1255",
+    "rights": "https://www.uahirise.org/media/usage.php"
+  }
+}

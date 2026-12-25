@@ -1,0 +1,28 @@
+{
+  "name": {
+    "en": "Frosted dunes",
+    "ar": "كثبان مكسوة بالصقيع",
+    "cs": "Ojíněné duny",
+    "de": "Bereifte Dünen",
+    "es": "Dunas escarchadas",
+    "fr": "Dunes givrées",
+    "he": "דיונות כפור",
+    "hu": "Deres dűnék",
+    "it": "Dune brinate",
+    "nl": "Berijpte duinen",
+    "pl": "Oszronione wydmy",
+    "pt-BR": "Dunas com geada",
+    "sk": "Osrienené duny",
+    "tr": "Kırağılı kumullar",
+    "uk": "Дюни в інеї"
+  },
+  "collection": "mars",
+  "color": "red",
+  "seed": "#c44939",
+  "tone": "dark",
+  "source": {
+    "text": "NASA/JPL-Caltech/University of Arizona, HiRISE ESP_024103_2565, dunes near the north pole of Mars, 2011",
+    "url": "https://www.uahirise.org/ESP_024103_2565",
+    "rights": "https://www.uahirise.org/media/usage.php"
+  }
+}

@@ -1,0 +1,28 @@
+{
+  "name": {
+    "en": "Dust devil tracks",
+    "ar": "آثار الزوابع",
+    "cs": "Stopy rarášků",
+    "de": "Staubteufelspuren",
+    "es": "Huellas de remolinos",
+    "fr": "Traces de tourbillons",
+    "he": "עקבות עלעולים",
+    "hu": "Porördögök nyomai",
+    "it": "Tracce di vortici",
+    "nl": "Stofhoossporen",
+    "pl": "Ślady wirów pyłowych",
+    "pt-BR": "Rastros de redemoinhos",
+    "sk": "Stopy prašných vírov",
+    "tr": "Toz şeytanı izleri",
+    "uk": "Сліди пилових вихорів"
+  },
+  "collection": "mars",
+  "color": "blue",
+  "seed": "#30535b",
+  "tone": "dark",
+  "source": {
+    "text": "NASA/JPL-Caltech/University of Arizona, HiRISE PSP_004038_1255, dunes in Russell Crater, Mars, 2007",
+    "url": "https://www.uahirise.org/PSP_004038_1255",
+    "rights": "https://www.uahirise.org/media/usage.php"
+  }
+}

@@ -1,0 +1,28 @@
+{
+  "name": {
+    "en": "Layered crater",
+    "ar": "فوهة طبقية",
+    "cs": "Vrstevnatý kráter",
+    "de": "Schichtkrater",
+    "es": "Cráter estratificado",
+    "fr": "Cratère stratifié",
+    "he": "מכתש שכבות",
+    "hu": "Réteges kráter",
+    "it": "Cratere stratificato",
+    "nl": "Gelaagde krater",
+    "pl": "Warstwowy krater",
+    "pt-BR": "Cratera em camadas",
+    "sk": "Vrstevnatý kráter",
+    "tr": "Katmanlı krater",
+    "uk": "Шаруватий кратер"
+  },
+  "collection": "mars",
+  "color": "orange",
+  "seed": "#3c2112",
+  "tone": "dark",
+  "source": {
+    "text": "NASA/JPL-Caltech/University of Arizona, HiRISE ESP_032836_1790, layers in Schiaparelli Crater, Mars, 2013",
+    "url": "https://www.uahirise.org/ESP_032836_1790",
+    "rights": "https://www.uahirise.org/media/usage.php"
+  }
+}

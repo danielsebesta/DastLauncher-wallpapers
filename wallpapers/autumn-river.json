@@ -1,0 +1,28 @@
+{
+  "name": {
+    "en": "Autumn river",
+    "ar": "نهر الخريف",
+    "cs": "Podzimní řeka",
+    "de": "Herbstfluss",
+    "es": "Río de otoño",
+    "fr": "Rivière d'automne",
+    "he": "נהר סתווי",
+    "hu": "Őszi folyó",
+    "it": "Fiume d'autunno",
+    "nl": "Herfstrivier",
+    "pl": "Jesienna rzeka",
+    "pt-BR": "Rio de outono",
+    "sk": "Jesenná rieka",
+    "tr": "Sonbahar nehri",
+    "uk": "Осіння річка"
+  },
+  "collection": "meanders",
+  "color": "orange",
+  "seed": "#b4381f",
+  "tone": "dark",
+  "source": {
+    "text": "Harold N. Fisk for the Mississippi River Commission, Geological Investigation of the Alluvial Valley of the Lower Mississippi River, plate 22, sheet 2, 1944",
+    "url": "https://lmvmapping.erdc.usace.army.mil/geologichistory",
+    "rights": "https://lmvmapping.erdc.usace.army.mil/about"
+  }
+}

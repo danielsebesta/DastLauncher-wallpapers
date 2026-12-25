@@ -1,0 +1,28 @@
+{
+  "name": {
+    "en": "Golden river",
+    "ar": "نهر ذهبي",
+    "cs": "Zlatá řeka",
+    "de": "Goldener Fluss",
+    "es": "Río dorado",
+    "fr": "Rivière dorée",
+    "he": "נהר זהוב",
+    "hu": "Arany folyó",
+    "it": "Fiume dorato",
+    "nl": "Gouden rivier",
+    "pl": "Złota rzeka",
+    "pt-BR": "Rio dourado",
+    "sk": "Zlatá rieka",
+    "tr": "Altın nehir",
+    "uk": "Золота річка"
+  },
+  "collection": "meanders",
+  "color": "yellow",
+  "seed": "#f0b74a",
+  "tone": "dark",
+  "source": {
+    "text": "Harold N. Fisk for the Mississippi River Commission, Geological Investigation of the Alluvial Valley of the Lower Mississippi River, plate 22, sheet 15, 1944",
+    "url": "https://lmvmapping.erdc.usace.army.mil/geologichistory",
+    "rights": "https://lmvmapping.erdc.usace.army.mil/about"
+  }
+}

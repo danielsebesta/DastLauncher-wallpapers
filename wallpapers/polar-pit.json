@@ -1,0 +1,28 @@
+{
+  "name": {
+    "en": "Polar pit",
+    "ar": "حفرة قطبية",
+    "cs": "Polární prohlubeň",
+    "de": "Eismulde",
+    "es": "Hoyo polar",
+    "fr": "Creux polaire",
+    "he": "שקע קוטבי",
+    "hu": "Sarki mélyedés",
+    "it": "Fossa polare",
+    "nl": "Poolkuil",
+    "pl": "Polarne zagłębienie",
+    "pt-BR": "Depressão polar",
+    "sk": "Polárna priehlbina",
+    "tr": "Kutup çukuru",
+    "uk": "Полярна западина"
+  },
+  "collection": "mars",
+  "color": "white",
+  "seed": "#aeb4c3",
+  "tone": "light",
+  "source": {
+    "text": "NASA/JPL-Caltech/University of Arizona, HiRISE PSP_004989_0945, Swiss cheese terrain, south pole of Mars, 2007",
+    "url": "https://www.uahirise.org/PSP_004989_0945",
+    "rights": "https://www.uahirise.org/media/usage.php"
+  }
+}

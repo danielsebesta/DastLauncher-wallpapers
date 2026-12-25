@@ -1,0 +1,28 @@
+{
+  "name": {
+    "en": "Ice crater",
+    "ar": "فوهة جليدية",
+    "cs": "Ledový kráter",
+    "de": "Eiskrater",
+    "es": "Cráter de hielo",
+    "fr": "Cratère de glace",
+    "he": "מכתש קרח",
+    "hu": "Jégkráter",
+    "it": "Cratere di ghiaccio",
+    "nl": "IJskrater",
+    "pl": "Lodowy krater",
+    "pt-BR": "Cratera de gelo",
+    "sk": "Ľadový kráter",
+    "tr": "Buz krateri",
+    "uk": "Крижаний кратер"
+  },
+  "collection": "mars",
+  "color": "yellow",
+  "seed": "#946204",
+  "tone": "dark",
+  "source": {
+    "text": "NASA/JPL-Caltech/University of Arizona, HiRISE ESP_025840_2240, new crater in Arcadia Planitia, Mars, 2012",
+    "url": "https://www.uahirise.org/ESP_025840_2240",
+    "rights": "https://www.uahirise.org/media/usage.php"
+  }
+}

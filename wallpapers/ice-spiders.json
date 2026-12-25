@@ -1,0 +1,28 @@
+{
+  "name": {
+    "en": "Ice spiders",
+    "ar": "عناكب جليدية",
+    "cs": "Ledoví pavouci",
+    "de": "Eisspinnen",
+    "es": "Arañas de hielo",
+    "fr": "Araignées de glace",
+    "he": "עכבישי קרח",
+    "hu": "Jégpókok",
+    "it": "Ragni di ghiaccio",
+    "nl": "IJsspinnen",
+    "pl": "Lodowe pająki",
+    "pt-BR": "Aranhas de gelo",
+    "sk": "Ľadové pavúky",
+    "tr": "Buz örümcekleri",
+    "uk": "Крижані павуки"
+  },
+  "collection": "mars",
+  "color": "red",
+  "seed": "#430e10",
+  "tone": "dark",
+  "source": {
+    "text": "NASA/JPL-Caltech/University of Arizona, HiRISE ESP_020914_0930, araneiform terrain near the south pole of Mars, 2011",
+    "url": "https://www.uahirise.org/ESP_020914_0930",
+    "rights": "https://www.uahirise.org/media/usage.php"
+  }
+}

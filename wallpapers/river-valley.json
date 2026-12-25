@@ -1,0 +1,28 @@
+{
+  "name": {
+    "en": "River valley",
+    "ar": "وادي النهر",
+    "cs": "Údolí řeky",
+    "de": "Flusstal",
+    "es": "Valle del río",
+    "fr": "Vallée fluviale",
+    "he": "עמק הנהר",
+    "hu": "Folyóvölgy",
+    "it": "Valle fluviale",
+    "nl": "Rivierdal",
+    "pl": "Dolina rzeki",
+    "pt-BR": "Vale do rio",
+    "sk": "Údolie rieky",
+    "tr": "Nehir vadisi",
+    "uk": "Долина річки"
+  },
+  "collection": "meanders",
+  "color": "green",
+  "seed": "#4f5448",
+  "tone": "light",
+  "source": {
+    "text": "Harold N. Fisk for the Mississippi River Commission, Geological Investigation of the Alluvial Valley of the Lower Mississippi River, plate 22, sheet 3, 1944",
+    "url": "https://lmvmapping.erdc.usace.army.mil/geologichistory",
+    "rights": "https://lmvmapping.erdc.usace.army.mil/about"
+  }
+}

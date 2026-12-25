@@ -1,0 +1,28 @@
+{
+  "name": {
+    "en": "Polar cliff",
+    "ar": "جرف قطبي",
+    "cs": "Polární útes",
+    "de": "Polarklippe",
+    "es": "Acantilado polar",
+    "fr": "Falaise polaire",
+    "he": "צוק קוטבי",
+    "hu": "Sarki szirt",
+    "it": "Falesia polare",
+    "nl": "Poolklif",
+    "pl": "Polarne urwisko",
+    "pt-BR": "Penhasco polar",
+    "sk": "Polárny útes",
+    "tr": "Kutup uçurumu",
+    "uk": "Полярний обрив"
+  },
+  "collection": "mars",
+  "color": "yellow",
+  "seed": "#0c113f",
+  "tone": "dark",
+  "source": {
+    "text": "NASA/JPL-Caltech/University of Arizona, HiRISE PSP_001334_2645, scarp at the head of Chasma Boreale, Mars, 2006",
+    "url": "https://www.uahirise.org/PSP_001334_2645",
+    "rights": "https://www.uahirise.org/media/usage.php"
+  }
+}

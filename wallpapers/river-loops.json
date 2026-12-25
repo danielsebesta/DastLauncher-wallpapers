@@ -1,0 +1,28 @@
+{
+  "name": {
+    "en": "River loops",
+    "ar": "منعطفات النهر",
+    "cs": "Říční zákruty",
+    "de": "Flussschleifen",
+    "es": "Curvas del río",
+    "fr": "Boucles de rivière",
+    "he": "פיתולי הנהר",
+    "hu": "Folyókanyarok",
+    "it": "Anse del fiume",
+    "nl": "Rivierbochten",
+    "pl": "Zakola rzeki",
+    "pt-BR": "Curvas do rio",
+    "sk": "Riečne zákruty",
+    "tr": "Nehir kıvrımları",
+    "uk": "Закрути річки"
+  },
+  "collection": "meanders",
+  "color": "red",
+  "seed": "#ecd665",
+  "tone": "light",
+  "source": {
+    "text": "Harold N. Fisk for the Mississippi River Commission, Geological Investigation of the Alluvial Valley of the Lower Mississippi River, plate 22, sheet 14, 1944",
+    "url": "https://lmvmapping.erdc.usace.army.mil/geologichistory",
+    "rights": "https://lmvmapping.erdc.usace.army.mil/about"
+  }
+}

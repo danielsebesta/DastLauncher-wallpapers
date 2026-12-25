@@ -1,0 +1,28 @@
+{
+  "name": {
+    "en": "Lone dune",
+    "ar": "كثيب وحيد",
+    "cs": "Osamělá duna",
+    "de": "Einsame Düne",
+    "es": "Duna solitaria",
+    "fr": "Dune solitaire",
+    "he": "דיונה בודדה",
+    "hu": "Magányos dűne",
+    "it": "Duna solitaria",
+    "nl": "Eenzaam duin",
+    "pl": "Samotna wydma",
+    "pt-BR": "Duna solitária",
+    "sk": "Osamelá duna",
+    "tr": "Yalnız kumul",
+    "uk": "Самотня дюна"
+  },
+  "collection": "mars",
+  "color": "pink",
+  "seed": "#c6a494",
+  "tone": "dark",
+  "source": {
+    "text": "NASA/JPL-Caltech/University of Arizona, HiRISE ESP_029660_1350, apostrophe dunes at 45° S 331° E, Mars, 2012",
+    "url": "https://www.uahirise.org/ESP_029660_1350",
+    "rights": "https://www.uahirise.org/media/usage.php"
+  }
+}

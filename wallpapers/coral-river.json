@@ -1,0 +1,28 @@
+{
+  "name": {
+    "en": "Coral river",
+    "ar": "نهر مرجاني",
+    "cs": "Korálová řeka",
+    "de": "Korallenfluss",
+    "es": "Río de coral",
+    "fr": "Rivière corail",
+    "he": "נהר אלמוג",
+    "hu": "Korallfolyó",
+    "it": "Fiume corallo",
+    "nl": "Koraalrivier",
+    "pl": "Koralowa rzeka",
+    "pt-BR": "Rio de coral",
+    "sk": "Koralová rieka",
+    "tr": "Mercan nehri",
+    "uk": "Коралова річка"
+  },
+  "collection": "meanders",
+  "color": "green",
+  "seed": "#15808a",
+  "tone": "dark",
+  "source": {
+    "text": "Harold N. Fisk for the Mississippi River Commission, Geological Investigation of the Alluvial Valley of the Lower Mississippi River, plate 22, sheet 11, 1944",
+    "url": "https://lmvmapping.erdc.usace.army.mil/geologichistory",
+    "rights": "https://lmvmapping.erdc.usace.army.mil/about"
+  }
+}

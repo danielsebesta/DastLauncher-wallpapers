@@ -1,0 +1,28 @@
+{
+  "name": {
+    "en": "Forest river",
+    "ar": "نهر الغابة",
+    "cs": "Lesní řeka",
+    "de": "Waldfluss",
+    "es": "Río del bosque",
+    "fr": "Rivière forestière",
+    "he": "נהר היער",
+    "hu": "Erdei folyó",
+    "it": "Fiume del bosco",
+    "nl": "Bosrivier",
+    "pl": "Leśna rzeka",
+    "pt-BR": "Rio da floresta",
+    "sk": "Lesná rieka",
+    "tr": "Orman nehri",
+    "uk": "Лісова річка"
+  },
+  "collection": "meanders",
+  "color": "green",
+  "seed": "#5a8e39",
+  "tone": "dark",
+  "source": {
+    "text": "Harold N. Fisk for the Mississippi River Commission, Geological Investigation of the Alluvial Valley of the Lower Mississippi River, plate 22, sheet 9, 1944",
+    "url": "https://lmvmapping.erdc.usace.army.mil/geologichistory",
+    "rights": "https://lmvmapping.erdc.usace.army.mil/about"
+  }
+}

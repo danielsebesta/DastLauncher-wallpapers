@@ -1,0 +1,28 @@
+{
+  "name": {
+    "en": "Polar dune",
+    "ar": "كثيب قطبي",
+    "cs": "Polární duna",
+    "de": "Polardüne",
+    "es": "Duna polar",
+    "fr": "Dune polaire",
+    "he": "דיונה קוטבית",
+    "hu": "Sarki dűne",
+    "it": "Duna polare",
+    "nl": "Poolduin",
+    "pl": "Wydma polarna",
+    "pt-BR": "Duna polar",
+    "sk": "Polárna duna",
+    "tr": "Kutup kumulu",
+    "uk": "Полярна дюна"
+  },
+  "collection": "mars",
+  "color": "white",
+  "seed": "#f9f4e8",
+  "tone": "light",
+  "source": {
+    "text": "NASA/JPL-Caltech/University of Arizona, HiRISE ESP_018011_2565, dunes near the north pole of Mars, 2010",
+    "url": "https://www.uahirise.org/ESP_018011_2565",
+    "rights": "https://www.uahirise.org/media/usage.php"
+  }
+}

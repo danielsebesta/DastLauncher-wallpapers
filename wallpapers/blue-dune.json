@@ -1,0 +1,28 @@
+{
+  "name": {
+    "en": "Blue dune",
+    "ar": "كثيب أزرق",
+    "cs": "Modrá duna",
+    "de": "Blaue Düne",
+    "es": "Duna azul",
+    "fr": "Dune bleue",
+    "he": "דיונה כחולה",
+    "hu": "Kék dűne",
+    "it": "Duna blu",
+    "nl": "Blauw duin",
+    "pl": "Niebieska wydma",
+    "pt-BR": "Duna azul",
+    "sk": "Modrá duna",
+    "tr": "Mavi kumul",
+    "uk": "Синя дюна"
+  },
+  "collection": "mars",
+  "color": "blue",
+  "seed": "#4056d0",
+  "tone": "dark",
+  "source": {
+    "text": "NASA/JPL-Caltech/University of Arizona, HiRISE ESP_023327_2065, dust devil tracks at 26° N 57° E, Mars, 2011",
+    "url": "https://www.uahirise.org/ESP_023327_2065",
+    "rights": "https://www.uahirise.org/media/usage.php"
+  }
+}

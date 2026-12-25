@@ -1,0 +1,28 @@
+{
+  "name": {
+    "en": "Frosty ridge",
+    "ar": "حافة الصقيع",
+    "cs": "Ojíněný hřeben",
+    "de": "Bereifter Kamm",
+    "es": "Cresta escarchada",
+    "fr": "Crête givrée",
+    "he": "רכס כפור",
+    "hu": "Deres gerinc",
+    "it": "Cresta brinata",
+    "nl": "Berijpte duinkam",
+    "pl": "Oszroniony grzbiet",
+    "pt-BR": "Crista com geada",
+    "sk": "Osrienený hrebeň",
+    "tr": "Kırağılı sırt",
+    "uk": "Гребінь в інеї"
+  },
+  "collection": "mars",
+  "color": "red",
+  "seed": "#c6442e",
+  "tone": "dark",
+  "source": {
+    "text": "NASA/JPL-Caltech/University of Arizona, HiRISE ESP_045614_1330, dunes in Kaiser Crater, Mars, 2016",
+    "url": "https://www.uahirise.org/ESP_045614_1330",
+    "rights": "https://www.uahirise.org/media/usage.php"
+  }
+}
