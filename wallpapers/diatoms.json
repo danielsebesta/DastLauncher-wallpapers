@@ -1,0 +1,26 @@
+{
+  "name": {
+    "en": "Diatoms",
+    "ar": "دياتومات",
+    "cs": "Rozsivky",
+    "de": "Kieselalgen",
+    "es": "Diatomeas",
+    "fr": "Diatomées",
+    "he": "צורניות",
+    "hu": "Kovamoszatok",
+    "it": "Diatomee",
+    "nl": "Kiezelwieren",
+    "pl": "Okrzemki",
+    "pt-BR": "Diatomáceas",
+    "sk": "Rozsievky",
+    "tr": "Diatomlar",
+    "uk": "Діатомові водорості"
+  },
+  "collection": "life",
+  "color": "orange",
+  "seed": "#e1ad5c",
+  "source": {
+    "text": "Ernst Haeckel, Kunstformen der Natur, 1904",
+    "url": "https://commons.wikimedia.org/wiki/File:Haeckel_Diatomea.jpg"
+  }
+}

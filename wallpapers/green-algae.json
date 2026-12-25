@@ -1,0 +1,26 @@
+{
+  "name": {
+    "en": "Green algae",
+    "ar": "طحالب خضراء",
+    "cs": "Zelené řasy",
+    "de": "Grünalgen",
+    "es": "Algas verdes",
+    "fr": "Algues vertes",
+    "he": "אצות ירוקות",
+    "hu": "Zöldmoszatok",
+    "it": "Alghe verdi",
+    "nl": "Groenwieren",
+    "pl": "Zielenice",
+    "pt-BR": "Algas verdes",
+    "sk": "Zelené riasy",
+    "tr": "Yeşil algler",
+    "uk": "Зелені водорості"
+  },
+  "collection": "life",
+  "color": "green",
+  "seed": "#7f9a66",
+  "source": {
+    "text": "Ernst Haeckel, Kunstformen der Natur, 1904",
+    "url": "https://commons.wikimedia.org/wiki/File:Haeckel_Melethallia.jpg"
+  }
+}

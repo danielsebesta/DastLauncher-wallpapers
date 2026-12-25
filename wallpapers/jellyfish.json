@@ -1,0 +1,26 @@
+{
+  "name": {
+    "en": "Jellyfish",
+    "ar": "قناديل البحر",
+    "cs": "Medúzy",
+    "de": "Quallen",
+    "es": "Medusas",
+    "fr": "Méduses",
+    "he": "מדוזות",
+    "hu": "Medúzák",
+    "it": "Meduse",
+    "nl": "Kwallen",
+    "pl": "Meduzy",
+    "pt-BR": "Águas-vivas",
+    "sk": "Medúzy",
+    "tr": "Denizanaları",
+    "uk": "Медузи"
+  },
+  "collection": "life",
+  "color": "blue",
+  "seed": "#326488",
+  "source": {
+    "text": "Ernst Haeckel, Kunstformen der Natur, 1904",
+    "url": "https://commons.wikimedia.org/wiki/File:Haeckel_Leptomedusae.jpg"
+  }
+}

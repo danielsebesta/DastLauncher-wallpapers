@@ -1,0 +1,26 @@
+{
+  "name": {
+    "en": "Lace star",
+    "ar": "نجمة الدانتيل",
+    "cs": "Krajková hvězda",
+    "de": "Stern aus Spitze",
+    "es": "Estrella de encaje",
+    "fr": "Étoile de dentelle",
+    "he": "כוכב תחרה",
+    "hu": "Csipkecsillag",
+    "it": "Stella di pizzo",
+    "nl": "Kanten ster",
+    "pl": "Koronkowa gwiazda",
+    "pt-BR": "Estrela de renda",
+    "sk": "Čipková hviezda",
+    "tr": "Dantel yıldız",
+    "uk": "Мереживна зірка"
+  },
+  "collection": "life",
+  "color": "violet",
+  "seed": "#a06ceb",
+  "source": {
+    "text": "Ernst Haeckel, Kunstformen der Natur, 1904",
+    "url": "https://commons.wikimedia.org/wiki/File:Haeckel_Phaeodaria_61.jpg"
+  }
+}

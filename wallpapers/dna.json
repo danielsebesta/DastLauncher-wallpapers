@@ -1,0 +1,26 @@
+{
+  "name": {
+    "en": "DNA",
+    "ar": "الحمض النووي",
+    "cs": "DNA",
+    "de": "DNA",
+    "es": "ADN",
+    "fr": "ADN",
+    "he": "DNA",
+    "hu": "DNS",
+    "it": "DNA",
+    "nl": "DNA",
+    "pl": "DNA",
+    "pt-BR": "DNA",
+    "sk": "DNA",
+    "tr": "DNA",
+    "uk": "ДНК"
+  },
+  "collection": "life",
+  "color": "blue",
+  "seed": "#4175c7",
+  "source": {
+    "text": "Protein Data Bank, 1BNA",
+    "url": "https://www.rcsb.org/structure/1BNA"
+  }
+}

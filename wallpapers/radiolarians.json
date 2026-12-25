@@ -1,0 +1,26 @@
+{
+  "name": {
+    "en": "Radiolarians",
+    "ar": "شعاعيات",
+    "cs": "Mřížovci",
+    "de": "Strahlentierchen",
+    "es": "Radiolarios",
+    "fr": "Radiolaires",
+    "he": "קרנוניות",
+    "hu": "Sugárállatkák",
+    "it": "Radiolari",
+    "nl": "Stralendiertjes",
+    "pl": "Promienice",
+    "pt-BR": "Radiolários",
+    "sk": "Mrežovce",
+    "tr": "Işınlılar",
+    "uk": "Радіолярії"
+  },
+  "collection": "life",
+  "color": "red",
+  "seed": "#5a2329",
+  "source": {
+    "text": "Ernst Haeckel, Kunstformen der Natur, 1904",
+    "url": "https://commons.wikimedia.org/wiki/File:Haeckel_Spumellaria.jpg"
+  }
+}
