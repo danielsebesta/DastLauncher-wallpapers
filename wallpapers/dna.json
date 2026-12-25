@@ -19,6 +19,7 @@
   "collection": "life",
   "color": "blue",
   "seed": "#4175c7",
+  "tone": "dark",
   "source": {
     "text": "Protein Data Bank, 1BNA",
     "url": "https://www.rcsb.org/structure/1BNA"

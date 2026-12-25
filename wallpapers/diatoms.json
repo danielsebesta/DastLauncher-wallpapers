@@ -19,6 +19,7 @@
   "collection": "life",
   "color": "orange",
   "seed": "#e1ad5c",
+  "tone": "dark",
   "source": {
     "text": "Ernst Haeckel, Kunstformen der Natur, 1904",
     "url": "https://commons.wikimedia.org/wiki/File:Haeckel_Diatomea.jpg"

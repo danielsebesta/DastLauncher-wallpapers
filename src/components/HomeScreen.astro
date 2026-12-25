@@ -7,9 +7,10 @@ import type { Translator } from '../lib/strings';
 interface Props {
   locale: Locale;
   strings: Translator;
+  tone: 'dark' | 'light';
 }
 
-const { locale, strings } = Astro.props;
+const { locale, strings, tone } = Astro.props;
 const { apps, time, date, letters } = homeScreen(locale, strings);
 const digits = time
   .filter(({ type }) => type !== 'dayPeriod')
@@ -18,7 +19,7 @@ const digits = time
   .trim();
 ---
 
-<div class="home" aria-hidden="true">
+<div class="home" data-tone={tone} aria-hidden="true">
   <p class="status">
     <span>{digits}</span>
     <Icon name="wifi" />
@@ -68,6 +69,12 @@ const digits = time
     forced-color-adjust: none;
     user-select: none;
     pointer-events: none;
+  }
+
+  .home[data-tone='light'] {
+    background: rgb(0 0 0 / 0.25);
+    color: #141414;
+    text-shadow: 0 calc(1 * var(--dp)) calc(4 * var(--dp)) rgb(255 255 255 / 0.48);
   }
 
   .status {
@@ -181,6 +188,10 @@ const digits = time
 
   .rail :global(.icon-star) {
     color: var(--md-primary-fixed-dim);
+  }
+
+  [data-tone='light'] .rail :global(.icon-star) {
+    color: var(--md-on-primary-fixed-variant);
   }
 
   .action {

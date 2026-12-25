@@ -2,6 +2,7 @@ import { fileURLToPath } from 'node:url';
 import type { APIRoute } from 'astro';
 import sharp from 'sharp';
 import { DEFAULT_SEED, schemeFrom } from '../../lib/scheme';
+import { COLLECTIONS } from '../../lib/collections';
 import { originalFile, wallpapers } from '../../lib/wallpapers';
 
 const CANVAS = { width: 1200, height: 630 };
@@ -20,7 +21,9 @@ const tile = (slug: string) =>
     .toBuffer();
 
 export const GET: APIRoute = async () => {
-  const slugs = wallpapers.slice(0, SHOWN).map(({ slug }) => slug);
+  const slugs = COLLECTIONS.flatMap(
+    (id) => wallpapers.find(({ collection }) => collection === id)?.slug ?? [],
+  ).slice(0, SHOWN);
   const row = slugs.length * (TILE.width + TILE.gap) - TILE.gap;
   const tiles = await Promise.all(
     slugs.map(async (slug, index) => ({

@@ -1,9 +1,10 @@
 import sharp from 'sharp';
-import { HEIGHT, WIDTH } from './wallpaper-rules.mjs';
+import { HEIGHT, MAX_BYTES, WIDTH } from './wallpaper-rules.mjs';
 
 const GRAIN = 2.5;
 const PRESET_WITHOUT_SMOOTHING = 'icon';
-const WEBP = { quality: 98, effort: 6, smartSubsample: true, preset: PRESET_WITHOUT_SMOOTHING };
+const QUALITIES = [98, 95, 92, 88, 84, 80, 75, 70];
+const WEBP = { effort: 6, smartSubsample: true, preset: PRESET_WITHOUT_SMOOTHING };
 
 export async function encodeWallpaper(picture) {
   const { data, info } = await sharp(picture)
@@ -14,7 +15,13 @@ export async function encodeWallpaper(picture) {
     .raw()
     .toBuffer({ resolveWithObject: true });
   const { width, height, channels } = info;
-  return sharp(withGrain(data), { raw: { width, height, channels } }).webp(WEBP).toBuffer();
+  const pixels = withGrain(data);
+  let wallpaper;
+  for (const quality of QUALITIES) {
+    wallpaper = await sharp(pixels, { raw: { width, height, channels } }).webp({ ...WEBP, quality }).toBuffer();
+    if (wallpaper.length <= MAX_BYTES) break;
+  }
+  return wallpaper;
 }
 
 function withGrain(samples) {

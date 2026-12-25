@@ -19,6 +19,7 @@
   "collection": "life",
   "color": "violet",
   "seed": "#4c2642",
+  "tone": "dark",
   "source": {
     "text": "Broad Institute, Image Data Resource idr0080",
     "url": "https://commons.wikimedia.org/wiki/File:Image_Data_Resource_-_idr0080_-_11550334.jpg"

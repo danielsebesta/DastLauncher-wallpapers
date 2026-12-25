@@ -19,6 +19,7 @@
   "collection": "life",
   "color": "orange",
   "seed": "#1d1022",
+  "tone": "dark",
   "source": {
     "text": "CDC / Janice Carr, Public Health Image Library 9757",
     "url": "https://commons.wikimedia.org/wiki/File:Micrococcus_luteus_9757.jpeg"

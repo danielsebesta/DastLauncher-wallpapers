@@ -11,6 +11,7 @@ interface Details {
   color: Color;
   seed: string;
   source: Source;
+  tone: 'dark' | 'light';
 }
 
 export interface Wallpaper extends Details {

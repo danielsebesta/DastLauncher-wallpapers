@@ -27,7 +27,7 @@ const { locale, strings, wallpaper } = Astro.props;
     loading="eager"
     fetchpriority="high"
   />
-  <HomeScreen locale={locale} strings={strings} />
+  <HomeScreen locale={locale} strings={strings} tone={wallpaper.tone} />
 </div>
 
 <style>

@@ -8,13 +8,14 @@ import { GENERATED } from '../../src/lib/sources.ts';
 import { parseObject } from './json.mjs';
 import { hashDistance, pictureHash } from './picture-hash.mjs';
 import { isSrgbProfile } from './srgb-profile.mjs';
+import { TONES } from './tone.mjs';
 import { HEIGHT, MAX_BYTES, SEED, SLUG, SLUG_HINT, WIDTH } from './wallpaper-rules.mjs';
 
 const FOLDER = 'wallpapers';
 const WALLPAPER_FILE = /^(.+)\.(webp|json)$/;
-const DETAIL_KEYS = ['name', 'collection', 'color', 'seed', 'source'];
+const DETAIL_KEYS = ['name', 'collection', 'color', 'seed', 'tone', 'source'];
 const LANGUAGES = LOCALES.map((locale) => locale.lang);
-const NEAR_DUPLICATE_DISTANCE = 10;
+const NEAR_DUPLICATE_DISTANCE = 8;
 
 export async function checkWallpapers(root, report) {
   const folder = join(root, FOLDER);
@@ -76,17 +77,19 @@ function checkDetails(text, file, add) {
   if (!SEED.test(details.seed)) {
     add(file, `The seed ${JSON.stringify(details.seed)} is not a six-digit color such as "#992422".`);
   }
+  if (!TONES.includes(details.tone)) add(file, `The tone ${JSON.stringify(details.tone)} is neither ${TONES.join(' nor ')}.`);
   if (!isSource(details.source)) {
-    add(file, `The source is neither "${GENERATED}" nor an object with a text and an https url.`);
+    add(file, `The source is neither "${GENERATED}" nor an object with a text, an https url and, if needed, an https address for the rights.`);
   }
   checkNames(details.name, file, add);
 }
 
 function isSource(source) {
   if (source === GENERATED) return true;
-  const { text, url, ...rest } = source ?? {};
+  const { text, url, rights = url, ...rest } = source ?? {};
   const hasText = typeof text === 'string' && text !== '' && text.trim() === text;
-  return hasText && URL.parse(url)?.protocol === 'https:' && Object.keys(rest).length === 0;
+  const hasAddresses = [url, rights].every((address) => URL.parse(address)?.protocol === 'https:');
+  return hasText && hasAddresses && Object.keys(rest).length === 0;
 }
 
 function checkNames(names, file, add) {

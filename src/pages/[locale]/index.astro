@@ -1,4 +1,5 @@
 ---
+import CollectionLinks from '../../components/CollectionLinks.astro';
 import ColorFilter from '../../components/ColorFilter.astro';
 import WallpaperGrid from '../../components/WallpaperGrid.astro';
 import Page from '../../layouts/Page.astro';
@@ -22,10 +23,14 @@ const collections = COLLECTIONS.map((id) => ({
   id,
   members: wallpapers.filter((wallpaper) => wallpaper.collection === id),
 })).filter(({ members }) => members.length > 0);
-const hidden = COLORS.flatMap((color) => [
-  `main:has(#color-${color}:checked) li:not([data-color=${color}])`,
-  `main:has(#color-${color}:checked) section:not(:has([data-color=${color}]))`,
-]);
+const hidden = COLORS.flatMap((color) => {
+  const filtered = `main:has(#color-${color}:checked)`;
+  const empty = collections.filter(({ members }) => members.every((wallpaper) => wallpaper.color !== color));
+  return [
+    `${filtered} .grid li:not([data-color=${color}])`,
+    ...empty.map(({ id }) => `${filtered} [data-collection=${id}]`),
+  ];
+});
 ---
 
 <Page
@@ -45,8 +50,9 @@ const hidden = COLORS.flatMap((color) => [
       wallpapers.length > 0 ? (
         <>
           <ColorFilter strings={strings} wallpapers={wallpapers} />
+          <CollectionLinks strings={strings} collections={collections.map(({ id }) => id)} />
           {collections.map(({ id, members }, index) => (
-            <section aria-labelledby={id}>
+            <section aria-labelledby={id} data-collection={id}>
               <h2 id={id}>{strings.text(`collection.${id}`)}</h2>
               <WallpaperGrid locale={locale} wallpapers={members} isFirst={index === 0} />
             </section>
@@ -72,6 +78,13 @@ const hidden = COLORS.flatMap((color) => [
 
   h2 {
     margin-block: 20px 12px;
+    scroll-margin-block-start: 68px;
     font: var(--title-medium);
+  }
+
+  @media (min-width: 600px) {
+    h2 {
+      scroll-margin-block-start: 16px;
+    }
   }
 </style>

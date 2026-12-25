@@ -42,8 +42,8 @@ The arguments are:
 1. the picture
 2. a slug for the address
 3. the English name
-4. the collection: `life` or `plants`
-5. the colour: `red`, `pink`, `orange`, `green`, `blue`, `violet` or `white`
+4. the collection: one of those in `src/lib/collections.ts`
+5. the colour: `red`, `pink`, `orange`, `yellow`, `green`, `blue`, `violet` or `white`
 6. the source: `nano-banana-3` for a generated picture, otherwise the author, the work and the year, followed by the address where the original is
 
 The picture must have the ratio 9:20 and at least 1440 × 3200 pixels.
@@ -51,7 +51,9 @@ The picture must have the ratio 9:20 and at least 1440 × 3200 pixels.
 The command writes two files, and nothing else needs editing:
 
 - `wallpapers/wild-rose.webp`, the picture as visitors download it
-- `wallpapers/wild-rose.json`, its name, collection, colour and source, and the seed for the colours of its page
+- `wallpapers/wild-rose.json`, its name, collection, colour and source, the seed for the colours of its page, and its tone, which decides whether the preview shows white or black text
+
+If the page of the original does not state the rights itself, add the address that does as `rights` to `source`. A new collection needs its id in `src/lib/collections.ts` and its title as `collection.<id>` in every language.
 
 Names in other languages go into the same JSON file. A language without a name shows the English one. Read [CONTRIBUTING.md](CONTRIBUTING.md) before you open a pull request.
 
@@ -70,9 +72,9 @@ The site speaks the 15 languages of the launcher: English, Czech, Slovak, German
 The page of each wallpaper says where its picture comes from, and so does `source` in its JSON file:
 
 - **Generated:** the plants were made with Nano Banana 3 (Google Gemini). They are not photographs.
-- **From open archives:** the other pictures are made from works in the public domain or under CC0. Parts were cut out, recoloured and composed for a phone, so their colours are not the real ones.
+- **From open archives:** the other pictures are made from works in the public domain or under CC0. They were cropped, extended and composed for a phone, and many were recoloured, so do not take their colours for the real ones. DNA is drawn from the positions of the atoms in [1BNA](https://www.rcsb.org/structure/1BNA).
 
-All of them were upscaled with [Upscayl](https://github.com/upscayl/upscayl), except DNA, which is drawn from the positions of the atoms in [1BNA](https://www.rcsb.org/structure/1BNA).
+The plants and the pictures with a small original were upscaled with [Upscayl](https://github.com/upscayl/upscayl).
 
 | Part | Licence |
 |---|---|

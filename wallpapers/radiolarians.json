@@ -19,6 +19,7 @@
   "collection": "life",
   "color": "red",
   "seed": "#5a2329",
+  "tone": "dark",
   "source": {
     "text": "Ernst Haeckel, Kunstformen der Natur, 1904",
     "url": "https://commons.wikimedia.org/wiki/File:Haeckel_Spumellaria.jpg"

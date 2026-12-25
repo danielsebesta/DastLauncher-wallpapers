@@ -19,6 +19,7 @@
   "collection": "life",
   "color": "green",
   "seed": "#7f9a66",
+  "tone": "dark",
   "source": {
     "text": "Ernst Haeckel, Kunstformen der Natur, 1904",
     "url": "https://commons.wikimedia.org/wiki/File:Haeckel_Melethallia.jpg"

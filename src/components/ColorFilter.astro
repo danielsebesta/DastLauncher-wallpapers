@@ -48,16 +48,25 @@ const options = [
 <style>
   fieldset {
     display: flex;
-    flex-wrap: wrap;
-    column-gap: 6px;
+    gap: 6px;
     min-inline-size: 0;
-    margin: 0;
-    padding: 0;
+    margin: 0 calc(-1 * var(--margin));
+    padding: 0 var(--margin);
     border: 0;
+    overflow-x: auto;
+    scrollbar-width: none;
+  }
+
+  @media (min-width: 600px) {
+    fieldset {
+      flex-wrap: wrap;
+      row-gap: 0;
+    }
   }
 
   label {
     position: relative;
+    flex: none;
     padding-block: 4px;
     cursor: pointer;
   }
@@ -129,6 +138,7 @@ const options = [
     --red: #c5302b;
     --pink: #cf4a8b;
     --orange: #e0791b;
+    --yellow: #e3b81f;
     --green: #5d8036;
     --blue: #2f73c9;
     --violet: #7259c4;
@@ -153,6 +163,10 @@ const options = [
 
   [data-swatch='orange'] {
     --swatch: var(--orange);
+  }
+
+  [data-swatch='yellow'] {
+    --swatch: var(--yellow);
   }
 
   [data-swatch='green'] {

@@ -19,5 +19,6 @@
   "collection": "plants",
   "color": "red",
   "seed": "#992423",
+  "tone": "dark",
   "source": "nano-banana-3"
 }

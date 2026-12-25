@@ -6,9 +6,12 @@ import { COLORS } from '../src/lib/colors.ts';
 import { GENERATED } from '../src/lib/sources.ts';
 import { encodeWallpaper } from './lib/encode-wallpaper.mjs';
 import { seedOf } from './lib/seed.mjs';
+import { toneOf } from './lib/tone.mjs';
 import { HEIGHT, MAX_BYTES, SLUG, SLUG_HINT, WIDTH } from './lib/wallpaper-rules.mjs';
 
-const USAGE = `Usage: npm run add -- <picture> <slug> "<English name>" <${COLLECTIONS.join('|')}> <${COLORS.join('|')}> <${GENERATED} | "<source>" <https address>>`;
+const USAGE = `Usage: npm run add -- <picture> <slug> "<English name>" <collection> <color> <${GENERATED} | "<source>" <https address>>
+Collections: ${COLLECTIONS.join(', ')}
+Colors: ${COLORS.join(', ')}`;
 const ROOT = join(import.meta.dirname, '..');
 
 class Refusal extends Error {}
@@ -45,7 +48,8 @@ async function addWallpaper([path, slug, name, collection, color, origin, url, .
   }
   const seed = await seedOf(wallpaper);
   const source = isGenerated ? GENERATED : { text: origin.trim(), url };
-  const details = { name: { en: name.trim() }, collection, color, seed, source };
+  const tone = await toneOf(wallpaper);
+  const details = { name: { en: name.trim() }, collection, color, seed, tone, source };
 
   await writeFile(files[0], wallpaper, { flag: 'wx' });
   await writeFile(files[1], `${JSON.stringify(details, null, 2)}\n`, { flag: 'wx' });
