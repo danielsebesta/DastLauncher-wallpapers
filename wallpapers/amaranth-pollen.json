@@ -1,0 +1,27 @@
+{
+  "name": {
+    "en": "Amaranth pollen",
+    "ar": "حبوب لقاح الأمارانث",
+    "cs": "Pyl laskavce",
+    "de": "Amarantpollen",
+    "es": "Polen de amaranto",
+    "fr": "Pollen d’amarante",
+    "he": "אבקת ירבוז",
+    "hu": "Amarántpollen",
+    "it": "Polline di amaranto",
+    "nl": "Amarantpollen",
+    "pl": "Pyłek szarłatu",
+    "pt-BR": "Pólen de amaranto",
+    "sk": "Peľ láskavca",
+    "tr": "Horozibiği poleni",
+    "uk": "Пилок амаранту"
+  },
+  "collection": "pollen",
+  "color": "pink",
+  "seed": "#4d143a",
+  "tone": "dark",
+  "source": {
+    "text": "Louisa Howard (Dartmouth), Amaranthus pollen, CIL:40352, UC San Diego Library",
+    "url": "https://library.ucsd.edu/dc/object/bb03828118"
+  }
+}

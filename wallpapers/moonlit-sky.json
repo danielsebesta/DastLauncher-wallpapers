@@ -1,0 +1,27 @@
+{
+  "name": {
+    "en": "Moonlit sky",
+    "ar": "سماء مقمرة",
+    "cs": "Měsíční noc",
+    "de": "Mondnacht",
+    "es": "Noche de luna",
+    "fr": "Ciel au clair de lune",
+    "he": "ליל ירח",
+    "hu": "Holdfényes ég",
+    "it": "Cielo al chiaro di luna",
+    "nl": "Maanverlichte hemel",
+    "pl": "Księżycowa noc",
+    "pt-BR": "Noite de luar",
+    "sk": "Mesačná noc",
+    "tr": "Mehtaplı gece",
+    "uk": "Місячна ніч"
+  },
+  "collection": "skies",
+  "color": "blue",
+  "seed": "#364d88",
+  "tone": "dark",
+  "source": {
+    "text": "George Romney, Study of a Clouded Moonlit Sky, undated. Yale Center for British Art",
+    "url": "https://commons.wikimedia.org/wiki/File:George_Romney_-_Study_of_a_Clouded_Moonlit_Sky_-_Google_Art_Project.jpg"
+  }
+}

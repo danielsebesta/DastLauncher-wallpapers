@@ -1,0 +1,27 @@
+{
+  "name": {
+    "en": "Sunflower pollen",
+    "ar": "حبوب لقاح دوار الشمس",
+    "cs": "Pyl slunečnice",
+    "de": "Sonnenblumenpollen",
+    "es": "Polen de girasol",
+    "fr": "Pollen de tournesol",
+    "he": "אבקת חמנית",
+    "hu": "Napraforgópollen",
+    "it": "Polline di girasole",
+    "nl": "Zonnebloempollen",
+    "pl": "Pyłek słonecznika",
+    "pt-BR": "Pólen de girassol",
+    "sk": "Peľ slnečnice",
+    "tr": "Ayçiçeği poleni",
+    "uk": "Пилок соняшника"
+  },
+  "collection": "pollen",
+  "color": "yellow",
+  "seed": "#322552",
+  "tone": "dark",
+  "source": {
+    "text": "Louisa Howard (Dartmouth), Helianthus annuus pollen, CIL:40353, UC San Diego Library",
+    "url": "https://library.ucsd.edu/dc/object/bb6457949f"
+  }
+}

@@ -1,0 +1,28 @@
+{
+  "name": {
+    "en": "Great cloud",
+    "ar": "السحابة الكبيرة",
+    "cs": "Velký oblak",
+    "de": "Große Wolke",
+    "es": "Gran nube",
+    "fr": "Grand nuage",
+    "he": "ענן גדול",
+    "hu": "Nagy felhő",
+    "it": "Grande nuvola",
+    "nl": "Grote wolk",
+    "pl": "Wielka chmura",
+    "pt-BR": "Grande nuvem",
+    "sk": "Veľký oblak",
+    "tr": "Büyük bulut",
+    "uk": "Велика хмара"
+  },
+  "collection": "skies",
+  "color": "white",
+  "seed": "#997b51",
+  "tone": "light",
+  "source": {
+    "text": "George Richmond, Margate, Great Cloud, 1853. Yale Center for British Art",
+    "url": "https://collections.britishart.yale.edu/catalog/tms:14623",
+    "rights": "https://manifests.collections.yale.edu/ycba/obj/14623"
+  }
+}

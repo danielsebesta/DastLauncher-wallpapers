@@ -1,0 +1,27 @@
+{
+  "name": {
+    "en": "Ragweed pollen",
+    "ar": "حبوب لقاح الدمسيسة",
+    "cs": "Pyl ambrozie",
+    "de": "Ambrosiapollen",
+    "es": "Polen de ambrosía",
+    "fr": "Pollen d’ambroisie",
+    "he": "אבקת אמברוסיה",
+    "hu": "Parlagfűpollen",
+    "it": "Polline di ambrosia",
+    "nl": "Ambrosiapollen",
+    "pl": "Pyłek ambrozji",
+    "pt-BR": "Pólen de ambrósia",
+    "sk": "Peľ ambrózie",
+    "tr": "Ambrosia poleni",
+    "uk": "Пилок амброзії"
+  },
+  "collection": "pollen",
+  "color": "green",
+  "seed": "#1a5414",
+  "tone": "dark",
+  "source": {
+    "text": "Louisa Howard (Dartmouth), Ambrosia artemisiifolia pollen, CIL:40340, UC San Diego Library",
+    "url": "https://library.ucsd.edu/dc/object/bb3591029w"
+  }
+}

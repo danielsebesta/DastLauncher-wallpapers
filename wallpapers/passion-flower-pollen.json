@@ -1,0 +1,27 @@
+{
+  "name": {
+    "en": "Passion flower pollen",
+    "ar": "حبوب لقاح زهرة الآلام",
+    "cs": "Pyl mučenky",
+    "de": "Passionsblumenpollen",
+    "es": "Polen de pasiflora",
+    "fr": "Pollen de passiflore",
+    "he": "אבקת שעונית",
+    "hu": "Golgotavirág-pollen",
+    "it": "Polline di passiflora",
+    "nl": "Passiebloempollen",
+    "pl": "Pyłek męczennicy",
+    "pt-BR": "Pólen de maracujá",
+    "sk": "Peľ mučenky",
+    "tr": "Çarkıfelek poleni",
+    "uk": "Пилок пасифлори"
+  },
+  "collection": "pollen",
+  "color": "violet",
+  "seed": "#9b52ef",
+  "tone": "dark",
+  "source": {
+    "text": "Louisa Howard (Dartmouth), Passiflora edulis pollen, CIL:39344, UC San Diego Library",
+    "url": "https://library.ucsd.edu/dc/object/bb4444259j"
+  }
+}

@@ -1,0 +1,28 @@
+{
+  "name": {
+    "en": "Rain clouds",
+    "ar": "سحب ممطرة",
+    "cs": "Dešťové mraky",
+    "de": "Regenwolken",
+    "es": "Nubes de lluvia",
+    "fr": "Nuages de pluie",
+    "he": "ענני גשם",
+    "hu": "Esőfelhők",
+    "it": "Nuvole di pioggia",
+    "nl": "Regenwolken",
+    "pl": "Chmury deszczowe",
+    "pt-BR": "Nuvens de chuva",
+    "sk": "Dažďové mraky",
+    "tr": "Yağmur bulutları",
+    "uk": "Дощові хмари"
+  },
+  "collection": "skies",
+  "color": "blue",
+  "seed": "#7f959d",
+  "tone": "light",
+  "source": {
+    "text": "John Constable, Study of a Cloudy Sky, c. 1825. Yale Center for British Art",
+    "url": "https://collections.britishart.yale.edu/catalog/tms:635",
+    "rights": "https://manifests.collections.yale.edu/ycba/obj/635"
+  }
+}

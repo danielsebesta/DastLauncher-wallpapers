@@ -1,0 +1,28 @@
+{
+  "name": {
+    "en": "Summer clouds",
+    "ar": "غيوم الصيف",
+    "cs": "Letní mraky",
+    "de": "Sommerwolken",
+    "es": "Nubes de verano",
+    "fr": "Nuages d’été",
+    "he": "ענני קיץ",
+    "hu": "Nyári felhők",
+    "it": "Nuvole d’estate",
+    "nl": "Zomerwolken",
+    "pl": "Letnie chmury",
+    "pt-BR": "Nuvens de verão",
+    "sk": "Letné oblaky",
+    "tr": "Yaz bulutları",
+    "uk": "Літні хмари"
+  },
+  "collection": "skies",
+  "color": "blue",
+  "seed": "#7c9a9c",
+  "tone": "light",
+  "source": {
+    "text": "John Constable, Cloud Study, 1822. Yale Center for British Art",
+    "url": "https://collections.britishart.yale.edu/catalog/tms:627",
+    "rights": "https://manifests.collections.yale.edu/ycba/obj/627"
+  }
+}

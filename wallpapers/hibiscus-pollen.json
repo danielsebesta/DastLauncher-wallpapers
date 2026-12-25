@@ -1,0 +1,27 @@
+{
+  "name": {
+    "en": "Hibiscus pollen",
+    "ar": "حبوب لقاح الكركديه",
+    "cs": "Pyl ibišku",
+    "de": "Hibiskuspollen",
+    "es": "Polen de hibisco",
+    "fr": "Pollen d’hibiscus",
+    "he": "אבקת היביסקוס",
+    "hu": "Hibiszkuszpollen",
+    "it": "Polline di ibisco",
+    "nl": "Hibiscuspollen",
+    "pl": "Pyłek hibiskusa",
+    "pt-BR": "Pólen de hibisco",
+    "sk": "Peľ ibišteka",
+    "tr": "Hibiskus poleni",
+    "uk": "Пилок гібіскуса"
+  },
+  "collection": "pollen",
+  "color": "red",
+  "seed": "#165461",
+  "tone": "dark",
+  "source": {
+    "text": "Louisa Howard (Dartmouth), Hibiscus pollen, CIL:40336, UC San Diego Library",
+    "url": "https://library.ucsd.edu/dc/object/bb92907418"
+  }
+}

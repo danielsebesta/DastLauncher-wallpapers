@@ -1,0 +1,28 @@
+{
+  "name": {
+    "en": "Coming storm",
+    "ar": "عاصفة قادمة",
+    "cs": "Blížící se bouře",
+    "de": "Aufziehendes Gewitter",
+    "es": "Se acerca la tormenta",
+    "fr": "L’orage approche",
+    "he": "סערה מתקרבת",
+    "hu": "Közelgő vihar",
+    "it": "Temporale in arrivo",
+    "nl": "Naderend onweer",
+    "pl": "Nadchodząca burza",
+    "pt-BR": "Tempestade chegando",
+    "sk": "Blížiaca sa búrka",
+    "tr": "Yaklaşan fırtına",
+    "uk": "Насувається гроза"
+  },
+  "collection": "skies",
+  "color": "blue",
+  "seed": "#48676a",
+  "tone": "dark",
+  "source": {
+    "text": "John Constable, Cloud Study, c. 1821. Yale Center for British Art",
+    "url": "https://collections.britishart.yale.edu/catalog/tms:636",
+    "rights": "https://manifests.collections.yale.edu/ycba/obj/636"
+  }
+}

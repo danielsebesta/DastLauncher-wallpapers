@@ -1,0 +1,27 @@
+{
+  "name": {
+    "en": "Evening primrose pollen",
+    "ar": "حبوب لقاح الأخدرية",
+    "cs": "Pyl pupalky",
+    "de": "Nachtkerzenpollen",
+    "es": "Polen de onagra",
+    "fr": "Pollen d’onagre",
+    "he": "אבקת נר הלילה",
+    "hu": "Ligetszépepollen",
+    "it": "Polline di enotera",
+    "nl": "Teunisbloempollen",
+    "pl": "Pyłek wiesiołka",
+    "pt-BR": "Pólen de onagra",
+    "sk": "Peľ pupalky",
+    "tr": "Ezan çiçeği poleni",
+    "uk": "Пилок енотери"
+  },
+  "collection": "pollen",
+  "color": "white",
+  "seed": "#5f6d8e",
+  "tone": "dark",
+  "source": {
+    "text": "Louisa Howard (Dartmouth), Oenothera fruticosa pollen, CIL:40334, UC San Diego Library",
+    "url": "https://library.ucsd.edu/dc/object/bb7140552h"
+  }
+}

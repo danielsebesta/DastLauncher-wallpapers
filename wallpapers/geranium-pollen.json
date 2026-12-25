@@ -1,0 +1,27 @@
+{
+  "name": {
+    "en": "Geranium pollen",
+    "ar": "حبوب لقاح الغرنوقي",
+    "cs": "Pyl kakostu",
+    "de": "Storchschnabelpollen",
+    "es": "Polen de geranio",
+    "fr": "Pollen de géranium",
+    "he": "אבקת גרניון",
+    "hu": "Gólyaorrpollen",
+    "it": "Polline di geranio",
+    "nl": "Ooievaarsbekpollen",
+    "pl": "Pyłek bodziszka",
+    "pt-BR": "Pólen de gerânio",
+    "sk": "Peľ pakostu",
+    "tr": "Turnagagası poleni",
+    "uk": "Пилок герані"
+  },
+  "collection": "pollen",
+  "color": "orange",
+  "seed": "#d88264",
+  "tone": "dark",
+  "source": {
+    "text": "Louisa Howard (Dartmouth), Geranium cinereum pollen, CIL:40278, UC San Diego Library",
+    "url": "https://library.ucsd.edu/dc/object/bb3317985h"
+  }
+}

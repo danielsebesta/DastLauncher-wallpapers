@@ -1,0 +1,28 @@
+{
+  "name": {
+    "en": "Birds in clouds",
+    "ar": "طيور بين الغيوم",
+    "cs": "Ptáci v oblacích",
+    "de": "Vögel in den Wolken",
+    "es": "Pájaros entre nubes",
+    "fr": "Oiseaux dans les nuages",
+    "he": "ציפורים בעננים",
+    "hu": "Madarak a felhők közt",
+    "it": "Uccelli tra le nuvole",
+    "nl": "Vogels in de wolken",
+    "pl": "Ptaki w chmurach",
+    "pt-BR": "Pássaros nas nuvens",
+    "sk": "Vtáky v oblakoch",
+    "tr": "Bulutlarda kuşlar",
+    "uk": "Птахи в хмарах"
+  },
+  "collection": "skies",
+  "color": "white",
+  "seed": "#8a7a6b",
+  "tone": "light",
+  "source": {
+    "text": "John Constable, Cloud Study, 1821. Yale Center for British Art",
+    "url": "https://collections.britishart.yale.edu/catalog/tms:666",
+    "rights": "https://manifests.collections.yale.edu/ycba/obj/666"
+  }
+}

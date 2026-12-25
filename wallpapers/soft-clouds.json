@@ -1,0 +1,28 @@
+{
+  "name": {
+    "en": "Soft clouds",
+    "ar": "غيوم ناعمة",
+    "cs": "Hebké mraky",
+    "de": "Weiche Wolken",
+    "es": "Nubes suaves",
+    "fr": "Nuages doux",
+    "he": "עננים רכים",
+    "hu": "Puha felhők",
+    "it": "Nuvole soffici",
+    "nl": "Zachte wolken",
+    "pl": "Miękkie chmury",
+    "pt-BR": "Nuvens macias",
+    "sk": "Jemné oblaky",
+    "tr": "Yumuşak bulutlar",
+    "uk": "М’які хмари"
+  },
+  "collection": "skies",
+  "color": "white",
+  "seed": "#aba384",
+  "tone": "light",
+  "source": {
+    "text": "John Constable, Cloud Study, c. 1821. Yale Center for British Art",
+    "url": "https://collections.britishart.yale.edu/catalog/tms:647",
+    "rights": "https://manifests.collections.yale.edu/ycba/obj/647"
+  }
+}

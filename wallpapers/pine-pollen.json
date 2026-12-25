@@ -1,0 +1,27 @@
+{
+  "name": {
+    "en": "Conifer pollen",
+    "ar": "حبوب لقاح الصنوبريات",
+    "cs": "Pyl jehličnanu",
+    "de": "Koniferenpollen",
+    "es": "Polen de conífera",
+    "fr": "Pollen de conifère",
+    "he": "אבקת מחטניים",
+    "hu": "Tűlevelű virágpora",
+    "it": "Polline di conifera",
+    "nl": "Coniferenstuifmeel",
+    "pl": "Pyłek drzewa iglastego",
+    "pt-BR": "Pólen de conífera",
+    "sk": "Peľ ihličnanu",
+    "tr": "Kozalaklı ağaç poleni",
+    "uk": "Пилок хвойного дерева"
+  },
+  "collection": "pollen",
+  "color": "green",
+  "seed": "#34a499",
+  "tone": "dark",
+  "source": {
+    "text": "Louisa Howard (Dartmouth), Pinaceae pollen, CIL:40292, UC San Diego Library",
+    "url": "https://library.ucsd.edu/dc/object/bb99392051"
+  }
+}

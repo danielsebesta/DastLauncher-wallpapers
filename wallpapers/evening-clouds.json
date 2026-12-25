@@ -1,0 +1,27 @@
+{
+  "name": {
+    "en": "Evening clouds",
+    "ar": "غيوم المساء",
+    "cs": "Večerní mraky",
+    "de": "Abendwolken",
+    "es": "Nubes al atardecer",
+    "fr": "Nuages du soir",
+    "he": "ענני ערב",
+    "hu": "Esti felhők",
+    "it": "Nuvole della sera",
+    "nl": "Avondwolken",
+    "pl": "Wieczorne chmury",
+    "pt-BR": "Nuvens do entardecer",
+    "sk": "Večerné oblaky",
+    "tr": "Akşam bulutları",
+    "uk": "Вечірні хмари"
+  },
+  "collection": "skies",
+  "color": "orange",
+  "seed": "#d9c293",
+  "tone": "light",
+  "source": {
+    "text": "Simon Denis, Study of Clouds with a Sunset near Rome, 1786–1801. J. Paul Getty Museum",
+    "url": "https://www.getty.edu/art/collection/object/10986B"
+  }
+}

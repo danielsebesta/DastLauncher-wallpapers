@@ -1,0 +1,28 @@
+{
+  "name": {
+    "en": "Pink evening",
+    "ar": "مساء وردي",
+    "cs": "Růžový večer",
+    "de": "Rosa Abend",
+    "es": "Atardecer rosa",
+    "fr": "Soir rose",
+    "he": "ערב ורוד",
+    "hu": "Rózsaszín este",
+    "it": "Sera rosa",
+    "nl": "Roze avond",
+    "pl": "Różowy wieczór",
+    "pt-BR": "Entardecer rosa",
+    "sk": "Ružový večer",
+    "tr": "Pembe akşam",
+    "uk": "Рожевий вечір"
+  },
+  "collection": "skies",
+  "color": "pink",
+  "seed": "#f2ca9d",
+  "tone": "light",
+  "source": {
+    "text": "John Constable, A Cloud Study, Sunset, c. 1821. Yale Center for British Art",
+    "url": "https://collections.britishart.yale.edu/catalog/tms:639",
+    "rights": "https://manifests.collections.yale.edu/ycba/obj/639"
+  }
+}

@@ -1,0 +1,28 @@
+{
+  "name": {
+    "en": "Turquoise sky",
+    "ar": "سماء فيروزية",
+    "cs": "Tyrkysové nebe",
+    "de": "Türkiser Himmel",
+    "es": "Cielo turquesa",
+    "fr": "Ciel turquoise",
+    "he": "שמיים בטורקיז",
+    "hu": "Türkiz ég",
+    "it": "Cielo turchese",
+    "nl": "Turkooizen lucht",
+    "pl": "Turkusowe niebo",
+    "pt-BR": "Céu turquesa",
+    "sk": "Tyrkysové nebo",
+    "tr": "Turkuaz gökyüzü",
+    "uk": "Бірюзове небо"
+  },
+  "collection": "skies",
+  "color": "blue",
+  "seed": "#42787b",
+  "tone": "light",
+  "source": {
+    "text": "Lionel Constable, Cloud Study, 1849–1855. Yale Center for British Art",
+    "url": "https://collections.britishart.yale.edu/catalog/tms:664",
+    "rights": "https://manifests.collections.yale.edu/ycba/obj/664"
+  }
+}

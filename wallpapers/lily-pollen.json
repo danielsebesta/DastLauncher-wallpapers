@@ -1,0 +1,27 @@
+{
+  "name": {
+    "en": "Lily pollen",
+    "ar": "حبوب لقاح الزنبق",
+    "cs": "Pyl lilie",
+    "de": "Lilienpollen",
+    "es": "Polen de lirio",
+    "fr": "Pollen de lys",
+    "he": "אבקת שושן",
+    "hu": "Liliompollen",
+    "it": "Polline di giglio",
+    "nl": "Leliepollen",
+    "pl": "Pyłek lilii",
+    "pt-BR": "Pólen de lírio",
+    "sk": "Peľ ľalie",
+    "tr": "Zambak poleni",
+    "uk": "Пилок лілії"
+  },
+  "collection": "pollen",
+  "color": "orange",
+  "seed": "#692225",
+  "tone": "dark",
+  "source": {
+    "text": "Louisa Howard (Dartmouth), Lilium auratum pollen, CIL:40350, UC San Diego Library",
+    "url": "https://library.ucsd.edu/dc/object/bb8232710j"
+  }
+}

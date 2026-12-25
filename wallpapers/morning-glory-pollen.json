@@ -1,0 +1,27 @@
+{
+  "name": {
+    "en": "Morning glory pollen",
+    "ar": "حبوب لقاح مجد الصباح",
+    "cs": "Pyl povijnice",
+    "de": "Prunkwindenpollen",
+    "es": "Polen de campanilla",
+    "fr": "Pollen d’ipomée",
+    "he": "אבקת לפופית",
+    "hu": "Hajnalkapollen",
+    "it": "Polline di ipomea",
+    "nl": "Dagwindepollen",
+    "pl": "Pyłek wilca",
+    "pt-BR": "Pólen de ipomeia",
+    "sk": "Peľ povojníka",
+    "tr": "Gündüzsefası poleni",
+    "uk": "Пилок іпомеї"
+  },
+  "collection": "pollen",
+  "color": "blue",
+  "seed": "#4f7cf4",
+  "tone": "dark",
+  "source": {
+    "text": "Louisa Howard (Dartmouth), Ipomoea purpurea pollen, CIL:40321, UC San Diego Library",
+    "url": "https://library.ucsd.edu/dc/object/bb6867506x"
+  }
+}
