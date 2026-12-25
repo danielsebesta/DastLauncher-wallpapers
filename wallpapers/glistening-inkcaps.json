@@ -1,0 +1,28 @@
+{
+  "name": {
+    "en": "Glistening inkcaps",
+    "ar": "فطر الحبر اللامع",
+    "cs": "Hnojník třpytivý",
+    "de": "Glimmertintlinge",
+    "es": "Coprinos micáceos",
+    "fr": "Coprins micacés",
+    "he": "פטריות דיו נוצצות",
+    "hu": "Kerti tintagomba",
+    "it": "Coprini micacei",
+    "nl": "Glimmerinktzwammen",
+    "pl": "Czernidłaczek błyszczący",
+    "pt-BR": "Cogumelos-de-tinta brilhantes",
+    "sk": "Hnojník ligotavý",
+    "tr": "Parlak mürekkep mantarı",
+    "uk": "Гнойовик мерехтливий"
+  },
+  "collection": "mushrooms",
+  "color": "yellow",
+  "seed": "#4c4b23",
+  "tone": "dark",
+  "source": {
+    "text": "James Sowerby, Coloured Figures of English Fungi or Mushrooms, 1797–1809; moss: Ernst Haeckel, Kunstformen der Natur, plate 72, 1904",
+    "url": "https://archive.org/details/colouredfigureso00sowe/page/n744/mode/1up",
+    "rights": "https://archive.org/details/colouredfigureso00sowe"
+  }
+}

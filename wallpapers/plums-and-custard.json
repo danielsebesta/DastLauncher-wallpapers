@@ -1,0 +1,28 @@
+{
+  "name": {
+    "en": "Plums and custard",
+    "ar": "فطر أحمر وأصفر",
+    "cs": "Šafránka červenožlutá",
+    "de": "Purpurfilziger Holzritterling",
+    "es": "Setas rojas y amarillas",
+    "fr": "Tricholomes rutilants",
+    "he": "פטריות אדומות־צהובות",
+    "hu": "Bársonyos fapereszke",
+    "it": "Funghi rossi e gialli",
+    "nl": "Koningsmantel",
+    "pl": "Rycerzyk czerwonozłoty",
+    "pt-BR": "Cogumelos vermelhos e amarelos",
+    "sk": "Šafranovka červenožltá",
+    "tr": "Kırmızı sarı mantarlar",
+    "uk": "Рядовка жовто-червона"
+  },
+  "collection": "mushrooms",
+  "color": "pink",
+  "seed": "#5a204b",
+  "tone": "dark",
+  "source": {
+    "text": "James Sowerby, Coloured Figures of English Fungi or Mushrooms, 1797–1809; moss: Ernst Haeckel, Kunstformen der Natur, plate 72, 1904",
+    "url": "https://archive.org/details/colouredfigureso00sowe/page/n120/mode/1up",
+    "rights": "https://archive.org/details/colouredfigureso00sowe"
+  }
+}

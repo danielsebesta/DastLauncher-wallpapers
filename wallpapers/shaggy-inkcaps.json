@@ -1,0 +1,28 @@
+{
+  "name": {
+    "en": "Shaggy inkcaps",
+    "ar": "مروث أهلب",
+    "cs": "Hnojník obecný",
+    "de": "Schopftintlinge",
+    "es": "Coprinos barbudos",
+    "fr": "Coprins chevelus",
+    "he": "פטריות דיו שעירות",
+    "hu": "Gyapjas tintagomba",
+    "it": "Coprini chiomati",
+    "nl": "Geschubde inktzwammen",
+    "pl": "Czernidłak kołpakowaty",
+    "pt-BR": "Coprinos-cabeludos",
+    "sk": "Hnojník obyčajný",
+    "tr": "Pösteki mantarı",
+    "uk": "Гнойовик білий"
+  },
+  "collection": "mushrooms",
+  "color": "white",
+  "seed": "#416180",
+  "tone": "dark",
+  "source": {
+    "text": "James Sowerby, Coloured Figures of English Fungi or Mushrooms, 1797–1809; moss: Ernst Haeckel, Kunstformen der Natur, plate 72, 1904",
+    "url": "https://archive.org/details/colouredfigureso00sowe/page/n486/mode/1up",
+    "rights": "https://archive.org/details/colouredfigureso00sowe"
+  }
+}

@@ -1,0 +1,28 @@
+{
+  "name": {
+    "en": "Verdigris roundhead",
+    "ar": "فطر أزرق مخضر",
+    "cs": "Límcovka měděnková",
+    "de": "Grünspan-Träuschling",
+    "es": "Estrofaria verde",
+    "fr": "Strophaire vert-de-gris",
+    "he": "פטרייה בצבע טורקיז",
+    "hu": "Zöld harmatgomba",
+    "it": "Stropharia verderame",
+    "nl": "Echte kopergroenzwam",
+    "pl": "Pierścieniak grynszpanowy",
+    "pt-BR": "Cogumelo verde-azulado",
+    "sk": "Golierovka medenková",
+    "tr": "Bakır yeşili mantar",
+    "uk": "Строфарія синьо-зелена"
+  },
+  "collection": "mushrooms",
+  "color": "green",
+  "seed": "#153639",
+  "tone": "dark",
+  "source": {
+    "text": "James Sowerby, Coloured Figures of English Fungi or Mushrooms, 1797–1809; moss: Ernst Haeckel, Kunstformen der Natur, plate 72, 1904",
+    "url": "https://archive.org/details/colouredfigureso00sowe/page/n750/mode/1up",
+    "rights": "https://archive.org/details/colouredfigureso00sowe"
+  }
+}

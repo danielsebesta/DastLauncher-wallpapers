@@ -1,0 +1,28 @@
+{
+  "name": {
+    "en": "Amethyst deceiver",
+    "ar": "فطر الجمشت",
+    "cs": "Lakovka ametystová",
+    "de": "Violetter Lacktrichterling",
+    "es": "Lacaria amatista",
+    "fr": "Laccaire améthyste",
+    "he": "פטרייה סגולה",
+    "hu": "Lila pénzecskegomba",
+    "it": "Laccaria ametista",
+    "nl": "Amethistzwam",
+    "pl": "Lakówka ametystowa",
+    "pt-BR": "Cogumelo-ametista",
+    "sk": "Lakovka ametystová",
+    "tr": "Ametist mantarı",
+    "uk": "Лакарія лілова"
+  },
+  "collection": "mushrooms",
+  "color": "violet",
+  "seed": "#9f9bf1",
+  "tone": "dark",
+  "source": {
+    "text": "James Sowerby, Coloured Figures of English Fungi or Mushrooms, 1797–1809; moss: Ernst Haeckel, Kunstformen der Natur, plate 72, 1904",
+    "url": "https://archive.org/details/colouredfigureso00sowe/page/n482/mode/1up",
+    "rights": "https://archive.org/details/colouredfigureso00sowe"
+  }
+}

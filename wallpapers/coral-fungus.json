@@ -1,0 +1,28 @@
+{
+  "name": {
+    "en": "Coral fungus",
+    "ar": "فطر مرجاني",
+    "cs": "Kyjovečka",
+    "de": "Korallenpilz",
+    "es": "Hongo coral",
+    "fr": "Clavaire jaune",
+    "he": "פטריית אלמוג",
+    "hu": "Sárga bunkógomba",
+    "it": "Fungo corallo",
+    "nl": "Koraalzwam",
+    "pl": "Żółta koralówka",
+    "pt-BR": "Fungo-coral",
+    "sk": "Koralovka",
+    "tr": "Mercan mantarı",
+    "uk": "Кораловий гриб"
+  },
+  "collection": "mushrooms",
+  "color": "yellow",
+  "seed": "#f7b61b",
+  "tone": "dark",
+  "source": {
+    "text": "James Sowerby, Coloured Figures of English Fungi or Mushrooms, 1797–1809; moss: Ernst Haeckel, Kunstformen der Natur, plate 72, 1904",
+    "url": "https://archive.org/details/colouredfigureso00sowe/page/n578/mode/1up",
+    "rights": "https://archive.org/details/colouredfigureso00sowe"
+  }
+}

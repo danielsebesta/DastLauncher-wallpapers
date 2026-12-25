@@ -1,0 +1,28 @@
+{
+  "name": {
+    "en": "Earthstar",
+    "ar": "نجمة الأرض",
+    "cs": "Hvězdovka",
+    "de": "Erdstern",
+    "es": "Estrella de tierra",
+    "fr": "Géastre",
+    "he": "כוכב אדמה",
+    "hu": "Csillaggomba",
+    "it": "Stella di terra",
+    "nl": "Aardster",
+    "pl": "Gwiazdosz",
+    "pt-BR": "Estrela-da-terra",
+    "sk": "Hviezdovka",
+    "tr": "Yer yıldızı",
+    "uk": "Зірковик"
+  },
+  "collection": "mushrooms",
+  "color": "blue",
+  "seed": "#295491",
+  "tone": "dark",
+  "source": {
+    "text": "James Sowerby, Coloured Figures of English Fungi or Mushrooms, 1797–1809; moss: Ernst Haeckel, Kunstformen der Natur, plate 72, 1904",
+    "url": "https://archive.org/details/colouredfigureso00sowe/page/n504/mode/1up",
+    "rights": "https://archive.org/details/colouredfigureso00sowe"
+  }
+}

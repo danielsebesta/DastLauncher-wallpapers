@@ -1,0 +1,28 @@
+{
+  "name": {
+    "en": "Parasol mushrooms",
+    "ar": "فطر المظلة",
+    "cs": "Bedla vysoká",
+    "de": "Parasolpilze",
+    "es": "Setas parasol",
+    "fr": "Lépiotes élevées",
+    "he": "פטריות שמשייה",
+    "hu": "Nagy őzlábgomba",
+    "it": "Mazze di tamburo",
+    "nl": "Parasolzwammen",
+    "pl": "Czubajka kania",
+    "pt-BR": "Cogumelos-guarda-sol",
+    "sk": "Bedľa vysoká",
+    "tr": "Şemsiye mantarları",
+    "uk": "Гриби-парасольки"
+  },
+  "collection": "mushrooms",
+  "color": "orange",
+  "seed": "#c7935e",
+  "tone": "dark",
+  "source": {
+    "text": "James Sowerby, Coloured Figures of English Fungi or Mushrooms, 1797–1809; moss: Ernst Haeckel, Kunstformen der Natur, plate 72, 1904",
+    "url": "https://archive.org/details/colouredfigureso00sowe/page/n488/mode/1up",
+    "rights": "https://archive.org/details/colouredfigureso00sowe"
+  }
+}

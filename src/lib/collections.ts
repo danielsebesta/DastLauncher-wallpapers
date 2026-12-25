@@ -1,6 +1,7 @@
 export const COLLECTIONS = [
   'space',
   'koson',
+  'mushrooms',
   'life',
   'still-life',
   'ocean',

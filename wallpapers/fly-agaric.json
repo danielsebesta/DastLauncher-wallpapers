@@ -1,0 +1,28 @@
+{
+  "name": {
+    "en": "Fly agaric",
+    "ar": "غاريقون الذباب",
+    "cs": "Muchomůrka červená",
+    "de": "Fliegenpilz",
+    "es": "Matamoscas",
+    "fr": "Amanite tue-mouches",
+    "he": "אמנית הזבובים",
+    "hu": "Légyölő galóca",
+    "it": "Ovolo malefico",
+    "nl": "Vliegenzwam",
+    "pl": "Muchomor czerwony",
+    "pt-BR": "Agário-das-moscas",
+    "sk": "Muchotrávka červená",
+    "tr": "Sinek mantarı",
+    "uk": "Мухомор червоний"
+  },
+  "collection": "mushrooms",
+  "color": "red",
+  "seed": "#1b482f",
+  "tone": "dark",
+  "source": {
+    "text": "James Sowerby, Coloured Figures of English Fungi or Mushrooms, 1797–1809; moss: Ernst Haeckel, Kunstformen der Natur, plate 72, 1904",
+    "url": "https://archive.org/details/colouredfigureso00sowe/page/n794/mode/1up",
+    "rights": "https://archive.org/details/colouredfigureso00sowe"
+  }
+}

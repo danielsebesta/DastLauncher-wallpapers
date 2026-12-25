@@ -1,0 +1,28 @@
+{
+  "name": {
+    "en": "Shaggy scalycaps",
+    "ar": "فطر حرشفي",
+    "cs": "Šupinovka kostrbatá",
+    "de": "Sparriger Schüppling",
+    "es": "Foliotas escamosas",
+    "fr": "Pholiotes écailleuses",
+    "he": "פטריות קשקשיות",
+    "hu": "Tüskés tőkegomba",
+    "it": "Foliote squamose",
+    "nl": "Schubbige bundelzwam",
+    "pl": "Łuskwiak nastroszony",
+    "pt-BR": "Cogumelos escamosos",
+    "sk": "Šupinačka kostrbatá",
+    "tr": "Pullu mantarlar",
+    "uk": "Лускатка звичайна"
+  },
+  "collection": "mushrooms",
+  "color": "orange",
+  "seed": "#6c3d1a",
+  "tone": "dark",
+  "source": {
+    "text": "James Sowerby, Coloured Figures of English Fungi or Mushrooms, 1797–1809; moss: Ernst Haeckel, Kunstformen der Natur, plate 72, 1904",
+    "url": "https://archive.org/details/colouredfigureso00sowe/page/n790/mode/1up",
+    "rights": "https://archive.org/details/colouredfigureso00sowe"
+  }
+}
