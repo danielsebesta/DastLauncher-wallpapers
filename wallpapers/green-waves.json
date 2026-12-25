@@ -1,0 +1,28 @@
+{
+  "name": {
+    "en": "Green waves",
+    "ar": "أمواج خضراء",
+    "cs": "Zelené vlny",
+    "de": "Grüne Wellen",
+    "es": "Olas verdes",
+    "fr": "Vagues vertes",
+    "he": "גלים ירוקים",
+    "hu": "Zöld hullámok",
+    "it": "Onde verdi",
+    "nl": "Groene golven",
+    "pl": "Zielone fale",
+    "pt-BR": "Ondas verdes",
+    "sk": "Zelené vlny",
+    "tr": "Yeşil dalgalar",
+    "uk": "Зелені хвилі"
+  },
+  "collection": "waves",
+  "color": "green",
+  "seed": "#5f8464",
+  "tone": "light",
+  "source": {
+    "text": "Mori Yuzan, Hamonshu, volume 2, 1903",
+    "url": "https://archive.org/details/hamonshuy00mori/page/n25/mode/1up",
+    "rights": "https://archive.org/details/hamonshuy00mori"
+  }
+}

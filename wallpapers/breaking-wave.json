@@ -1,0 +1,28 @@
+{
+  "name": {
+    "en": "Breaking wave",
+    "ar": "موجة متكسرة",
+    "cs": "Lámající se vlna",
+    "de": "Brechende Welle",
+    "es": "Ola rompiente",
+    "fr": "Vague déferlante",
+    "he": "גל נשבר",
+    "hu": "Megtörő hullám",
+    "it": "Onda frangente",
+    "nl": "Brekende golf",
+    "pl": "Załamująca się fala",
+    "pt-BR": "Onda quebrando",
+    "sk": "Lámajúca sa vlna",
+    "tr": "Kırılan dalga",
+    "uk": "Хвиля прибою"
+  },
+  "collection": "waves",
+  "color": "blue",
+  "seed": "#152a71",
+  "tone": "dark",
+  "source": {
+    "text": "Mori Yuzan, Hamonshu, volume 3, 1903",
+    "url": "https://archive.org/details/hamonshuyv3mori/page/n21/mode/1up",
+    "rights": "https://archive.org/details/hamonshuyv3mori"
+  }
+}

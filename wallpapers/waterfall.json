@@ -1,0 +1,28 @@
+{
+  "name": {
+    "en": "Waterfall",
+    "ar": "شلال",
+    "cs": "Vodopád",
+    "de": "Wasserfall",
+    "es": "Cascada",
+    "fr": "Cascade",
+    "he": "מפל מים",
+    "hu": "Vízesés",
+    "it": "Cascata",
+    "nl": "Waterval",
+    "pl": "Wodospad",
+    "pt-BR": "Cachoeira",
+    "sk": "Vodopád",
+    "tr": "Şelale",
+    "uk": "Водоспад"
+  },
+  "collection": "waves",
+  "color": "blue",
+  "seed": "#284351",
+  "tone": "dark",
+  "source": {
+    "text": "Mori Yuzan, Hamonshu, volume 3, 1903",
+    "url": "https://archive.org/details/hamonshuyv3mori/page/n21/mode/1up",
+    "rights": "https://archive.org/details/hamonshuyv3mori"
+  }
+}

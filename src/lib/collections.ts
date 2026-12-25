@@ -1,6 +1,7 @@
 export const COLLECTIONS = [
   'space',
   'koson',
+  'waves',
   'mushrooms',
   'mars',
   'life',
@@ -8,6 +9,7 @@ export const COLLECTIONS = [
   'meanders',
   'ocean',
   'minerals',
+  'hammershoi',
   'cyanotypes',
   'plants',
   'ukiyo-e',

@@ -1,0 +1,27 @@
+{
+  "name": {
+    "en": "Candlelight",
+    "ar": "ضوء الشموع",
+    "cs": "Světlo svíček",
+    "de": "Kerzenlicht",
+    "es": "Luz de velas",
+    "fr": "Lueur des bougies",
+    "he": "אור נרות",
+    "hu": "Gyertyafény",
+    "it": "Lume di candela",
+    "nl": "Kaarslicht",
+    "pl": "Blask świec",
+    "pt-BR": "Luz de velas",
+    "sk": "Svetlo sviečok",
+    "tr": "Mum ışığı",
+    "uk": "Світло свічок"
+  },
+  "collection": "hammershoi",
+  "color": "yellow",
+  "seed": "#272923",
+  "tone": "dark",
+  "source": {
+    "text": "Vilhelm Hammershøi, Interior, artificial light, Statens Museum for Kunst KMS8677, 1909",
+    "url": "https://commons.wikimedia.org/wiki/File:Vilhelm_Hammersh%C3%B8i,_Interi%C3%B8r_Kunstigt_lys,_1909,_KMS8677,_Statens_Museum_for_Kunst.jpg"
+  }
+}

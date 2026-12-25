@@ -1,0 +1,27 @@
+{
+  "name": {
+    "en": "Young oaks",
+    "ar": "أشجار بلوط فتية",
+    "cs": "Mladé duby",
+    "de": "Junge Eichen",
+    "es": "Robles jóvenes",
+    "fr": "Jeunes chênes",
+    "he": "אלונים צעירים",
+    "hu": "Fiatal tölgyek",
+    "it": "Giovani querce",
+    "nl": "Jonge eiken",
+    "pl": "Młode dęby",
+    "pt-BR": "Carvalhos jovens",
+    "sk": "Mladé duby",
+    "tr": "Genç meşeler",
+    "uk": "Молоді дуби"
+  },
+  "collection": "hammershoi",
+  "color": "green",
+  "seed": "#726a53",
+  "tone": "light",
+  "source": {
+    "text": "Vilhelm Hammershøi, Young oaks, Statens Museum for Kunst KMS9202, 1907",
+    "url": "https://commons.wikimedia.org/wiki/File:Vilhelm_Hammersh%C3%B8i,_Unge_ege,_1907,_KMS9202,_Statens_Museum_for_Kunst.jpg"
+  }
+}

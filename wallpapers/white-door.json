@@ -1,0 +1,27 @@
+{
+  "name": {
+    "en": "White door",
+    "ar": "باب أبيض",
+    "cs": "Bílé dveře",
+    "de": "Weiße Tür",
+    "es": "Puerta blanca",
+    "fr": "Porte blanche",
+    "he": "דלת לבנה",
+    "hu": "Fehér ajtó",
+    "it": "Porta bianca",
+    "nl": "Witte deur",
+    "pl": "Białe drzwi",
+    "pt-BR": "Porta branca",
+    "sk": "Biele dvere",
+    "tr": "Beyaz kapı",
+    "uk": "Білі двері"
+  },
+  "collection": "hammershoi",
+  "color": "white",
+  "seed": "#9a8a6d",
+  "tone": "light",
+  "source": {
+    "text": "Vilhelm Hammershøi, Interior, the old stove, Statens Museum for Kunst KMS7246, 1888",
+    "url": "https://commons.wikimedia.org/wiki/File:Vilhelm_Hammersh%C3%B8i,_Interi%C3%B8r_Den_gamle_bil%C3%A6ggerovn_Albertines_Lyst,_Lyngby,_1888,_KMS7246,_Statens_Museum_for_Kunst.jpg"
+  }
+}

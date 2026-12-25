@@ -1,0 +1,27 @@
+{
+  "name": {
+    "en": "Snowy roof",
+    "ar": "سطح مغطى بالثلج",
+    "cs": "Zasněžená střecha",
+    "de": "Verschneites Dach",
+    "es": "Tejado nevado",
+    "fr": "Toit enneigé",
+    "he": "גג מושלג",
+    "hu": "Havas tető",
+    "it": "Tetto innevato",
+    "nl": "Besneeuwd dak",
+    "pl": "Ośnieżony dach",
+    "pt-BR": "Telhado nevado",
+    "sk": "Zasnežená strecha",
+    "tr": "Karlı çatı",
+    "uk": "Засніжений дах"
+  },
+  "collection": "hammershoi",
+  "color": "white",
+  "seed": "#f5e1c2",
+  "tone": "light",
+  "source": {
+    "text": "Vilhelm Hammershøi, From the old Christiansborg, Statens Museum for Kunst KMS2052, 1907",
+    "url": "https://commons.wikimedia.org/wiki/File:Vilhelm_Hammersh%C3%B8i,_Fra_det_gamle_Christiansborg,_1907,_KMS2052,_Statens_Museum_for_Kunst.jpg"
+  }
+}

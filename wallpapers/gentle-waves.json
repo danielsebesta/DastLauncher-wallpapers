@@ -1,0 +1,28 @@
+{
+  "name": {
+    "en": "Gentle waves",
+    "ar": "أمواج هادئة",
+    "cs": "Jemné vlny",
+    "de": "Sanfte Wellen",
+    "es": "Olas suaves",
+    "fr": "Vagues douces",
+    "he": "גלים שקטים",
+    "hu": "Szelíd hullámok",
+    "it": "Onde leggere",
+    "nl": "Zachte golven",
+    "pl": "Łagodne fale",
+    "pt-BR": "Ondas suaves",
+    "sk": "Jemné vlny",
+    "tr": "Hafif dalgalar",
+    "uk": "Лагідні хвилі"
+  },
+  "collection": "waves",
+  "color": "pink",
+  "seed": "#f0cec9",
+  "tone": "light",
+  "source": {
+    "text": "Mori Yuzan, Hamonshu, volume 1, 1903",
+    "url": "https://archive.org/details/hamonshuyv1mori/page/n26/mode/1up",
+    "rights": "https://archive.org/details/hamonshuyv1mori"
+  }
+}

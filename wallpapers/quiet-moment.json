@@ -1,0 +1,27 @@
+{
+  "name": {
+    "en": "Quiet moment",
+    "ar": "لحظة هدوء",
+    "cs": "Tichá chvíle",
+    "de": "Stiller Moment",
+    "es": "Momento tranquilo",
+    "fr": "Moment de calme",
+    "he": "רגע שקט",
+    "hu": "Csendes pillanat",
+    "it": "Momento di quiete",
+    "nl": "Stil moment",
+    "pl": "Cicha chwila",
+    "pt-BR": "Momento tranquilo",
+    "sk": "Tichá chvíľa",
+    "tr": "Sessiz an",
+    "uk": "Тиха мить"
+  },
+  "collection": "hammershoi",
+  "color": "yellow",
+  "seed": "#9a8a70",
+  "tone": "light",
+  "source": {
+    "text": "Vilhelm Hammershøi, Female figure seen from behind, Statens Museum for Kunst KMS3671, 1888",
+    "url": "https://commons.wikimedia.org/wiki/File:Vilhelm_Hammersh%C3%B8i,_Kvindefigur_set_fra_ryggen,_1888,_KMS3671,_Statens_Museum_for_Kunst.jpg"
+  }
+}

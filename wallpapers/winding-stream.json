@@ -1,0 +1,28 @@
+{
+  "name": {
+    "en": "Winding stream",
+    "ar": "جدول متعرج",
+    "cs": "Klikatý potok",
+    "de": "Gewundener Bach",
+    "es": "Arroyo sinuoso",
+    "fr": "Ruisseau sinueux",
+    "he": "נחל מתפתל",
+    "hu": "Kanyargó patak",
+    "it": "Ruscello sinuoso",
+    "nl": "Kronkelende beek",
+    "pl": "Kręty strumień",
+    "pt-BR": "Riacho sinuoso",
+    "sk": "Kľukatý potok",
+    "tr": "Kıvrımlı dere",
+    "uk": "Звивистий струмок"
+  },
+  "collection": "waves",
+  "color": "green",
+  "seed": "#1e4b3b",
+  "tone": "dark",
+  "source": {
+    "text": "Mori Yuzan, Hamonshu, volume 2, 1903",
+    "url": "https://archive.org/details/hamonshuy00mori/page/n1/mode/1up",
+    "rights": "https://archive.org/details/hamonshuy00mori"
+  }
+}

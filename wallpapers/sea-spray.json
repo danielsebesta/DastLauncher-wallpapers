@@ -1,0 +1,28 @@
+{
+  "name": {
+    "en": "Sea spray",
+    "ar": "رذاذ البحر",
+    "cs": "Mořská tříšť",
+    "de": "Gischt",
+    "es": "Salpicaduras del mar",
+    "fr": "Embruns",
+    "he": "רסס ים",
+    "hu": "Tengeri permet",
+    "it": "Spruzzi marini",
+    "nl": "Opspattend zeewater",
+    "pl": "Morskie bryzgi",
+    "pt-BR": "Borrifos do mar",
+    "sk": "Morská triešť",
+    "tr": "Deniz serpintisi",
+    "uk": "Морські бризки"
+  },
+  "collection": "waves",
+  "color": "blue",
+  "seed": "#bed7e8",
+  "tone": "light",
+  "source": {
+    "text": "Mori Yuzan, Hamonshu, volume 3, 1903",
+    "url": "https://archive.org/details/hamonshuyv3mori/page/n19/mode/1up",
+    "rights": "https://archive.org/details/hamonshuyv3mori"
+  }
+}

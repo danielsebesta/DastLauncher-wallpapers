@@ -1,0 +1,27 @@
+{
+  "name": {
+    "en": "Church tower",
+    "ar": "برج الكنيسة",
+    "cs": "Kostelní věž",
+    "de": "Kirchturm",
+    "es": "Torre de iglesia",
+    "fr": "Clocher",
+    "he": "מגדל הכנסייה",
+    "hu": "Templomtorony",
+    "it": "Campanile",
+    "nl": "Kerktoren",
+    "pl": "Wieża kościelna",
+    "pt-BR": "Torre da igreja",
+    "sk": "Kostolná veža",
+    "tr": "Kilise kulesi",
+    "uk": "Церковна вежа"
+  },
+  "collection": "hammershoi",
+  "color": "pink",
+  "seed": "#a27d63",
+  "tone": "light",
+  "source": {
+    "text": "Vilhelm Hammershøi, St Peter’s Church, Statens Museum for Kunst KMS2051, 1906",
+    "url": "https://commons.wikimedia.org/wiki/File:Vilhelm_Hammersh%C3%B8i,_Petri_Kirke,_1906,_KMS2051,_Statens_Museum_for_Kunst.jpg"
+  }
+}

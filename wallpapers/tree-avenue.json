@@ -1,0 +1,27 @@
+{
+  "name": {
+    "en": "Tree avenue",
+    "ar": "ممر الأشجار",
+    "cs": "Alej",
+    "de": "Allee",
+    "es": "Alameda",
+    "fr": "Allée d’arbres",
+    "he": "שדרת עצים",
+    "hu": "Fasor",
+    "it": "Viale alberato",
+    "nl": "Bomenlaan",
+    "pl": "Aleja drzew",
+    "pt-BR": "Alameda",
+    "sk": "Aleja",
+    "tr": "Ağaçlı yol",
+    "uk": "Алея"
+  },
+  "collection": "hammershoi",
+  "color": "orange",
+  "seed": "#5d5128",
+  "tone": "light",
+  "source": {
+    "text": "Vilhelm Hammershøi, Part of Jægersborg Allé, study, Statens Museum for Kunst KMS8007, 1892",
+    "url": "https://commons.wikimedia.org/wiki/File:Vilhelm_Hammersh%C3%B8i,_Parti_fra_J%C3%A6gersborg_All%C3%A9_Studie,_1892,_KMS8007,_Statens_Museum_for_Kunst.jpg"
+  }
+}

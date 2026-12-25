@@ -1,0 +1,27 @@
+{
+  "name": {
+    "en": "Lakeside trees",
+    "ar": "أشجار البحيرة",
+    "cs": "Stromy u jezera",
+    "de": "Bäume am See",
+    "es": "Árboles del lago",
+    "fr": "Arbres du lac",
+    "he": "עצים ליד האגם",
+    "hu": "Fák a tónál",
+    "it": "Alberi sul lago",
+    "nl": "Bomen aan het meer",
+    "pl": "Drzewa nad jeziorem",
+    "pt-BR": "Árvores do lago",
+    "sk": "Stromy pri jazere",
+    "tr": "Göl kenarındaki ağaçlar",
+    "uk": "Дерева біля озера"
+  },
+  "collection": "hammershoi",
+  "color": "blue",
+  "seed": "#b9ada4",
+  "tone": "light",
+  "source": {
+    "text": "Vilhelm Hammershøi, Study for Sunshine and rain, Lake Gentofte, Statens Museum for Kunst DEP693, 1903",
+    "url": "https://commons.wikimedia.org/wiki/File:Vilhelm_Hammersh%C3%B8i,_Forstudie_til_Solregn_Gentofte_S%C3%B8_,_1903,_DEP693,_Statens_Museum_for_Kunst.jpg"
+  }
+}

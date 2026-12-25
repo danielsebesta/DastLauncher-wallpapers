@@ -1,0 +1,28 @@
+{
+  "name": {
+    "en": "Moonlight",
+    "ar": "ضوء القمر",
+    "cs": "Měsíční světlo",
+    "de": "Mondlicht",
+    "es": "Luz de luna",
+    "fr": "Clair de lune",
+    "he": "אור ירח",
+    "hu": "Holdfény",
+    "it": "Chiaro di luna",
+    "nl": "Maanlicht",
+    "pl": "Światło księżyca",
+    "pt-BR": "Luar",
+    "sk": "Mesačné svetlo",
+    "tr": "Ay ışığı",
+    "uk": "Місячне світло"
+  },
+  "collection": "hammershoi",
+  "color": "red",
+  "seed": "#44332d",
+  "tone": "dark",
+  "source": {
+    "text": "Vilhelm Hammershøi, Moonlight, Strandgade 30, The Metropolitan Museum of Art 2012.203, 1900–1906",
+    "url": "https://www.metmuseum.org/art/collection/search/441933",
+    "rights": "https://commons.wikimedia.org/wiki/File:Vilhelm_Hammersh%C3%B8i,_%22Moonlight,_Strandgade_30%22,_1900%E2%80%931906,_2012.203,_MET.jpg"
+  }
+}

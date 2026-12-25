@@ -1,0 +1,28 @@
+{
+  "name": {
+    "en": "Curling wave",
+    "ar": "موجة ملتفة",
+    "cs": "Stočená vlna",
+    "de": "Eingerollte Welle",
+    "es": "Ola rizada",
+    "fr": "Vague enroulée",
+    "he": "גל מסתלסל",
+    "hu": "Göndör hullám",
+    "it": "Onda arricciata",
+    "nl": "Krullende golf",
+    "pl": "Skręcona fala",
+    "pt-BR": "Onda enrolada",
+    "sk": "Stočená vlna",
+    "tr": "Kıvrılan dalga",
+    "uk": "Закручена хвиля"
+  },
+  "collection": "waves",
+  "color": "blue",
+  "seed": "#f2e8cf",
+  "tone": "light",
+  "source": {
+    "text": "Mori Yuzan, Hamonshu, volume 1, 1903",
+    "url": "https://archive.org/details/hamonshuyv1mori/page/n8/mode/1up",
+    "rights": "https://archive.org/details/hamonshuyv1mori"
+  }
+}

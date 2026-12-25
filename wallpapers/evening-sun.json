@@ -1,0 +1,28 @@
+{
+  "name": {
+    "en": "Evening sun",
+    "ar": "شمس المساء",
+    "cs": "Večerní slunce",
+    "de": "Abendsonne",
+    "es": "Sol poniente",
+    "fr": "Soleil du soir",
+    "he": "שמש ערב",
+    "hu": "Lemenő nap",
+    "it": "Sole della sera",
+    "nl": "Avondzon",
+    "pl": "Wieczorne słońce",
+    "pt-BR": "Sol poente",
+    "sk": "Večerné slnko",
+    "tr": "Akşam güneşi",
+    "uk": "Вечірнє сонце"
+  },
+  "collection": "waves",
+  "color": "orange",
+  "seed": "#381127",
+  "tone": "dark",
+  "source": {
+    "text": "Mori Yuzan, Hamonshu, volume 1, 1903",
+    "url": "https://archive.org/details/hamonshuyv1mori/page/n13/mode/1up",
+    "rights": "https://archive.org/details/hamonshuyv1mori"
+  }
+}

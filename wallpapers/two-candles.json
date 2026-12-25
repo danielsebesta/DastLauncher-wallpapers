@@ -1,0 +1,27 @@
+{
+  "name": {
+    "en": "Two candles",
+    "ar": "شمعتان",
+    "cs": "Dvě svíčky",
+    "de": "Zwei Kerzen",
+    "es": "Dos velas",
+    "fr": "Deux bougies",
+    "he": "שני נרות",
+    "hu": "Két gyertya",
+    "it": "Due candele",
+    "nl": "Twee kaarsen",
+    "pl": "Dwie świece",
+    "pt-BR": "Duas velas",
+    "sk": "Dve sviečky",
+    "tr": "İki mum",
+    "uk": "Дві свічки"
+  },
+  "collection": "hammershoi",
+  "color": "orange",
+  "seed": "#9f8c75",
+  "tone": "dark",
+  "source": {
+    "text": "Vilhelm Hammershøi, Two candles on a table, Statens Museum for Kunst KMS9203, 1901",
+    "url": "https://commons.wikimedia.org/wiki/File:Vilhelm_Hammersh%C3%B8i,_To_lys_p%C3%A5_et_bord,_1901,_KMS9203,_Statens_Museum_for_Kunst.jpg"
+  }
+}

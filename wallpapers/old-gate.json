@@ -1,0 +1,27 @@
+{
+  "name": {
+    "en": "Old gate",
+    "ar": "بوابة قديمة",
+    "cs": "Stará brána",
+    "de": "Altes Tor",
+    "es": "Portón antiguo",
+    "fr": "Vieux portail",
+    "he": "שער ישן",
+    "hu": "Régi kapu",
+    "it": "Vecchio portone",
+    "nl": "Oude poort",
+    "pl": "Stara brama",
+    "pt-BR": "Portão antigo",
+    "sk": "Stará brána",
+    "tr": "Eski kapı",
+    "uk": "Стара брама"
+  },
+  "collection": "hammershoi",
+  "color": "violet",
+  "seed": "#b19f89",
+  "tone": "light",
+  "source": {
+    "text": "Vilhelm Hammershøi, The buildings of the Asiatic Company, Statens Museum for Kunst KMS6657, 1902",
+    "url": "https://commons.wikimedia.org/wiki/File:Vilhelm_Hammersh%C3%B8i,_Asiatisk_Compagnis_bygninger,_set_fra_St_Ann%C3%A6_Gade_p%C3%A5_Christianshavn,_K%C3%B8benhavn,_1902,_KMS6657,_Statens_Museum_for_Kunst.jpg"
+  }
+}

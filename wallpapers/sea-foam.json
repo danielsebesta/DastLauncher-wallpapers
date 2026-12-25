@@ -1,0 +1,28 @@
+{
+  "name": {
+    "en": "Sea foam",
+    "ar": "زبد البحر",
+    "cs": "Mořská pěna",
+    "de": "Meeresschaum",
+    "es": "Espuma de mar",
+    "fr": "Écume de mer",
+    "he": "קצף ים",
+    "hu": "Tengeri hab",
+    "it": "Schiuma di mare",
+    "nl": "Zeeschuim",
+    "pl": "Piana morska",
+    "pt-BR": "Espuma do mar",
+    "sk": "Morská pena",
+    "tr": "Deniz köpüğü",
+    "uk": "Морська піна"
+  },
+  "collection": "waves",
+  "color": "red",
+  "seed": "#902546",
+  "tone": "light",
+  "source": {
+    "text": "Mori Yuzan, Hamonshu, volume 3, 1903",
+    "url": "https://archive.org/details/hamonshuyv3mori/page/n2/mode/1up",
+    "rights": "https://archive.org/details/hamonshuyv3mori"
+  }
+}

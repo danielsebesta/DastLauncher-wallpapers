@@ -1,0 +1,28 @@
+{
+  "name": {
+    "en": "Ink wave",
+    "ar": "موجة بالحبر",
+    "cs": "Tušová vlna",
+    "de": "Tuschewelle",
+    "es": "Ola de tinta",
+    "fr": "Vague à l’encre",
+    "he": "גל בדיו",
+    "hu": "Tushullám",
+    "it": "Onda d’inchiostro",
+    "nl": "Inktgolf",
+    "pl": "Fala tuszem",
+    "pt-BR": "Onda de nanquim",
+    "sk": "Tušová vlna",
+    "tr": "Mürekkep dalga",
+    "uk": "Хвиля тушшю"
+  },
+  "collection": "waves",
+  "color": "white",
+  "seed": "#ccc9bd",
+  "tone": "dark",
+  "source": {
+    "text": "Mori Yuzan, Hamonshu, volume 3, 1903",
+    "url": "https://archive.org/details/hamonshuyv3mori/page/n8/mode/1up",
+    "rights": "https://archive.org/details/hamonshuyv3mori"
+  }
+}

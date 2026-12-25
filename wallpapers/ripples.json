@@ -1,0 +1,28 @@
+{
+  "name": {
+    "en": "Ripples",
+    "ar": "تموجات",
+    "cs": "Vlnky",
+    "de": "Gekräuseltes Wasser",
+    "es": "Ondas en el agua",
+    "fr": "Ondulations",
+    "he": "אדוות",
+    "hu": "Fodrozódó víz",
+    "it": "Increspature",
+    "nl": "Rimpelingen",
+    "pl": "Zmarszczki na wodzie",
+    "pt-BR": "Ondulações",
+    "sk": "Vlnky",
+    "tr": "Dalgacıklar",
+    "uk": "Брижі"
+  },
+  "collection": "waves",
+  "color": "yellow",
+  "seed": "#eab53f",
+  "tone": "light",
+  "source": {
+    "text": "Mori Yuzan, Hamonshu, volume 3, 1903",
+    "url": "https://archive.org/details/hamonshuyv3mori/page/n20/mode/1up",
+    "rights": "https://archive.org/details/hamonshuyv3mori"
+  }
+}
