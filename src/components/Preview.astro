@@ -3,7 +3,7 @@ import { Picture } from 'astro:assets';
 import HomeScreen from './HomeScreen.astro';
 import type { Locale } from '../lib/locale';
 import type { Translator } from '../lib/strings';
-import { nameIn, type Wallpaper } from '../lib/wallpapers';
+import { nameIn, variantsOf, type Wallpaper } from '../lib/wallpapers';
 
 interface Props {
   locale: Locale;
@@ -12,22 +12,32 @@ interface Props {
 }
 
 const { locale, strings, wallpaper } = Astro.props;
+const variants = variantsOf(wallpaper);
+const isPaired = variants.length > 1;
+const alt = strings.named('detail.alt', nameIn(locale, wallpaper));
+const sizes = `(min-width: 720px) min(342px, 40vw, 45vh - 50px), min(306px, 100vw - 32px, 45vh - ${isPaired ? 120 : 92}px)`;
 ---
 
-<div class="screen" style={`background:${wallpaper.seed}`}>
-  <Picture
-    src={wallpaper.image}
-    alt={strings.named('detail.alt', nameIn(locale, wallpaper))}
-    width={720}
-    widths={[320, 480, 640, 720, 960]}
-    sizes="(min-width: 720px) min(342px, 40vw, 45vh - 50px), min(306px, 100vw - 32px, 45vh - 92px)"
-    formats={['avif']}
-    fallbackFormat="webp"
-    quality={65}
-    loading="eager"
-    fetchpriority="high"
-  />
-  <HomeScreen locale={locale} strings={strings} tone={wallpaper.tone} />
+<div class:list={['screen', { paired: isPaired }]} style={`background:${wallpaper.seed}`}>
+  {
+    variants.map(({ tone, image }) => (
+      <div class="variant" data-variant={tone}>
+        <Picture
+          src={image}
+          alt={alt}
+          width={720}
+          widths={[320, 480, 640, 720, 960]}
+          sizes={sizes}
+          formats={['avif']}
+          fallbackFormat="webp"
+          quality={65}
+          loading="eager"
+          fetchpriority="high"
+        />
+        <HomeScreen locale={locale} strings={strings} tone={tone} />
+      </div>
+    ))
+  }
 </div>
 
 <style>
@@ -43,6 +53,24 @@ const { locale, strings, wallpaper } = Astro.props;
     overflow: hidden;
     container-type: inline-size;
     view-transition-name: wallpaper;
+  }
+
+  .paired {
+    --chrome: 266px;
+  }
+
+  .variant {
+    position: absolute;
+    inset: 0;
+    transition:
+      opacity var(--spring-default-effects-duration) var(--spring-default-effects),
+      visibility var(--spring-default-effects-duration);
+  }
+
+  :global(main:has(#variant-light:checked)) [data-variant='dark'],
+  :global(main:has(#variant-dark:checked)) [data-variant='light'] {
+    visibility: hidden;
+    opacity: 0;
   }
 
   .screen :global(img) {

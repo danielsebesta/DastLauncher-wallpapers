@@ -4,18 +4,17 @@ import Icon from './Icon.astro';
 import { file } from '../lib/links';
 import type { Locale } from '../lib/locale';
 import type { Translator } from '../lib/strings';
-import { downloadName, originalFile, type Wallpaper } from '../lib/wallpapers';
+import type { Variant } from '../lib/wallpapers';
 
 interface Props {
   locale: Locale;
   strings: Translator;
-  wallpaper: Wallpaper;
+  variant: Variant;
 }
 
-const { locale, strings, wallpaper } = Astro.props;
-const name = downloadName(wallpaper.slug);
-const { width, height } = wallpaper.image;
-const { size } = await stat(originalFile(wallpaper.slug));
+const { locale, strings, variant } = Astro.props;
+const { width, height } = variant.image;
+const { size } = await stat(variant.original);
 const readableSize = new Intl.NumberFormat(locale.lang, {
   style: 'unit',
   unit: 'kilobyte',
@@ -24,7 +23,7 @@ const readableSize = new Intl.NumberFormat(locale.lang, {
 ---
 
 <div>
-  <a class="state" href={file(`download/${name}`)} download={name}>
+  <a class="state" href={file(`download/${variant.download}`)} download={variant.download}>
     <Icon name="download" />
     {strings.text('detail.download')}
   </a>

@@ -1,5 +1,5 @@
 ---
-import { Picture } from 'astro:assets';
+import TilePicture from './TilePicture.astro';
 import { pageLink } from '../lib/links';
 import type { Locale } from '../lib/locale';
 import { nameIn, type Wallpaper } from '../lib/wallpapers';
@@ -19,18 +19,7 @@ const eager = isFirst ? 4 : 0;
     wallpapers.map((wallpaper, index) => (
       <li data-color={wallpaper.color}>
         <a class="tile state" href={pageLink(locale, wallpaper.slug)} style={`--seed:${wallpaper.seed}`}>
-          <Picture
-            src={wallpaper.image}
-            alt={nameIn(locale, wallpaper)}
-            width={480}
-            widths={[200, 320, 400, 480, 640]}
-            sizes="(min-width: 1248px) 190px, (min-width: 1072px) 20vw, (min-width: 600px) 25vw, calc(50vw - 20px)"
-            formats={['avif']}
-            fallbackFormat="webp"
-            quality={60}
-            loading={index < eager ? 'eager' : 'lazy'}
-            fetchpriority={index < eager ? 'high' : 'auto'}
-          />
+          <TilePicture wallpaper={wallpaper} alt={nameIn(locale, wallpaper)} isEager={index < eager} />
         </a>
       </li>
     ))

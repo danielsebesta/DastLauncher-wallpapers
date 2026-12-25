@@ -4,12 +4,13 @@ import DownloadButton from '../../components/DownloadButton.astro';
 import HowTo from '../../components/HowTo.astro';
 import Icon from '../../components/Icon.astro';
 import Preview from '../../components/Preview.astro';
-import PreviewSwitch from '../../components/PreviewSwitch.astro';
+import Switch from '../../components/Switch.astro';
 import Page from '../../layouts/Page.astro';
 import { pageLink } from '../../lib/links';
 import { localePaths, type Locale } from '../../lib/locale';
 import { stringsFor } from '../../lib/strings';
-import { nameIn, wallpapers, type Wallpaper } from '../../lib/wallpapers';
+import { nameIn, variantsOf, wallpapers, type Wallpaper } from '../../lib/wallpapers';
+import chooseVariant from '../../scripts/variant.js?raw';
 
 export const getStaticPaths = () =>
   localePaths().flatMap(({ params, props }) =>
@@ -28,6 +29,8 @@ const { locale, wallpaper } = Astro.props;
 const strings = stringsFor(locale);
 const name = nameIn(locale, wallpaper);
 const alt = strings.named('detail.alt', name);
+const variants = variantsOf(wallpaper);
+const isPaired = variants.length > 1;
 const shared = await getImage({
   src: wallpaper.image,
   width: 1200,
@@ -61,8 +64,36 @@ const shared = await getImage({
     <h1>{name}</h1>
     <Preview locale={locale} strings={strings} wallpaper={wallpaper} />
     <div class="actions">
-      <PreviewSwitch strings={strings} />
-      <DownloadButton locale={locale} strings={strings} wallpaper={wallpaper} />
+      {
+        isPaired && (
+          <>
+            <Switch
+              name="variant"
+              label={strings.text('detail.variantLabel')}
+              options={[
+                { id: 'variant-light', icon: 'light', label: strings.text('detail.variantLight') },
+                { id: 'variant-dark', icon: 'dark', label: strings.text('detail.variantDark') },
+              ]}
+            />
+            <script is:inline set:html={chooseVariant} />
+          </>
+        )
+      }
+      <Switch
+        name="preview"
+        label={strings.text('detail.previewLabel')}
+        options={[
+          { id: 'preview-home', icon: 'homeScreen', label: strings.text('detail.previewHome') },
+          { id: 'preview-wallpaper', icon: 'picture', label: strings.text('detail.previewWallpaper') },
+        ]}
+      />
+      {
+        variants.map((variant) => (
+          <div class="download" data-variant={variant.tone}>
+            <DownloadButton locale={locale} strings={strings} variant={variant} />
+          </div>
+        ))
+      }
     </div>
     <HowTo strings={strings} />
   </main>
@@ -106,6 +137,11 @@ const shared = await getImage({
   main > :global(section) {
     inline-size: 100%;
     max-inline-size: 360px;
+  }
+
+  main:has(#variant-light:checked) .download[data-variant='dark'],
+  main:has(#variant-dark:checked) .download[data-variant='light'] {
+    display: none;
   }
 
   main:has(#preview-wallpaper:checked) :global(.home) {

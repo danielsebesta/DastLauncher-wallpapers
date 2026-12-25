@@ -24,6 +24,9 @@ export const ICONS = {
   wifi: '<path fill="currentColor" stroke="none" d="M12 20 2 8.6a14.4 14.4 0 0 1 20 0Z"/>',
   battery:
     '<path fill="currentColor" stroke="none" d="M10 2.5h4v2h1.5a1.5 1.5 0 0 1 1.5 1.5v14a1.5 1.5 0 0 1-1.5 1.5h-7A1.5 1.5 0 0 1 7 20V6a1.5 1.5 0 0 1 1.5-1.5H10Z"/>',
+  light:
+    '<circle cx="12" cy="12" r="3.8"/><path d="M12 3.5V5M12 19v1.5M3.5 12H5M19 12h1.5M6 6l1.1 1.1M16.9 16.9 18 18M18 6l-1.1 1.1M7.1 16.9 6 18"/>',
+  dark: '<path d="M19.5 14.4A8 8 0 0 1 9.6 4.5a8 8 0 1 0 9.9 9.9Z"/>',
   picture:
     '<rect x="4" y="4" width="16" height="16" rx="2.5"/><path d="m5 17.5 4.5-5 3.5 3.5 2-2 4 4M15 8.8v.01"/>',
 } as const;

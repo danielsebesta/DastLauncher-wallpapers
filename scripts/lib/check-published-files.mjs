@@ -1,21 +1,22 @@
 import { readFile } from 'node:fs/promises';
 import { join } from 'node:path';
+import { DARK } from './wallpaper-rules.mjs';
 
 const FONT_LICENCE = 'allo-OFL.txt';
 const FONT_LICENCE_TITLE = 'SIL OPEN FONT LICENSE';
 
-export async function checkDownloads({ dist, files, originals, slugs }, report) {
-  for (const slug of slugs) {
-    const file = `download/dastlauncher-${slug}.webp`;
+export async function checkDownloads({ dist, files, originals, pictures }, report) {
+  for (const picture of pictures) {
+    const file = `download/dastlauncher-${picture.replace(DARK, '-dark')}.webp`;
     if (!files.has(file)) {
       report.add(file, 'The download is missing.');
       continue;
     }
     const [published, original] = await Promise.all([
       readFile(join(dist, file)),
-      readFile(join(originals, `${slug}.webp`)),
+      readFile(join(originals, `${picture}.webp`)),
     ]);
-    if (!published.equals(original)) report.add(file, `The download differs from wallpapers/${slug}.webp.`);
+    if (!published.equals(original)) report.add(file, `The download differs from wallpapers/${picture}.webp.`);
   }
 }
 

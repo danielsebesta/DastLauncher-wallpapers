@@ -1,25 +1,22 @@
 ---
 import Icon from './Icon.astro';
 import type { IconName } from '../lib/icons';
-import type { Translator } from '../lib/strings';
 
 interface Props {
-  strings: Translator;
+  name: string;
+  label: string;
+  options: { id: string; icon: IconName; label: string }[];
 }
 
-const { strings } = Astro.props;
-const options: { id: string; icon: IconName; label: string }[] = [
-  { id: 'preview-home', icon: 'homeScreen', label: strings.text('detail.previewHome') },
-  { id: 'preview-wallpaper', icon: 'picture', label: strings.text('detail.previewWallpaper') },
-];
+const { name, label, options } = Astro.props;
 ---
 
 <fieldset>
-  <legend class="visually-hidden">{strings.text('detail.previewLabel')}</legend>
+  <legend class="visually-hidden">{label}</legend>
   {
     options.map(({ id, icon, label }, index) => (
       <label>
-        <input type="radio" name="preview" id={id} checked={index === 0} />
+        <input type="radio" name={name} id={id} checked={index === 0} />
         <span class="option state">
           <Icon name={icon} />
           <Icon name="check" />

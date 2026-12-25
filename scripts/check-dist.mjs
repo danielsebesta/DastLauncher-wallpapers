@@ -9,6 +9,7 @@ import { addressesInCss, referencesOf } from './lib/references.mjs';
 import { createReport } from './lib/report.mjs';
 import { problemWithReference } from './lib/resolve-reference.mjs';
 import { addressOf } from './lib/site.mjs';
+import { DARK } from './lib/wallpaper-rules.mjs';
 
 const NOT_FOUND = '404.html';
 const INDEPENDENT_OF_DEPTH = /^(\/|#|[a-z]+:)/i;
@@ -18,7 +19,8 @@ const dist = join(root, 'dist');
 const originals = join(root, 'wallpapers');
 const report = createReport();
 const files = await listFiles(dist);
-const slugs = (await readdir(originals)).filter((file) => file.endsWith('.webp')).map((file) => file.slice(0, -5));
+const pictures = (await readdir(originals)).filter((file) => file.endsWith('.webp')).map((file) => file.slice(0, -5));
+const slugs = pictures.filter((picture) => !picture.endsWith(DARK));
 const sources = new Map(await Promise.all(slugs.map(async (slug) => [slug, await sourceOf(slug)])));
 const sourceAddresses = new Set(Array.from(sources.values(), ({ url }) => url));
 
@@ -39,7 +41,7 @@ async function checkSite() {
   }
   for (const { file, text } of await readAll('.svg')) checkReferences(file, parseElements(text).flatMap(referencesOf));
   checkScripts([...(await readAll('.js')), ...(await readAll('.mjs'))], pages, report);
-  await checkDownloads({ dist, files, originals, slugs }, report);
+  await checkDownloads({ dist, files, originals, pictures }, report);
   await checkFontLicence({ dist, files }, report);
 }
 

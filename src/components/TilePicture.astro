@@ -1,0 +1,45 @@
+---
+import type { ImageMetadata } from 'astro';
+import { getImage } from 'astro:assets';
+import type { Wallpaper } from '../lib/wallpapers';
+
+interface Props {
+  wallpaper: Wallpaper;
+  alt: string;
+  isEager: boolean;
+}
+
+const { wallpaper, alt, isEager } = Astro.props;
+const sizes =
+  '(min-width: 1248px) 190px, (min-width: 1072px) 20vw, (min-width: 600px) 25vw, calc(50vw - 20px)';
+const preview = (src: ImageMetadata, format: 'avif' | 'webp') =>
+  getImage({ src, format, width: 480, widths: [200, 320, 400, 480, 640], quality: 60 });
+const { image, dark } = wallpaper;
+const [modern, fallback] = await Promise.all([preview(image, 'avif'), preview(image, 'webp')]);
+const night = dark ? await Promise.all([preview(dark, 'avif'), preview(dark, 'webp')]) : [];
+---
+
+<picture>
+  {
+    night.map(({ srcSet, options }) => (
+      <source
+        media="(prefers-color-scheme: dark)"
+        type={`image/${options.format}`}
+        srcset={srcSet.attribute}
+        sizes={sizes}
+      />
+    ))
+  }
+  <source type="image/avif" srcset={modern.srcSet.attribute} sizes={sizes} />
+  <img
+    src={fallback.src}
+    srcset={fallback.srcSet.attribute}
+    sizes={sizes}
+    alt={alt}
+    width={fallback.attributes['width']}
+    height={fallback.attributes['height']}
+    loading={isEager ? 'eager' : 'lazy'}
+    decoding="async"
+    fetchpriority={isEager ? 'high' : 'auto'}
+  />
+</picture>

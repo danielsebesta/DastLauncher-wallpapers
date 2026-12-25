@@ -6,13 +6,13 @@ Rules for coding agents and people working in this repository. [README.md](READM
 
 - `npm test` checks the content, the types, the build and the built site. Run it before you call work done.
 - `npm run dev` serves the site at `http://localhost:4321/DastLauncher-wallpapers/`.
-- `npm run add` adds a wallpaper. Do not create the two files by hand.
+- `npm run add` adds a wallpaper and `npm run add-dark` a dark variant. Do not create the files by hand.
 
 ## Where things are
 
 | Path | Content |
 |---|---|
-| `wallpapers/` | One WebP and one JSON file for each wallpaper |
+| `wallpapers/` | One WebP and one JSON file for each wallpaper, and `<slug>.dark.webp` when a light one has a dark variant |
 | `src/i18n/` | The texts, one file for each language, with the same keys in all of them |
 | `src/lib/locales.mjs` | The list of languages |
 | `src/pages/`, `src/components/`, `src/styles/` | The Astro site |

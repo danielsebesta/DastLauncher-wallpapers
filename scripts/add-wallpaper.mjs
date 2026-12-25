@@ -1,28 +1,20 @@
 import { access, writeFile } from 'node:fs/promises';
 import { join, relative, resolve } from 'node:path';
-import sharp from 'sharp';
 import { COLLECTIONS } from '../src/lib/collections.ts';
 import { COLORS } from '../src/lib/colors.ts';
 import { GENERATED } from '../src/lib/sources.ts';
 import { encodeWallpaper } from './lib/encode-wallpaper.mjs';
+import { Refusal, refuseUnsuitable, runCommand } from './lib/command.mjs';
 import { seedOf } from './lib/seed.mjs';
 import { toneOf } from './lib/tone.mjs';
-import { HEIGHT, MAX_BYTES, SLUG, SLUG_HINT, WIDTH } from './lib/wallpaper-rules.mjs';
+import { MAX_BYTES, SLUG, SLUG_HINT } from './lib/wallpaper-rules.mjs';
 
 const USAGE = `Usage: npm run add -- <picture> <slug> "<English name>" <collection> <color> <${GENERATED} | "<source>" <https address>>
 Collections: ${COLLECTIONS.join(', ')}
 Colors: ${COLORS.join(', ')}`;
 const ROOT = join(import.meta.dirname, '..');
 
-class Refusal extends Error {}
-
-try {
-  await addWallpaper(process.argv.slice(2));
-} catch (error) {
-  if (!(error instanceof Refusal)) throw error;
-  console.error(error.message);
-  process.exitCode = 1;
-}
+await runCommand(addWallpaper);
 
 async function addWallpaper([path, slug, name, collection, color, origin, url, ...rest]) {
   const isGenerated = origin === GENERATED;
@@ -55,24 +47,6 @@ async function addWallpaper([path, slug, name, collection, color, origin, url, .
   await writeFile(files[1], `${JSON.stringify(details, null, 2)}\n`, { flag: 'wx' });
   console.log(`Added ${files.map((file) => relative(ROOT, file)).join(' and ')}, seed ${seed}.`);
   console.log('Add the name in other languages if you know it, then run npm test.');
-}
-
-async function refuseUnsuitable(picture) {
-  const { width, height } = await sizeOf(picture);
-  if (width < WIDTH || height < HEIGHT) {
-    throw new Refusal(`The picture is ${width}x${height}; it must be at least ${WIDTH}x${HEIGHT}.`);
-  }
-  const isRightRatio = Math.abs(width - (height * WIDTH) / HEIGHT) <= 1;
-  if (!isRightRatio) throw new Refusal(`The picture is ${width}x${height}; crop it to the ratio 9:20 first.`);
-}
-
-async function sizeOf(picture) {
-  try {
-    const { autoOrient } = await sharp(picture).metadata();
-    return autoOrient;
-  } catch (error) {
-    throw new Refusal(`${picture} cannot be read as a picture: ${error.message.trim()}.`);
-  }
 }
 
 async function exists(file) {

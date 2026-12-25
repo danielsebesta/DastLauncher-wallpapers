@@ -53,6 +53,12 @@ The command writes two files, and nothing else needs editing:
 - `wallpapers/wild-rose.webp`, the picture as visitors download it
 - `wallpapers/wild-rose.json`, its name, collection, colour and source, the seed for the colours of its page, and its tone, which decides whether the preview shows white or black text
 
+A light wallpaper can have a dark variant for the dark theme. It is one more picture, `wallpapers/<slug>.dark.webp`, with the same crop:
+
+```sh
+npm run add-dark -- picture-at-night.png wild-rose
+```
+
 If the page of the original does not state the rights itself, add the address that does as `rights` to `source`. A new collection needs its id in `src/lib/collections.ts` and its title as `collection.<id>` in every language.
 
 Names in other languages go into the same JSON file. A language without a name shows the English one. Read [CONTRIBUTING.md](CONTRIBUTING.md) before you open a pull request.

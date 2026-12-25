@@ -25,6 +25,14 @@ export async function pictureHash(picture) {
   return withoutBrightness.map((frequency) => frequency > median);
 }
 
+export async function pictureColors(picture) {
+  return sharp(picture).removeAlpha().resize(KEPT, KEPT, { fit: 'fill' }).raw().toBuffer();
+}
+
+export function colorDistance(first, second) {
+  return sum(first, (value, index) => Math.abs(value - second[index])) / first.length;
+}
+
 export function hashDistance(first, second) {
   return first.filter((bit, index) => bit !== second[index]).length;
 }
