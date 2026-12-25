@@ -1,0 +1,28 @@
+{
+  "name": {
+    "en": "Bird of paradise",
+    "ar": "طائر الجنة",
+    "cs": "Rajka",
+    "de": "Paradiesvogel",
+    "es": "Ave del paraíso",
+    "fr": "Oiseau de paradis",
+    "he": "ציפור גן עדן",
+    "hu": "Paradicsommadár",
+    "it": "Uccello del paradiso",
+    "nl": "Paradijsvogel",
+    "pl": "Rajski ptak",
+    "pt-BR": "Ave-do-paraíso",
+    "sk": "Rajka",
+    "tr": "Cennet kuşu",
+    "uk": "Райський птах"
+  },
+  "collection": "birds",
+  "color": "yellow",
+  "seed": "#fecd02",
+  "tone": "dark",
+  "source": {
+    "text": "John Gould and William Hart, The Birds of New Guinea, 1875–1888",
+    "url": "https://purl.org/nga/collection/artobject/73675",
+    "rights": "https://commons.wikimedia.org/wiki/File:John_Gould_and_W._Hart,_Bird_of_Paradise_(Paradisea_apoda),_published_1875-1888,_NGA_73675.jpg"
+  }
+}

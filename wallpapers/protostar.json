@@ -1,0 +1,28 @@
+{
+  "name": {
+    "en": "Protostar",
+    "ar": "نجم أولي",
+    "cs": "Protohvězda",
+    "de": "Protostern",
+    "es": "Protoestrella",
+    "fr": "Protoétoile",
+    "he": "קדם-כוכב",
+    "hu": "Protocsillag",
+    "it": "Protostella",
+    "nl": "Protoster",
+    "pl": "Protogwiazda",
+    "pt-BR": "Protoestrela",
+    "sk": "Protohviezda",
+    "tr": "Önyıldız",
+    "uk": "Протозоря"
+  },
+  "collection": "space",
+  "color": "red",
+  "seed": "#b52933",
+  "tone": "dark",
+  "source": {
+    "text": "NASA, ESA, CSA, STScI, L1527 and Protostar (James Webb Space Telescope), 2022",
+    "url": "https://science.nasa.gov/asset/webb/l1527-and-protostar-nircam-image/",
+    "rights": "https://www.stsci.edu/copyright"
+  }
+}

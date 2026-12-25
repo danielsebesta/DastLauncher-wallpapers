@@ -1,0 +1,28 @@
+{
+  "name": {
+    "en": "Jupiter",
+    "ar": "المشتري",
+    "cs": "Jupiter",
+    "de": "Jupiter",
+    "es": "Júpiter",
+    "fr": "Jupiter",
+    "he": "צדק",
+    "hu": "Jupiter",
+    "it": "Giove",
+    "nl": "Jupiter",
+    "pl": "Jowisz",
+    "pt-BR": "Júpiter",
+    "sk": "Jupiter",
+    "tr": "Jüpiter",
+    "uk": "Юпітер"
+  },
+  "collection": "space",
+  "color": "orange",
+  "seed": "#d1aa63",
+  "tone": "dark",
+  "source": {
+    "text": "NASA, ESA, A. Simon (GSFC), M. H. Wong (UC Berkeley), Jupiter (Hubble Space Telescope), 2019",
+    "url": "https://science.nasa.gov/asset/hubble/jupiter-2019/",
+    "rights": "https://www.stsci.edu/copyright"
+  }
+}

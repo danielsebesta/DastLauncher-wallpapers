@@ -1,0 +1,27 @@
+{
+  "name": {
+    "en": "Fireworks",
+    "ar": "ألعاب نارية",
+    "cs": "Ohňostroj",
+    "de": "Feuerwerk",
+    "es": "Fuegos artificiales",
+    "fr": "Feu d'artifice",
+    "he": "זיקוקים",
+    "hu": "Tűzijáték",
+    "it": "Fuochi d'artificio",
+    "nl": "Vuurwerk",
+    "pl": "Fajerwerki",
+    "pt-BR": "Fogos de artifício",
+    "sk": "Ohňostroj",
+    "tr": "Havai fişekler",
+    "uk": "Феєрверк"
+  },
+  "collection": "ukiyo-e",
+  "color": "blue",
+  "seed": "#35494b",
+  "tone": "dark",
+  "source": {
+    "text": "Utagawa Hiroshige, Fireworks at Ryōgoku Bridge, 1858",
+    "url": "https://www.rijksmuseum.nl/nl/collectie/object/AK-MAK-1612--f7f9f152e44eed55a89321c144ab069d"
+  }
+}

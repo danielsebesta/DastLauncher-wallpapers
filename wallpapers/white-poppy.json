@@ -1,0 +1,27 @@
+{
+  "name": {
+    "en": "White poppy",
+    "ar": "خشخاش أبيض",
+    "cs": "Bílý mák",
+    "de": "Weißer Mohn",
+    "es": "Amapola blanca",
+    "fr": "Pavot blanc",
+    "he": "פרג לבן",
+    "hu": "Fehér mák",
+    "it": "Papavero bianco",
+    "nl": "Witte papaver",
+    "pl": "Biały mak",
+    "pt-BR": "Papoula branca",
+    "sk": "Biely mak",
+    "tr": "Beyaz haşhaş",
+    "uk": "Білий мак"
+  },
+  "collection": "still-life",
+  "color": "white",
+  "seed": "#e5c078",
+  "tone": "dark",
+  "source": {
+    "text": "Jan Davidsz. de Heem, Vase of Flowers, c. 1660, National Gallery of Art",
+    "url": "https://commons.wikimedia.org/wiki/File:Jan_Davidsz_de_Heem,_Vase_of_Flowers,_c._1660,_NGA_46097.jpg"
+  }
+}

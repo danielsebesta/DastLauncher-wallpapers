@@ -1,0 +1,27 @@
+{
+  "name": {
+    "en": "Hosta",
+    "ar": "هوستا",
+    "cs": "Bohyška",
+    "de": "Funkie",
+    "es": "Hosta",
+    "fr": "Hosta",
+    "he": "הוסטה",
+    "hu": "Árnyliliom",
+    "it": "Hosta",
+    "nl": "Hosta",
+    "pl": "Funkia",
+    "pt-BR": "Hosta",
+    "sk": "Funkia",
+    "tr": "Hosta",
+    "uk": "Хоста"
+  },
+  "collection": "koson",
+  "color": "green",
+  "seed": "#e5d997",
+  "tone": "light",
+  "source": {
+    "text": "Ohara Koson, Flowering hosta, 1920–1930",
+    "url": "https://www.rijksmuseum.nl/nl/collectie/object/RP-P-1999-382--f0878a6102b758527b60a29f6aeacee6"
+  }
+}

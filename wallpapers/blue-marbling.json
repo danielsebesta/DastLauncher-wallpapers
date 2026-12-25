@@ -1,0 +1,27 @@
+{
+  "name": {
+    "en": "Blue swirls",
+    "ar": "دوامات زرقاء",
+    "cs": "Modré víry",
+    "de": "Blaue Wirbel",
+    "es": "Remolinos azules",
+    "fr": "Volutes bleues",
+    "he": "מערבולות כחולות",
+    "hu": "Kék örvények",
+    "it": "Vortici blu",
+    "nl": "Blauwe wervelingen",
+    "pl": "Niebieskie wiry",
+    "pt-BR": "Redemoinhos azuis",
+    "sk": "Modré víry",
+    "tr": "Mavi girdaplar",
+    "uk": "Сині вири"
+  },
+  "collection": "patterns",
+  "color": "blue",
+  "seed": "#445b69",
+  "tone": "dark",
+  "source": {
+    "text": "Unknown maker, marbled paper in blue, pink and yellow, 1700–1850, Rijksmuseum",
+    "url": "https://www.rijksmuseum.nl/en/collection/RP-D-00-1160"
+  }
+}

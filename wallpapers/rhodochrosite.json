@@ -1,0 +1,28 @@
+{
+  "name": {
+    "en": "Rhodochrosite",
+    "ar": "رودوكروسيت",
+    "cs": "Rodochrozit",
+    "de": "Rhodochrosit",
+    "es": "Rodocrosita",
+    "fr": "Rhodochrosite",
+    "he": "רודוכרוזיט",
+    "hu": "Rodokrozit",
+    "it": "Rodocrosite",
+    "nl": "Rhodochrosiet",
+    "pl": "Rodochrozyt",
+    "pt-BR": "Rodocrosita",
+    "sk": "Rodochrozit",
+    "tr": "Rodokrozit",
+    "uk": "Родохрозит"
+  },
+  "collection": "minerals",
+  "color": "red",
+  "seed": "#dc2d10",
+  "tone": "dark",
+  "source": {
+    "text": "Smithsonian National Museum of Natural History, Rhodochrosite, Cape Province, South Africa, NMNH 144191",
+    "url": "https://n2t.net/ark:/65665/39bd8184e-ed9d-4013-b20f-dfeaa41ad437",
+    "rights": "https://api.si.edu/openaccess/api/v1.0/content/edanmdm:nmnhmineralsciences_1081526?api_key=DEMO_KEY"
+  }
+}

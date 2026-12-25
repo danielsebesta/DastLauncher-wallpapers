@@ -1,0 +1,28 @@
+{
+  "name": {
+    "en": "Blue morpho",
+    "ar": "مورفو الأزرق",
+    "cs": "Modrý morfo",
+    "de": "Blauer Morphofalter",
+    "es": "Morfo azul",
+    "fr": "Morpho bleu",
+    "he": "מורפו כחול",
+    "hu": "Kék morfólepke",
+    "it": "Morfo blu",
+    "nl": "Blauwe morpho",
+    "pl": "Błękitny morfo",
+    "pt-BR": "Morfo-azul",
+    "sk": "Modrý morfo",
+    "tr": "Mavi morfo",
+    "uk": "Блакитний морфо"
+  },
+  "collection": "butterflies",
+  "color": "blue",
+  "seed": "#1c82f7",
+  "tone": "dark",
+  "source": {
+    "text": "Jacob Hübner, Sammlung exotischer Schmetterlinge, vol. 1, 1806",
+    "url": "https://archive.org/details/sammlungexotisch11hb/page/n174/mode/1up",
+    "rights": "https://archive.org/details/sammlungexotisch11hb"
+  }
+}

@@ -1,0 +1,27 @@
+{
+  "name": {
+    "en": "Fern leaf",
+    "ar": "ورقة سرخس",
+    "cs": "List kapradiny",
+    "de": "Farnwedel",
+    "es": "Hoja de helecho",
+    "fr": "Feuille de fougère",
+    "he": "עלה שרך",
+    "hu": "Páfránylevél",
+    "it": "Foglia di felce",
+    "nl": "Varenblad",
+    "pl": "Liść paproci",
+    "pt-BR": "Folha de samambaia",
+    "sk": "List paprade",
+    "tr": "Eğrelti yaprağı",
+    "uk": "Лист папороті"
+  },
+  "collection": "cyanotypes",
+  "color": "violet",
+  "seed": "#8c9ccb",
+  "tone": "dark",
+  "source": {
+    "text": "Anna Atkins, Ferns. Specimen of Cyanotype, 1840s",
+    "url": "https://www.nga.gov/artworks/136477-ferns-specimen-cyanotype"
+  }
+}

@@ -1,0 +1,27 @@
+{
+  "name": {
+    "en": "Iznik tiles",
+    "ar": "بلاط إزنيق",
+    "cs": "Iznické kachle",
+    "de": "Iznik-Fliesen",
+    "es": "Azulejos de Iznik",
+    "fr": "Carreaux d’Iznik",
+    "he": "אריחי איזניק",
+    "hu": "Izniki csempék",
+    "it": "Piastrelle di Iznik",
+    "nl": "Iznik-tegels",
+    "pl": "Kafle z Izniku",
+    "pt-BR": "Azulejos de Iznik",
+    "sk": "Iznické kachličky",
+    "tr": "İznik çinileri",
+    "uk": "Ізніцькі кахлі"
+  },
+  "collection": "patterns",
+  "color": "blue",
+  "seed": "#03313c",
+  "tone": "dark",
+  "source": {
+    "text": "Iznik workshop, Wall Tiles, 1600s, Cleveland Museum of Art",
+    "url": "https://clevelandart.org/art/1915.651"
+  }
+}

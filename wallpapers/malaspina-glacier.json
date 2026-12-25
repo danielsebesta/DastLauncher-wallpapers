@@ -1,0 +1,28 @@
+{
+  "name": {
+    "en": "Malaspina glacier",
+    "ar": "نهر مالاسبينا الجليدي",
+    "cs": "Ledovec Malaspina",
+    "de": "Malaspinagletscher",
+    "es": "Glaciar Malaspina",
+    "fr": "Glacier Malaspina",
+    "he": "קרחון מלספינה",
+    "hu": "Malaspina-gleccser",
+    "it": "Ghiacciaio Malaspina",
+    "nl": "Malaspinagletsjer",
+    "pl": "Lodowiec Malaspina",
+    "pt-BR": "Geleira Malaspina",
+    "sk": "Ľadovec Malaspina",
+    "tr": "Malaspina Buzulu",
+    "uk": "Льодовик Маласпіна"
+  },
+  "collection": "earth",
+  "color": "red",
+  "seed": "#c22a1b",
+  "tone": "dark",
+  "source": {
+    "text": "USGS EROS Center, Malaspina Glacier (Earth as Art 1, Landsat 7), 2000",
+    "url": "https://eros.usgs.gov/media-gallery/earth-as-art/1/malaspina-glacier",
+    "rights": "https://www.usgs.gov/media/images/malaspina-glacier"
+  }
+}

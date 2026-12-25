@@ -1,0 +1,27 @@
+{
+  "name": {
+    "en": "Night foxes",
+    "ar": "ثعالب الليل",
+    "cs": "Noční lišky",
+    "de": "Nachtfüchse",
+    "es": "Zorros nocturnos",
+    "fr": "Renards nocturnes",
+    "he": "שועלי לילה",
+    "hu": "Éjszakai rókák",
+    "it": "Volpi notturne",
+    "nl": "Nachtvossen",
+    "pl": "Nocne lisy",
+    "pt-BR": "Raposas noturnas",
+    "sk": "Nočné líšky",
+    "tr": "Gece tilkileri",
+    "uk": "Нічні лисиці"
+  },
+  "collection": "ukiyo-e",
+  "color": "green",
+  "seed": "#55594c",
+  "tone": "dark",
+  "source": {
+    "text": "Utagawa Hiroshige, New Year's Eve Foxfires at the Changing Tree, Ōji, 1857",
+    "url": "https://www.rijksmuseum.nl/nl/collectie/object/RP-P-1956-755--b24b1067c89c9fcbb4966203e99db76d"
+  }
+}

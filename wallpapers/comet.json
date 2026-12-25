@@ -1,0 +1,27 @@
+{
+  "name": {
+    "en": "Comet",
+    "ar": "مذنب",
+    "cs": "Kometa",
+    "de": "Komet",
+    "es": "Cometa",
+    "fr": "Comète",
+    "he": "שביט",
+    "hu": "Üstökös",
+    "it": "Cometa",
+    "nl": "Komeet",
+    "pl": "Kometa",
+    "pt-BR": "Cometa",
+    "sk": "Kométa",
+    "tr": "Kuyruklu yıldız",
+    "uk": "Комета"
+  },
+  "collection": "star-maps",
+  "color": "blue",
+  "seed": "#0b4063",
+  "tone": "dark",
+  "source": {
+    "text": "Étienne Léopold Trouvelot, The Trouvelot Astronomical Drawings, 1881",
+    "url": "https://digitalcollections.nypl.org/items/b5e5b160-c62b-012f-34e9-58d385a7bc34"
+  }
+}

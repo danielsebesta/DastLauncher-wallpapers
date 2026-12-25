@@ -1,0 +1,28 @@
+{
+  "name": {
+    "en": "Tourmaline",
+    "ar": "تورمالين",
+    "cs": "Turmalín",
+    "de": "Turmalin",
+    "es": "Turmalina",
+    "fr": "Tourmaline",
+    "he": "טורמלין",
+    "hu": "Turmalin",
+    "it": "Tormalina",
+    "nl": "Toermalijn",
+    "pl": "Turmalin",
+    "pt-BR": "Turmalina",
+    "sk": "Turmalín",
+    "tr": "Turmalin",
+    "uk": "Турмалін"
+  },
+  "collection": "minerals",
+  "color": "green",
+  "seed": "#2c4652",
+  "tone": "dark",
+  "source": {
+    "text": "Smithsonian National Museum of Natural History, Liddicoatite tourmaline, Antsirabe, Madagascar, NMNH B19178",
+    "url": "https://n2t.net/ark:/65665/3793db70f-109f-4cab-9166-0fa601245c7f",
+    "rights": "https://api.si.edu/openaccess/api/v1.0/content/edanmdm:nmnhmineralsciences_1135962?api_key=DEMO_KEY"
+  }
+}

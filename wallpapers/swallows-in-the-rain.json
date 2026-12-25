@@ -1,0 +1,27 @@
+{
+  "name": {
+    "en": "Swallows in rain",
+    "ar": "سنونو تحت المطر",
+    "cs": "Vlaštovky v dešti",
+    "de": "Schwalben im Regen",
+    "es": "Golondrinas bajo la lluvia",
+    "fr": "Hirondelles sous la pluie",
+    "he": "סנוניות בגשם",
+    "hu": "Fecskék az esőben",
+    "it": "Rondini nella pioggia",
+    "nl": "Zwaluwen in de regen",
+    "pl": "Jaskółki w deszczu",
+    "pt-BR": "Andorinhas na chuva",
+    "sk": "Lastovičky v daždi",
+    "tr": "Yağmurda kırlangıçlar",
+    "uk": "Ластівки під дощем"
+  },
+  "collection": "patterns",
+  "color": "violet",
+  "seed": "#191237",
+  "tone": "dark",
+  "source": {
+    "text": "Unknown maker, Japanese stencil (katagami) with birds, 1800–1909, Rijksmuseum",
+    "url": "https://www.rijksmuseum.nl/en/collection/RP-D-2019-39"
+  }
+}

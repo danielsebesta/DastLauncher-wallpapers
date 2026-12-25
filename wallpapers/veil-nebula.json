@@ -1,0 +1,28 @@
+{
+  "name": {
+    "en": "Veil nebula",
+    "ar": "سديم الحجاب",
+    "cs": "Mlhovina Řasy",
+    "de": "Cirrusnebel",
+    "es": "Nebulosa del Velo",
+    "fr": "Nébuleuse du Voile",
+    "he": "ערפילית הצעיף",
+    "hu": "Fátyol-köd",
+    "it": "Nebulosa Velo",
+    "nl": "Sluiernevel",
+    "pl": "Mgławica Welon",
+    "pt-BR": "Nebulosa do Véu",
+    "sk": "Hmlovina Závoj",
+    "tr": "Peçe Bulutsusu",
+    "uk": "Туманність Вуаль"
+  },
+  "collection": "space",
+  "color": "violet",
+  "seed": "#b12855",
+  "tone": "dark",
+  "source": {
+    "text": "NASA, ESA, Hubble Heritage Project (STScI), Veil Nebula, 2015",
+    "url": "https://science.nasa.gov/asset/hubble/veil-nebula-supernova-remnant/",
+    "rights": "https://www.stsci.edu/copyright"
+  }
+}

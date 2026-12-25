@@ -1,0 +1,28 @@
+{
+  "name": {
+    "en": "Great Barrier Reef",
+    "ar": "الحيد المرجاني العظيم",
+    "cs": "Velký bariérový útes",
+    "de": "Great Barrier Reef",
+    "es": "Gran Barrera de Coral",
+    "fr": "Grande Barrière de corail",
+    "he": "שונית המחסום הגדולה",
+    "hu": "Nagy-korallzátony",
+    "it": "Grande barriera corallina",
+    "nl": "Groot Barrièrerif",
+    "pl": "Wielka Rafa Koralowa",
+    "pt-BR": "Grande Barreira de Coral",
+    "sk": "Veľká koralová bariéra",
+    "tr": "Büyük Set Resifi",
+    "uk": "Великий Бар'єрний риф"
+  },
+  "collection": "earth",
+  "color": "green",
+  "seed": "#1e2562",
+  "tone": "dark",
+  "source": {
+    "text": "USGS EROS Center, Great Barrier Reef (Earth as Art 3, Landsat 7), 1999",
+    "url": "https://eros.usgs.gov/media-gallery/earth-as-art/3/great-barrier-reef",
+    "rights": "https://www.usgs.gov/media/images/great-barrier-reef"
+  }
+}

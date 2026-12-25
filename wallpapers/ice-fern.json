@@ -1,0 +1,27 @@
+{
+  "name": {
+    "en": "Ice fern",
+    "ar": "سرخس الجليد",
+    "cs": "Ledová kapradina",
+    "de": "Eisfarn",
+    "es": "Helecho de hielo",
+    "fr": "Fougère de glace",
+    "he": "שרך קרח",
+    "hu": "Jégpáfrány",
+    "it": "Felce di ghiaccio",
+    "nl": "IJsvaren",
+    "pl": "Lodowa paproć",
+    "pt-BR": "Samambaia de gelo",
+    "sk": "Ľadová papraď",
+    "tr": "Buz eğreltisi",
+    "uk": "Крижана папороть"
+  },
+  "collection": "snowflakes",
+  "color": "green",
+  "seed": "#43a281",
+  "tone": "dark",
+  "source": {
+    "text": "Wilson A. Bentley, Photomicrograph of Fernlike Stellar Snowflake No. 920, c. 1890",
+    "url": "https://www.si.edu/object/wilson-bentley-photomicrograph-fernlike-stellar-snowflake-no-920:siris_arc_308078"
+  }
+}

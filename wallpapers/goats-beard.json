@@ -1,0 +1,28 @@
+{
+  "name": {
+    "en": "Goat's beard",
+    "ar": "لحية الماعز",
+    "cs": "Udatna",
+    "de": "Waldgeißbart",
+    "es": "Barba de cabra",
+    "fr": "Barbe de bouc",
+    "he": "זקן העז",
+    "hu": "Tündérfürt",
+    "it": "Barba di capra",
+    "nl": "Geitenbaard",
+    "pl": "Parzydło",
+    "pt-BR": "Barba-de-bode",
+    "sk": "Udatník",
+    "tr": "Gelinpüskülü",
+    "uk": "Таволжник"
+  },
+  "collection": "cyanotypes",
+  "color": "green",
+  "seed": "#1d8897",
+  "tone": "dark",
+  "source": {
+    "text": "Anna Atkins, Spiraea aruncus (Tyrol), 1851–54",
+    "url": "https://www.metmuseum.org/art/collection/search/285421",
+    "rights": "https://collectionapi.metmuseum.org/public/collection/v1/objects/285421"
+  }
+}

@@ -1,0 +1,27 @@
+{
+  "name": {
+    "en": "Peaches and grapes",
+    "ar": "خوخ وعنب",
+    "cs": "Broskve a hrozny",
+    "de": "Pfirsiche und Trauben",
+    "es": "Melocotones y uvas",
+    "fr": "Pêches et raisins",
+    "he": "אפרסקים וענבים",
+    "hu": "Őszibarack és szőlő",
+    "it": "Pesche e uva",
+    "nl": "Perziken en druiven",
+    "pl": "Brzoskwinie i winogrona",
+    "pt-BR": "Pêssegos e uvas",
+    "sk": "Broskyne a hrozno",
+    "tr": "Şeftali ve üzüm",
+    "uk": "Персики та виноград"
+  },
+  "collection": "still-life",
+  "color": "orange",
+  "seed": "#cd7f34",
+  "tone": "dark",
+  "source": {
+    "text": "Jacob van Walscapelle, Still Life with Fruit, c. 1670–1727",
+    "url": "https://www.rijksmuseum.nl/en/collection/SK-A-2346"
+  }
+}

@@ -1,0 +1,27 @@
+{
+  "name": {
+    "en": "Seagulls",
+    "ar": "نوارس",
+    "cs": "Racci",
+    "de": "Möwen",
+    "es": "Gaviotas",
+    "fr": "Mouettes",
+    "he": "שחפים",
+    "hu": "Sirályok",
+    "it": "Gabbiani",
+    "nl": "Meeuwen",
+    "pl": "Mewy",
+    "pt-BR": "Gaivotas",
+    "sk": "Čajky",
+    "tr": "Martılar",
+    "uk": "Чайки"
+  },
+  "collection": "koson",
+  "color": "blue",
+  "seed": "#8196b2",
+  "tone": "light",
+  "source": {
+    "text": "Ohara Koson, Five seagulls above a turbulent sea, 1900–1930",
+    "url": "https://www.rijksmuseum.nl/nl/collectie/object/RP-P-2005-475--4b8e8992c69c205959d651804cc708a0"
+  }
+}

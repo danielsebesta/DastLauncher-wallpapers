@@ -1,0 +1,28 @@
+{
+  "name": {
+    "en": "Azurite",
+    "ar": "أزوريت",
+    "cs": "Azurit",
+    "de": "Azurit",
+    "es": "Azurita",
+    "fr": "Azurite",
+    "he": "אזוריט",
+    "hu": "Azurit",
+    "it": "Azzurrite",
+    "nl": "Azuriet",
+    "pl": "Azuryt",
+    "pt-BR": "Azurita",
+    "sk": "Azurit",
+    "tr": "Azurit",
+    "uk": "Азурит"
+  },
+  "collection": "minerals",
+  "color": "blue",
+  "seed": "#17c49b",
+  "tone": "dark",
+  "source": {
+    "text": "Smithsonian National Museum of Natural History, Azurite on malachite, Bisbee, Arizona, NMNH 104885",
+    "url": "https://n2t.net/ark:/65665/3a6d354d5-4cff-478a-bf12-cf5b244e308c",
+    "rights": "https://api.si.edu/openaccess/api/v1.0/content/edanmdm:nmnhmineralsciences_1045441?api_key=DEMO_KEY"
+  }
+}

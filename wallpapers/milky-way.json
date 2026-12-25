@@ -1,0 +1,28 @@
+{
+  "name": {
+    "en": "Milky Way",
+    "ar": "درب التبانة",
+    "cs": "Mléčná dráha",
+    "de": "Milchstraße",
+    "es": "Vía Láctea",
+    "fr": "Voie lactée",
+    "he": "שביל החלב",
+    "hu": "Tejút",
+    "it": "Via Lattea",
+    "nl": "Melkweg",
+    "pl": "Droga Mleczna",
+    "pt-BR": "Via Láctea",
+    "sk": "Mliečna cesta",
+    "tr": "Samanyolu",
+    "uk": "Чумацький Шлях"
+  },
+  "collection": "star-maps",
+  "color": "blue",
+  "seed": "#336bbb",
+  "tone": "dark",
+  "source": {
+    "text": "Étienne Léopold Trouvelot, The Trouvelot Astronomical Drawings, 1881",
+    "url": "https://commons.wikimedia.org/wiki/File:Trouvelot_-_Part_of_the_Milky_Way.jpg",
+    "rights": "https://digitalcollections.nypl.org/items/510d47dd-e81e-a3d9-e040-e00a18064a99"
+  }
+}

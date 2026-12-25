@@ -1,0 +1,28 @@
+{
+  "name": {
+    "en": "Sea ice",
+    "ar": "جليد بحري",
+    "cs": "Mořský led",
+    "de": "Meereis",
+    "es": "Banquisa",
+    "fr": "Banquise",
+    "he": "קרח ים",
+    "hu": "Tengeri jég",
+    "it": "Banchisa",
+    "nl": "Zee-ijs",
+    "pl": "Lód morski",
+    "pt-BR": "Gelo marinho",
+    "sk": "Morský ľad",
+    "tr": "Deniz buzu",
+    "uk": "Морський лід"
+  },
+  "collection": "earth",
+  "color": "green",
+  "seed": "#183268",
+  "tone": "dark",
+  "source": {
+    "text": "USGS EROS Center, Icy Vortex (Earth as Art 5, Landsat 8), 2015",
+    "url": "https://eros.usgs.gov/media-gallery/earth-as-art/5/icy-vortex",
+    "rights": "https://www.usgs.gov/media/images/icy-vortex"
+  }
+}

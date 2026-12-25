@@ -1,0 +1,28 @@
+{
+  "name": {
+    "en": "Sun",
+    "ar": "الشمس",
+    "cs": "Slunce",
+    "de": "Sonne",
+    "es": "Sol",
+    "fr": "Soleil",
+    "he": "השמש",
+    "hu": "Nap",
+    "it": "Sole",
+    "nl": "Zon",
+    "pl": "Słońce",
+    "pt-BR": "Sol",
+    "sk": "Slnko",
+    "tr": "Güneş",
+    "uk": "Сонце"
+  },
+  "collection": "space",
+  "color": "yellow",
+  "seed": "#f1b400",
+  "tone": "dark",
+  "source": {
+    "text": "NASA/SDO and the AIA science team, Sun in extreme ultraviolet light (171 ångström), 16 July 2024",
+    "url": "https://sdo.gsfc.nasa.gov/assets/img/browse/2024/07/16/",
+    "rights": "https://sdo.gsfc.nasa.gov/data/rules.php"
+  }
+}

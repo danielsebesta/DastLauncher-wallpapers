@@ -1,0 +1,28 @@
+{
+  "name": {
+    "en": "Wulfenite",
+    "ar": "فولفينيت",
+    "cs": "Wulfenit",
+    "de": "Wulfenit",
+    "es": "Wulfenita",
+    "fr": "Wulfénite",
+    "he": "וולפניט",
+    "hu": "Wulfenit",
+    "it": "Wulfenite",
+    "nl": "Wulfeniet",
+    "pl": "Wulfenit",
+    "pt-BR": "Wulfenita",
+    "sk": "Wulfenit",
+    "tr": "Vulfenit",
+    "uk": "Вульфеніт"
+  },
+  "collection": "minerals",
+  "color": "orange",
+  "seed": "#f47006",
+  "tone": "dark",
+  "source": {
+    "text": "Smithsonian National Museum of Natural History, Wulfenite, Sonora, Mexico, NMNH 126772",
+    "url": "https://n2t.net/ark:/65665/307e5ecb3-bbad-47a7-8d94-d35bb22b7538",
+    "rights": "https://api.si.edu/openaccess/api/v1.0/content/edanmdm:nmnhmineralsciences_1064070?api_key=DEMO_KEY"
+  }
+}

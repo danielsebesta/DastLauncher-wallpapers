@@ -1,0 +1,27 @@
+{
+  "name": {
+    "en": "Torii in snow",
+    "ar": "توري في الثلج",
+    "cs": "Torii ve sněhu",
+    "de": "Torii im Schnee",
+    "es": "Torii nevado",
+    "fr": "Torii enneigé",
+    "he": "טוריאי בשלג",
+    "hu": "Havas torii",
+    "it": "Torii innevato",
+    "nl": "Torii in sneeuw",
+    "pl": "Torii w śniegu",
+    "pt-BR": "Torii na neve",
+    "sk": "Torii v snehu",
+    "tr": "Karda torii",
+    "uk": "Торії в снігу"
+  },
+  "collection": "ukiyo-e",
+  "color": "red",
+  "seed": "#ebd5a9",
+  "tone": "light",
+  "source": {
+    "text": "Kobayashi Kiyochika, Hakone Shrine in the Snow, 1880–1882",
+    "url": "https://www.rijksmuseum.nl/nl/collectie/object/RP-P-1988-286--7abb7a8ffcebd12d3f95f700dcb051e4"
+  }
+}

@@ -1,0 +1,28 @@
+{
+  "name": {
+    "en": "Saturn 1874",
+    "ar": "زحل 1874",
+    "cs": "Saturn 1874",
+    "de": "Saturn 1874",
+    "es": "Saturno 1874",
+    "fr": "Saturne 1874",
+    "he": "שבתאי 1874",
+    "hu": "Szaturnusz 1874",
+    "it": "Saturno 1874",
+    "nl": "Saturnus 1874",
+    "pl": "Saturn 1874",
+    "pt-BR": "Saturno 1874",
+    "sk": "Saturn 1874",
+    "tr": "Satürn 1874",
+    "uk": "Сатурн 1874"
+  },
+  "collection": "star-maps",
+  "color": "orange",
+  "seed": "#2f0d26",
+  "tone": "dark",
+  "source": {
+    "text": "Étienne Léopold Trouvelot, The Trouvelot Astronomical Drawings, 1881",
+    "url": "https://commons.wikimedia.org/wiki/File:Trouvelot_-_The_planet_Saturn_-_1874.jpg",
+    "rights": "https://digitalcollections.nypl.org/items/510d47dd-e823-a3d9-e040-e00a18064a99"
+  }
+}

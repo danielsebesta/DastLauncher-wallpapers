@@ -1,0 +1,27 @@
+{
+  "name": {
+    "en": "Sea nettle",
+    "ar": "قراص البحر",
+    "cs": "Pruhovaná medúza",
+    "de": "Gestreifte Qualle",
+    "es": "Medusa rayada",
+    "fr": "Méduse rayée",
+    "he": "מדוזה מפוספסת",
+    "hu": "Csíkos medúza",
+    "it": "Medusa striata",
+    "nl": "Gestreepte kwal",
+    "pl": "Prążkowana meduza",
+    "pt-BR": "Água-viva listrada",
+    "sk": "Pruhovaná medúza",
+    "tr": "Çizgili denizanası",
+    "uk": "Смугаста медуза"
+  },
+  "collection": "ocean",
+  "color": "blue",
+  "seed": "#0e3c4e",
+  "tone": "dark",
+  "source": {
+    "text": "G. P. Schmahl / NOAA, Sea Nettle, Flower Garden Banks, 2013",
+    "url": "https://commons.wikimedia.org/wiki/File:FGBNMS_--_Sea_Nettle_(35221023393).jpg"
+  }
+}

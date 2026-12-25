@@ -1,0 +1,28 @@
+{
+  "name": {
+    "en": "Ganges delta",
+    "ar": "دلتا الغانج",
+    "cs": "Delta Gangy",
+    "de": "Gangesdelta",
+    "es": "Delta del Ganges",
+    "fr": "Delta du Gange",
+    "he": "דלתת הגנגס",
+    "hu": "Gangesz-delta",
+    "it": "Delta del Gange",
+    "nl": "Gangesdelta",
+    "pl": "Delta Gangesu",
+    "pt-BR": "Delta do Ganges",
+    "sk": "Delta Gangy",
+    "tr": "Ganj Deltası",
+    "uk": "Дельта Гангу"
+  },
+  "collection": "earth",
+  "color": "violet",
+  "seed": "#40a92d",
+  "tone": "dark",
+  "source": {
+    "text": "USGS EROS Center, Ganges River Delta (Earth as Art 1, Landsat 7), 2000",
+    "url": "https://eros.usgs.gov/media-gallery/earth-as-art/1/ganges-river-delta",
+    "rights": "https://www.usgs.gov/media/images/ganges-river-delta"
+  }
+}

@@ -1,0 +1,28 @@
+{
+  "name": {
+    "en": "Bubble nebula",
+    "ar": "سديم الفقاعة",
+    "cs": "Mlhovina Bublina",
+    "de": "Blasennebel",
+    "es": "Nebulosa de la Burbuja",
+    "fr": "Nébuleuse de la Bulle",
+    "he": "ערפילית הבועה",
+    "hu": "Buborék-köd",
+    "it": "Nebulosa Bolla",
+    "nl": "Bubbelnevel",
+    "pl": "Mgławica Bąbel",
+    "pt-BR": "Nebulosa da Bolha",
+    "sk": "Bublinová hmlovina",
+    "tr": "Kabarcık Bulutsusu",
+    "uk": "Туманність Бульбашка"
+  },
+  "collection": "space",
+  "color": "blue",
+  "seed": "#2ca0d8",
+  "tone": "dark",
+  "source": {
+    "text": "NASA, ESA, Hubble Heritage Team (STScI/AURA), Bubble Nebula, 2016",
+    "url": "https://science.nasa.gov/asset/hubble/bubble-nebula-ngc-7635/",
+    "rights": "https://www.stsci.edu/copyright"
+  }
+}

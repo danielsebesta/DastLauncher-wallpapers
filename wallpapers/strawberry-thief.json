@@ -1,0 +1,27 @@
+{
+  "name": {
+    "en": "Strawberry thief",
+    "ar": "سارق الفراولة",
+    "cs": "Zloděj jahod",
+    "de": "Erdbeerdieb",
+    "es": "Ladrón de fresas",
+    "fr": "Voleur de fraises",
+    "he": "גנב התותים",
+    "hu": "Epertolvaj",
+    "it": "Ladro di fragole",
+    "nl": "Aardbeiendief",
+    "pl": "Złodziej truskawek",
+    "pt-BR": "Ladrão de morangos",
+    "sk": "Zlodej jahôd",
+    "tr": "Çilek hırsızı",
+    "uk": "Полуничний злодій"
+  },
+  "collection": "patterns",
+  "color": "blue",
+  "seed": "#11334d",
+  "tone": "dark",
+  "source": {
+    "text": "William Morris, Strawberry Thief, printed c. 1936, Cleveland Museum of Art",
+    "url": "https://clevelandart.org/art/1937.696"
+  }
+}

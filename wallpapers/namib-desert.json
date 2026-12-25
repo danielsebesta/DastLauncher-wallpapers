@@ -1,0 +1,28 @@
+{
+  "name": {
+    "en": "Namib desert",
+    "ar": "صحراء ناميب",
+    "cs": "Namibská poušť",
+    "de": "Namib",
+    "es": "Desierto del Namib",
+    "fr": "Désert du Namib",
+    "he": "מדבר נמיב",
+    "hu": "Namib-sivatag",
+    "it": "Deserto del Namib",
+    "nl": "Namibwoestijn",
+    "pl": "Pustynia Namib",
+    "pt-BR": "Deserto da Namíbia",
+    "sk": "Púšť Namib",
+    "tr": "Namib Çölü",
+    "uk": "Пустеля Наміб"
+  },
+  "collection": "earth",
+  "color": "orange",
+  "seed": "#cc7d0e",
+  "tone": "dark",
+  "source": {
+    "text": "USGS EROS Center, Namib Desert (Earth as Art 1, Landsat 7), 2000",
+    "url": "https://eros.usgs.gov/media-gallery/earth-as-art/1/namib-desert",
+    "rights": "https://www.usgs.gov/media/images/namib-desert"
+  }
+}

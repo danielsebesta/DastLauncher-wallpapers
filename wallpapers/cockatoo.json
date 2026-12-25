@@ -1,0 +1,27 @@
+{
+  "name": {
+    "en": "Cockatoo",
+    "ar": "ككتوه",
+    "cs": "Kakadu",
+    "de": "Kakadu",
+    "es": "Cacatúa",
+    "fr": "Cacatoès",
+    "he": "קקדו",
+    "hu": "Kakadu",
+    "it": "Cacatua",
+    "nl": "Kaketoe",
+    "pl": "Kakadu",
+    "pt-BR": "Cacatua",
+    "sk": "Kakadu",
+    "tr": "Kakadu",
+    "uk": "Какаду"
+  },
+  "collection": "koson",
+  "color": "white",
+  "seed": "#73725f",
+  "tone": "dark",
+  "source": {
+    "text": "Ohara Koson, Cockatoo and pomegranate, 1925–1936",
+    "url": "https://www.rijksmuseum.nl/nl/collectie/object/RP-P-2001-733--fd01543fe07d835a362c654e64339769"
+  }
+}

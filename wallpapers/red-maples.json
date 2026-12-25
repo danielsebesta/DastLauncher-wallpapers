@@ -1,0 +1,27 @@
+{
+  "name": {
+    "en": "Red maples",
+    "ar": "قيقب أحمر",
+    "cs": "Červené javory",
+    "de": "Rote Ahorne",
+    "es": "Arces rojos",
+    "fr": "Érables rouges",
+    "he": "אדרים אדומים",
+    "hu": "Vörös juharok",
+    "it": "Aceri rossi",
+    "nl": "Rode esdoorns",
+    "pl": "Czerwone klony",
+    "pt-BR": "Bordos vermelhos",
+    "sk": "Červené javory",
+    "tr": "Kızıl akçaağaçlar",
+    "uk": "Червоні клени"
+  },
+  "collection": "ukiyo-e",
+  "color": "red",
+  "seed": "#5e7884",
+  "tone": "dark",
+  "source": {
+    "text": "Utagawa Hiroshige, Precincts of the Akiba Shrine at Ukeji, 1857",
+    "url": "https://www.rijksmuseum.nl/nl/collectie/object/RP-P-1968-302--b607935f0e41fb5ecc0c8211618b20cf"
+  }
+}

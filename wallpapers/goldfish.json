@@ -1,0 +1,27 @@
+{
+  "name": {
+    "en": "Goldfish",
+    "ar": "سمك ذهبي",
+    "cs": "Zlaté rybky",
+    "de": "Goldfische",
+    "es": "Peces dorados",
+    "fr": "Poissons rouges",
+    "he": "דגי זהב",
+    "hu": "Aranyhalak",
+    "it": "Pesci rossi",
+    "nl": "Goudvissen",
+    "pl": "Złote rybki",
+    "pt-BR": "Peixinhos dourados",
+    "sk": "Zlaté rybky",
+    "tr": "Japon balıkları",
+    "uk": "Золоті рибки"
+  },
+  "collection": "koson",
+  "color": "pink",
+  "seed": "#ebe7c5",
+  "tone": "light",
+  "source": {
+    "text": "Ohara Koson, Two veiltail goldfish, 1900–1936",
+    "url": "https://www.rijksmuseum.nl/nl/collectie/object/RP-P-1999-380--616c3a4c85d5295421b7223c5305d091"
+  }
+}

@@ -1,0 +1,27 @@
+{
+  "name": {
+    "en": "Comb jelly",
+    "ar": "هلام مشطي",
+    "cs": "Žebernatka",
+    "de": "Rippenqualle",
+    "es": "Ctenóforo",
+    "fr": "Cténophore",
+    "he": "מסרקן",
+    "hu": "Bordásmedúza",
+    "it": "Ctenoforo",
+    "nl": "Ribkwal",
+    "pl": "Żebropław",
+    "pt-BR": "Ctenóforo",
+    "sk": "Rebrovka",
+    "tr": "Taraklı denizanası",
+    "uk": "Реброплав"
+  },
+  "collection": "ocean",
+  "color": "green",
+  "seed": "#5d9885",
+  "tone": "dark",
+  "source": {
+    "text": "Chad King / NOAA, Lobate Comb Jelly, Monterey Bay, 2017",
+    "url": "https://commons.wikimedia.org/wiki/File:Lobate_Comb_Jelly_(40164874905).jpg"
+  }
+}

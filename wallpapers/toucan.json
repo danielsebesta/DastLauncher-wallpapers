@@ -1,0 +1,27 @@
+{
+  "name": {
+    "en": "Toucan",
+    "ar": "طوقان",
+    "cs": "Tukan",
+    "de": "Tukan",
+    "es": "Tucán",
+    "fr": "Toucan",
+    "he": "טוקן",
+    "hu": "Tukán",
+    "it": "Tucano",
+    "nl": "Toekan",
+    "pl": "Tukan",
+    "pt-BR": "Tucano",
+    "sk": "Tukan",
+    "tr": "Tukan",
+    "uk": "Тукан"
+  },
+  "collection": "birds",
+  "color": "orange",
+  "seed": "#b45a03",
+  "tone": "dark",
+  "source": {
+    "text": "Jacques Barraband, Histoire naturelle des oiseaux de paradis et des rolliers, 1806",
+    "url": "https://archive.org/details/HistoirenaturelIILeVa"
+  }
+}

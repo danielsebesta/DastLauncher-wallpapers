@@ -1,0 +1,27 @@
+{
+  "name": {
+    "en": "Snowy village",
+    "ar": "قرية ثلجية",
+    "cs": "Zasněžená vesnice",
+    "de": "Verschneites Dorf",
+    "es": "Pueblo nevado",
+    "fr": "Village enneigé",
+    "he": "כפר מושלג",
+    "hu": "Havas falu",
+    "it": "Villaggio innevato",
+    "nl": "Besneeuwd dorp",
+    "pl": "Zaśnieżona wioska",
+    "pt-BR": "Vila nevada",
+    "sk": "Zasnežená dedina",
+    "tr": "Karlı köy",
+    "uk": "Засніжене село"
+  },
+  "collection": "ukiyo-e",
+  "color": "white",
+  "seed": "#999e92",
+  "tone": "light",
+  "source": {
+    "text": "Takahashi Hiroaki, Snow Landscape in Moonlight, 1910–1920",
+    "url": "https://www.rijksmuseum.nl/nl/collectie/object/RP-P-1978-33--1388b37667528298d33b96702fb9f57e"
+  }
+}

@@ -1,0 +1,28 @@
+{
+  "name": {
+    "en": "Sugar kelp",
+    "ar": "عشب البحر",
+    "cs": "Čepelatka cukrová",
+    "de": "Zuckertang",
+    "es": "Kombu real",
+    "fr": "Laminaire sucrée",
+    "he": "קלפ",
+    "hu": "Kelp",
+    "it": "Laminaria",
+    "nl": "Suikerwier",
+    "pl": "Listownica cukrowa",
+    "pt-BR": "Kelp",
+    "sk": "Kelp",
+    "tr": "Kelp",
+    "uk": "Ламінарія цукриста"
+  },
+  "collection": "cyanotypes",
+  "color": "green",
+  "seed": "#194f5a",
+  "tone": "dark",
+  "source": {
+    "text": "Anna Atkins, Laminaria saccharina, c. 1853",
+    "url": "https://www.metmuseum.org/art/collection/search/291508",
+    "rights": "https://collectionapi.metmuseum.org/public/collection/v1/objects/291508"
+  }
+}

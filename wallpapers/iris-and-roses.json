@@ -1,0 +1,27 @@
+{
+  "name": {
+    "en": "Iris and roses",
+    "ar": "سوسن وورود",
+    "cs": "Kosatec a růže",
+    "de": "Iris und Rosen",
+    "es": "Iris y rosas",
+    "fr": "Iris et roses",
+    "he": "אירוס וורדים",
+    "hu": "Írisz és rózsák",
+    "it": "Iris e rose",
+    "nl": "Iris en rozen",
+    "pl": "Irys i róże",
+    "pt-BR": "Íris e rosas",
+    "sk": "Kosatec a ruže",
+    "tr": "Süsen ve güller",
+    "uk": "Ірис і троянди"
+  },
+  "collection": "still-life",
+  "color": "pink",
+  "seed": "#965705",
+  "tone": "dark",
+  "source": {
+    "text": "Rachel Ruysch, Still Life with Flowers on a Marble Tabletop, 1716",
+    "url": "https://www.rijksmuseum.nl/en/collection/SK-A-2338"
+  }
+}

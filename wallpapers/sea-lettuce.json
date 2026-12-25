@@ -1,0 +1,28 @@
+{
+  "name": {
+    "en": "Sea lettuce",
+    "ar": "خس البحر",
+    "cs": "Mořský salát",
+    "de": "Meersalat",
+    "es": "Lechuga de mar",
+    "fr": "Laitue de mer",
+    "he": "חסת ים",
+    "hu": "Tengerisaláta",
+    "it": "Lattuga di mare",
+    "nl": "Zeesla",
+    "pl": "Sałata morska",
+    "pt-BR": "Alface-do-mar",
+    "sk": "Morský šalát",
+    "tr": "Deniz marulu",
+    "uk": "Морський салат"
+  },
+  "collection": "cyanotypes",
+  "color": "blue",
+  "seed": "#37a3c9",
+  "tone": "dark",
+  "source": {
+    "text": "Anna Atkins, Ulva latissima, c. 1853",
+    "url": "https://www.metmuseum.org/art/collection/search/291637",
+    "rights": "https://collectionapi.metmuseum.org/public/collection/v1/objects/291637"
+  }
+}

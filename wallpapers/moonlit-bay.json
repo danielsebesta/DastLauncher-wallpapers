@@ -1,0 +1,27 @@
+{
+  "name": {
+    "en": "Moonlit bay",
+    "ar": "خليج مقمر",
+    "cs": "Měsíční zátoka",
+    "de": "Mondhelle Bucht",
+    "es": "Bahía lunar",
+    "fr": "Baie lunaire",
+    "he": "מפרץ לאור הירח",
+    "hu": "Holdfényes öböl",
+    "it": "Baia lunare",
+    "nl": "Baai in maanlicht",
+    "pl": "Księżycowa zatoka",
+    "pt-BR": "Baía enluarada",
+    "sk": "Mesačná zátoka",
+    "tr": "Mehtaplı koy",
+    "uk": "Місячна затока"
+  },
+  "collection": "ukiyo-e",
+  "color": "blue",
+  "seed": "#172c4b",
+  "tone": "dark",
+  "source": {
+    "text": "Utagawa Hiroshige, Evening View of the Eight Famous Places near Kanazawa Under Full Moon, 1857",
+    "url": "https://clevelandart.org/art/1921.410.b"
+  }
+}

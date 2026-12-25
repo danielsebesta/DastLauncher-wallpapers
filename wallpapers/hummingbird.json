@@ -1,0 +1,28 @@
+{
+  "name": {
+    "en": "Hummingbird",
+    "ar": "طائر الطنان",
+    "cs": "Kolibřík",
+    "de": "Kolibri",
+    "es": "Colibrí",
+    "fr": "Colibri",
+    "he": "קוליברי",
+    "hu": "Kolibri",
+    "it": "Colibrì",
+    "nl": "Kolibrie",
+    "pl": "Koliber",
+    "pt-BR": "Beija-flor",
+    "sk": "Kolibrík",
+    "tr": "Sinek kuşu",
+    "uk": "Колібрі"
+  },
+  "collection": "birds",
+  "color": "green",
+  "seed": "#0d4f3f",
+  "tone": "dark",
+  "source": {
+    "text": "John Gould and Henry Constantine Richter, A Monograph of the Trochilidae, 1849–1861",
+    "url": "https://purl.org/nga/collection/artobject/52369",
+    "rights": "https://commons.wikimedia.org/wiki/File:John_Gould_and_H.C._Richter,_Topaza_pyra_(Fairy_Topaz),_NGA_52369.jpg"
+  }
+}

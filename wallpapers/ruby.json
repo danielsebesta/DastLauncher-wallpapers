@@ -1,0 +1,28 @@
+{
+  "name": {
+    "en": "Ruby",
+    "ar": "ياقوت",
+    "cs": "Rubín",
+    "de": "Rubin",
+    "es": "Rubí",
+    "fr": "Rubis",
+    "he": "אודם",
+    "hu": "Rubin",
+    "it": "Rubino",
+    "nl": "Robijn",
+    "pl": "Rubin",
+    "pt-BR": "Rubi",
+    "sk": "Rubín",
+    "tr": "Yakut",
+    "uk": "Рубін"
+  },
+  "collection": "minerals",
+  "color": "pink",
+  "seed": "#cf2175",
+  "tone": "dark",
+  "source": {
+    "text": "Smithsonian National Museum of Natural History, Ruby on calcite, Mandalay, Myanmar, NMNH 177816",
+    "url": "https://n2t.net/ark:/65665/34bf5d7ef-d72f-4a27-a7f5-bd19c75e54ea",
+    "rights": "https://api.si.edu/openaccess/api/v1.0/content/edanmdm:nmnhmineralsciences_17124213?api_key=DEMO_KEY"
+  }
+}

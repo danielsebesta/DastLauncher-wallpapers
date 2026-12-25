@@ -1,0 +1,28 @@
+{
+  "name": {
+    "en": "Pillars of Creation",
+    "ar": "أعمدة الخلق",
+    "cs": "Sloupy stvoření",
+    "de": "Säulen der Schöpfung",
+    "es": "Pilares de la Creación",
+    "fr": "Piliers de la création",
+    "he": "עמודי הבריאה",
+    "hu": "A teremtés oszlopai",
+    "it": "Pilastri della Creazione",
+    "nl": "Pilaren der Creatie",
+    "pl": "Filary Stworzenia",
+    "pt-BR": "Pilares da Criação",
+    "sk": "Stĺpy stvorenia",
+    "tr": "Yaratılış Sütunları",
+    "uk": "Стовпи творіння"
+  },
+  "collection": "space",
+  "color": "orange",
+  "seed": "#315da1",
+  "tone": "dark",
+  "source": {
+    "text": "NASA, ESA, CSA, STScI, Pillars of Creation (James Webb Space Telescope), 2022",
+    "url": "https://science.nasa.gov/asset/webb/pillars-of-creation-nircam-image/",
+    "rights": "https://www.stsci.edu/copyright"
+  }
+}

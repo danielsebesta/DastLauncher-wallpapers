@@ -1,0 +1,27 @@
+{
+  "name": {
+    "en": "Unicorn",
+    "ar": "حصان وحيد القرن",
+    "cs": "Jednorožec",
+    "de": "Einhorn",
+    "es": "Unicornio",
+    "fr": "Licorne",
+    "he": "חד-קרן",
+    "hu": "Egyszarvú",
+    "it": "Unicorno",
+    "nl": "Eenhoorn",
+    "pl": "Jednorożec",
+    "pt-BR": "Unicórnio",
+    "sk": "Jednorožec",
+    "tr": "Tekboynuz",
+    "uk": "Єдиноріг"
+  },
+  "collection": "star-maps",
+  "color": "violet",
+  "seed": "#7964be",
+  "tone": "dark",
+  "source": {
+    "text": "Sidney Hall, Urania's Mirror, 1825",
+    "url": "https://commons.wikimedia.org/wiki/File:Sidney_Hall_-_Urania's_Mirror_-_Monoceros,_Canis_Minor,_and_Atelier_Typographique_-_original.tif"
+  }
+}

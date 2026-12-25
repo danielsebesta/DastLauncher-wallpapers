@@ -1,0 +1,28 @@
+{
+  "name": {
+    "en": "Sword-billed hummingbird",
+    "ar": "طنان سيفي المنقار",
+    "cs": "Kolibřík mečozobec",
+    "de": "Schwertschnabelkolibri",
+    "es": "Colibrí picoespada",
+    "fr": "Colibri porte-épée",
+    "he": "קוליברי ארך-מקור",
+    "hu": "Szuronyos kolibri",
+    "it": "Colibrì becco a spada",
+    "nl": "Zwaardkolibrie",
+    "pl": "Mieczodziobek",
+    "pt-BR": "Beija-flor-bico-de-espada",
+    "sk": "Kolibrík mečozobý",
+    "tr": "Kılıç gagalı kolibri",
+    "uk": "Колібрі-списодзьоб"
+  },
+  "collection": "birds",
+  "color": "green",
+  "seed": "#084449",
+  "tone": "dark",
+  "source": {
+    "text": "John Gould and Henry Constantine Richter, A Monograph of the Trochilidae, 1849–1861",
+    "url": "https://purl.org/nga/collection/artobject/53575",
+    "rights": "https://commons.wikimedia.org/wiki/File:John_Gould_and_H.C._Richter,_Docimastes_ensiferus_(Sword-billed_Hummingbird),_NGA_53575.jpg"
+  }
+}

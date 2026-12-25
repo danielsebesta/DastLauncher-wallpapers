@@ -1,0 +1,27 @@
+{
+  "name": {
+    "en": "Sudden shower",
+    "ar": "مطر مفاجئ",
+    "cs": "Náhlý liják",
+    "de": "Plötzlicher Regenguss",
+    "es": "Chaparrón",
+    "fr": "Averse soudaine",
+    "he": "גשם פתאומי",
+    "hu": "Hirtelen zápor",
+    "it": "Acquazzone",
+    "nl": "Plotselinge bui",
+    "pl": "Nagła ulewa",
+    "pt-BR": "Chuva repentina",
+    "sk": "Náhly lejak",
+    "tr": "Ani sağanak",
+    "uk": "Раптова злива"
+  },
+  "collection": "ukiyo-e",
+  "color": "green",
+  "seed": "#75837a",
+  "tone": "dark",
+  "source": {
+    "text": "Utagawa Hiroshige, Sudden Shower over Shin-Ōhashi Bridge and Atake, 1857",
+    "url": "https://clevelandart.org/art/1985.318"
+  }
+}

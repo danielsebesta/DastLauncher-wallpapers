@@ -1,0 +1,27 @@
+{
+  "name": {
+    "en": "Blue vase",
+    "ar": "مزهرية زرقاء",
+    "cs": "Modrá váza",
+    "de": "Blaue Vase",
+    "es": "Jarrón azul",
+    "fr": "Vase bleu",
+    "he": "אגרטל כחול",
+    "hu": "Kék váza",
+    "it": "Vaso blu",
+    "nl": "Blauwe vaas",
+    "pl": "Niebieski wazon",
+    "pt-BR": "Vaso azul",
+    "sk": "Modrá váza",
+    "tr": "Mavi vazo",
+    "uk": "Синя ваза"
+  },
+  "collection": "still-life",
+  "color": "blue",
+  "seed": "#ba9857",
+  "tone": "dark",
+  "source": {
+    "text": "Balthasar van der Ast, Still Life of Fruit and Flowers, 1620",
+    "url": "https://www.rijksmuseum.nl/en/collection/SK-A-2152"
+  }
+}

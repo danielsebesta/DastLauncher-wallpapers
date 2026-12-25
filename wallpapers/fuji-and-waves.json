@@ -1,0 +1,27 @@
+{
+  "name": {
+    "en": "Fuji and waves",
+    "ar": "فوجي والأمواج",
+    "cs": "Fudži a vlny",
+    "de": "Fuji und Wellen",
+    "es": "Fuji y olas",
+    "fr": "Fuji et vagues",
+    "he": "פוג'י וגלים",
+    "hu": "Fudzsi és hullámok",
+    "it": "Fuji e onde",
+    "nl": "Fuji en golven",
+    "pl": "Fudżi i fale",
+    "pt-BR": "Fuji e ondas",
+    "sk": "Fudži a vlny",
+    "tr": "Fuji ve dalgalar",
+    "uk": "Фудзі й хвилі"
+  },
+  "collection": "ukiyo-e",
+  "color": "pink",
+  "seed": "#ae5a59",
+  "tone": "light",
+  "source": {
+    "text": "Utagawa Hiroshige, The Sea at Satta in Suruga Province, 1858",
+    "url": "https://www.rijksmuseum.nl/nl/collectie/object/RP-P-2008-220--13a1eeb97e44a1c2e0f153b3d26ff1d7"
+  }
+}

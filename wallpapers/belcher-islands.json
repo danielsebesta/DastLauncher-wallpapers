@@ -1,0 +1,28 @@
+{
+  "name": {
+    "en": "Belcher Islands",
+    "ar": "جزر بلشر",
+    "cs": "Belcherovy ostrovy",
+    "de": "Belcherinseln",
+    "es": "Islas Belcher",
+    "fr": "Îles Belcher",
+    "he": "איי בלצ'ר",
+    "hu": "Belcher-szigetek",
+    "it": "Isole Belcher",
+    "nl": "Belchereilanden",
+    "pl": "Wyspy Belchera",
+    "pt-BR": "Ilhas Belcher",
+    "sk": "Belcherove ostrovy",
+    "tr": "Belcher Adaları",
+    "uk": "Острови Белчер"
+  },
+  "collection": "earth",
+  "color": "pink",
+  "seed": "#4b68b0",
+  "tone": "dark",
+  "source": {
+    "text": "USGS EROS Center, Belcher Islands (Earth as Art 3, Landsat 5), 2001",
+    "url": "https://eros.usgs.gov/media-gallery/earth-as-art/3/belcher-islands",
+    "rights": "https://www.usgs.gov/media/images/belcher-islands"
+  }
+}

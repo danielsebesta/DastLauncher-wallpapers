@@ -1,0 +1,28 @@
+{
+  "name": {
+    "en": "Velvet horn",
+    "ar": "عشب مخملي",
+    "cs": "Sametová řasa",
+    "de": "Filzalge",
+    "es": "Ramallo de mar",
+    "fr": "Algue velours",
+    "he": "אצה קטיפתית",
+    "hu": "Bársonymoszat",
+    "it": "Alga vellutata",
+    "nl": "Viltwier",
+    "pl": "Aksamitny wodorost",
+    "pt-BR": "Alga-veludo",
+    "sk": "Zamatová riasa",
+    "tr": "Kadife yosunu",
+    "uk": "Оксамитова водорість"
+  },
+  "collection": "cyanotypes",
+  "color": "blue",
+  "seed": "#178dab",
+  "tone": "dark",
+  "source": {
+    "text": "Anna Atkins, Codium tomentosum, c. 1853",
+    "url": "https://www.metmuseum.org/art/collection/search/291615",
+    "rights": "https://collectionapi.metmuseum.org/public/collection/v1/objects/291615"
+  }
+}

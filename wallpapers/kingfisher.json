@@ -1,0 +1,27 @@
+{
+  "name": {
+    "en": "Kingfisher",
+    "ar": "رفراف",
+    "cs": "Ledňáček",
+    "de": "Eisvogel",
+    "es": "Martín pescador",
+    "fr": "Martin-pêcheur",
+    "he": "שלדג",
+    "hu": "Jégmadár",
+    "it": "Martin pescatore",
+    "nl": "IJsvogel",
+    "pl": "Zimorodek",
+    "pt-BR": "Martim-pescador",
+    "sk": "Rybárik",
+    "tr": "Yalıçapkını",
+    "uk": "Рибалочка"
+  },
+  "collection": "koson",
+  "color": "green",
+  "seed": "#c6c0a7",
+  "tone": "light",
+  "source": {
+    "text": "Ohara Koson, Kingfisher on a tree stump, 1900–1936",
+    "url": "https://www.rijksmuseum.nl/nl/collectie/object/RP-P-1999-367--4982628ab87da2c7cf82de4438289f2d"
+  }
+}

@@ -1,0 +1,27 @@
+{
+  "name": {
+    "en": "Snowflake",
+    "ar": "ندفة ثلج",
+    "cs": "Sněhová vločka",
+    "de": "Schneeflocke",
+    "es": "Copo de nieve",
+    "fr": "Flocon de neige",
+    "he": "פתית שלג",
+    "hu": "Hópehely",
+    "it": "Fiocco di neve",
+    "nl": "Sneeuwvlok",
+    "pl": "Płatek śniegu",
+    "pt-BR": "Floco de neve",
+    "sk": "Snehová vločka",
+    "tr": "Kar tanesi",
+    "uk": "Сніжинка"
+  },
+  "collection": "snowflakes",
+  "color": "blue",
+  "seed": "#285a94",
+  "tone": "dark",
+  "source": {
+    "text": "Wilson A. Bentley, Photomicrograph of Dendrite Star Snowflake No. 591, c. 1890",
+    "url": "https://www.si.edu/object/wilson-bentley-photomicrograph-dendrite-star-snowflake-no-591:siris_arc_403515"
+  }
+}

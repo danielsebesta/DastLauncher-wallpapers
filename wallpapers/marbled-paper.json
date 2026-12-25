@@ -1,0 +1,27 @@
+{
+  "name": {
+    "en": "Marbled paper",
+    "ar": "ورق رخامي",
+    "cs": "Mramorovaný papír",
+    "de": "Marmorpapier",
+    "es": "Papel jaspeado",
+    "fr": "Papier marbré",
+    "he": "נייר שיש",
+    "hu": "Márványpapír",
+    "it": "Carta marmorizzata",
+    "nl": "Marmerpapier",
+    "pl": "Papier marmurkowy",
+    "pt-BR": "Papel marmorizado",
+    "sk": "Mramorovaný papier",
+    "tr": "Ebru kâğıdı",
+    "uk": "Мармуровий папір"
+  },
+  "collection": "patterns",
+  "color": "red",
+  "seed": "#5b091c",
+  "tone": "dark",
+  "source": {
+    "text": "Unknown maker, comb-marbled paper in red, yellow, green and blue, 1700–1850, Rijksmuseum",
+    "url": "https://www.rijksmuseum.nl/en/collection/RP-D-00-23"
+  }
+}

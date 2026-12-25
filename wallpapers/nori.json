@@ -1,0 +1,28 @@
+{
+  "name": {
+    "en": "Nori",
+    "ar": "نوري",
+    "cs": "Nori",
+    "de": "Nori",
+    "es": "Nori",
+    "fr": "Nori",
+    "he": "נורי",
+    "hu": "Nori",
+    "it": "Nori",
+    "nl": "Nori",
+    "pl": "Nori",
+    "pt-BR": "Nori",
+    "sk": "Nori",
+    "tr": "Nori",
+    "uk": "Норі"
+  },
+  "collection": "cyanotypes",
+  "color": "blue",
+  "seed": "#3988e5",
+  "tone": "dark",
+  "source": {
+    "text": "Anna Atkins, Porphyra laciniata, c. 1853",
+    "url": "https://www.metmuseum.org/art/collection/search/291634",
+    "rights": "https://collectionapi.metmuseum.org/public/collection/v1/objects/291634"
+  }
+}

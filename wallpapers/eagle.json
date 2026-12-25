@@ -1,0 +1,27 @@
+{
+  "name": {
+    "en": "Eagle",
+    "ar": "طائر العقاب",
+    "cs": "Orel",
+    "de": "Adler",
+    "es": "Águila",
+    "fr": "Aigle",
+    "he": "עיט",
+    "hu": "Sas",
+    "it": "Aquila",
+    "nl": "Arend",
+    "pl": "Orzeł",
+    "pt-BR": "Águia",
+    "sk": "Orol",
+    "tr": "Kartal",
+    "uk": "Орел"
+  },
+  "collection": "ukiyo-e",
+  "color": "blue",
+  "seed": "#48697c",
+  "tone": "dark",
+  "source": {
+    "text": "Utagawa Hiroshige, Jūmantsubo Plain at Susaki near Fukagawa, 1857",
+    "url": "https://www.rijksmuseum.nl/nl/collectie/object/RP-P-1956-754--b6566f7a8cebb7f23293bd267dc8f5d5"
+  }
+}

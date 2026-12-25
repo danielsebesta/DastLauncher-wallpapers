@@ -1,0 +1,27 @@
+{
+  "name": {
+    "en": "Planetary orbits",
+    "ar": "مدارات الكواكب",
+    "cs": "Dráhy planet",
+    "de": "Planetenbahnen",
+    "es": "Órbitas planetarias",
+    "fr": "Orbites des planètes",
+    "he": "מסלולי כוכבי הלכת",
+    "hu": "Bolygópályák",
+    "it": "Orbite dei pianeti",
+    "nl": "Planeetbanen",
+    "pl": "Orbity planet",
+    "pt-BR": "Órbitas dos planetas",
+    "sk": "Dráhy planét",
+    "tr": "Gezegen yörüngeleri",
+    "uk": "Орбіти планет"
+  },
+  "collection": "star-maps",
+  "color": "yellow",
+  "seed": "#31264f",
+  "tone": "dark",
+  "source": {
+    "text": "Andreas Cellarius, Harmonia Macrocosmica, 1660, printed 1708",
+    "url": "https://commons.wikimedia.org/wiki/File:Orbium_planetarum_Terram_complectentium_scenographia_-_CBT_5869591.jpg"
+  }
+}

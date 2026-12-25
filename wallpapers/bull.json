@@ -1,0 +1,27 @@
+{
+  "name": {
+    "en": "Bull",
+    "ar": "ثور",
+    "cs": "Býk",
+    "de": "Stier",
+    "es": "Toro",
+    "fr": "Taureau",
+    "he": "שור",
+    "hu": "Bika",
+    "it": "Toro",
+    "nl": "Stier",
+    "pl": "Byk",
+    "pt-BR": "Touro",
+    "sk": "Býk",
+    "tr": "Boğa",
+    "uk": "Бик"
+  },
+  "collection": "star-maps",
+  "color": "orange",
+  "seed": "#142c53",
+  "tone": "dark",
+  "source": {
+    "text": "Sidney Hall, Urania's Mirror, 1825",
+    "url": "https://commons.wikimedia.org/wiki/File:Sidney_Hall_-_Urania's_Mirror_-_Taurus_-_original.tif"
+  }
+}

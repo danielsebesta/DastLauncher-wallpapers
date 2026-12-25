@@ -1,0 +1,28 @@
+{
+  "name": {
+    "en": "Owl eye",
+    "ar": "عين البومة",
+    "cs": "Soví oko",
+    "de": "Eulenauge",
+    "es": "Ojo de búho",
+    "fr": "Œil de hibou",
+    "he": "עין הינשוף",
+    "hu": "Bagolyszem",
+    "it": "Occhio di civetta",
+    "nl": "Uilenoog",
+    "pl": "Sowie oko",
+    "pt-BR": "Olho de coruja",
+    "sk": "Sovie oko",
+    "tr": "Baykuş gözü",
+    "uk": "Око сови"
+  },
+  "collection": "butterflies",
+  "color": "orange",
+  "seed": "#ee8a26",
+  "tone": "dark",
+  "source": {
+    "text": "Jacob Hübner, Sammlung exotischer Schmetterlinge, vol. 1, 1806",
+    "url": "https://archive.org/details/sammlungexotisch11hb/page/n166/mode/1up",
+    "rights": "https://archive.org/details/sammlungexotisch11hb"
+  }
+}

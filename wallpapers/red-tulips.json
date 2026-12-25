@@ -1,0 +1,27 @@
+{
+  "name": {
+    "en": "Red tulips",
+    "ar": "توليب أحمر",
+    "cs": "Červené tulipány",
+    "de": "Rote Tulpen",
+    "es": "Tulipanes rojos",
+    "fr": "Tulipes rouges",
+    "he": "צבעונים אדומים",
+    "hu": "Piros tulipánok",
+    "it": "Tulipani rossi",
+    "nl": "Rode tulpen",
+    "pl": "Czerwone tulipany",
+    "pt-BR": "Tulipas vermelhas",
+    "sk": "Červené tulipány",
+    "tr": "Kırmızı laleler",
+    "uk": "Червоні тюльпани"
+  },
+  "collection": "still-life",
+  "color": "red",
+  "seed": "#bb9748",
+  "tone": "dark",
+  "source": {
+    "text": "Abraham Mignon, The Overturned Bouquet, 1660–1679",
+    "url": "https://www.rijksmuseum.nl/en/collection/SK-A-267"
+  }
+}

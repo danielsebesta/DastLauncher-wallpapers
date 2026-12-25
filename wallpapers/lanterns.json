@@ -1,0 +1,27 @@
+{
+  "name": {
+    "en": "Lanterns",
+    "ar": "فوانيس",
+    "cs": "Lampiony",
+    "de": "Lampions",
+    "es": "Farolillos",
+    "fr": "Lampions",
+    "he": "פנסי נייר",
+    "hu": "Lampionok",
+    "it": "Lanterne",
+    "nl": "Lampionnen",
+    "pl": "Lampiony",
+    "pt-BR": "Lanternas",
+    "sk": "Lampióny",
+    "tr": "Fenerler",
+    "uk": "Ліхтарики"
+  },
+  "collection": "ukiyo-e",
+  "color": "yellow",
+  "seed": "#949389",
+  "tone": "dark",
+  "source": {
+    "text": "Kobayashi Kiyochika, Fireworks at Ikenohata, 1881",
+    "url": "https://www.rijksmuseum.nl/nl/collectie/object/RP-P-1988-278--f2fc6a5253c9e6a7a4c30385d696dcee"
+  }
+}

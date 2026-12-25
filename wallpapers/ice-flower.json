@@ -1,0 +1,27 @@
+{
+  "name": {
+    "en": "Ice flower",
+    "ar": "زهرة الجليد",
+    "cs": "Ledový květ",
+    "de": "Eisblume",
+    "es": "Flor de hielo",
+    "fr": "Fleur de glace",
+    "he": "פרח קרח",
+    "hu": "Jégvirág",
+    "it": "Fiore di ghiaccio",
+    "nl": "IJsbloem",
+    "pl": "Lodowy kwiat",
+    "pt-BR": "Flor de gelo",
+    "sk": "Ľadový kvet",
+    "tr": "Buz çiçeği",
+    "uk": "Крижана квітка"
+  },
+  "collection": "snowflakes",
+  "color": "pink",
+  "seed": "#ac446e",
+  "tone": "dark",
+  "source": {
+    "text": "Wilson A. Bentley, Photomicrograph of Stellar Snowflake No. 1083, c. 1890",
+    "url": "https://www.si.edu/object/wilson-bentley-photomicrograph-stellar-snowflake-no-1083:siris_arc_403545"
+  }
+}

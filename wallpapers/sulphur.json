@@ -1,0 +1,28 @@
+{
+  "name": {
+    "en": "Sulphur",
+    "ar": "كبريت",
+    "cs": "Síra",
+    "de": "Schwefel",
+    "es": "Azufre",
+    "fr": "Soufre",
+    "he": "גופרית",
+    "hu": "Kén",
+    "it": "Zolfo",
+    "nl": "Zwavel",
+    "pl": "Siarka",
+    "pt-BR": "Enxofre",
+    "sk": "Síra",
+    "tr": "Kükürt",
+    "uk": "Сірка"
+  },
+  "collection": "minerals",
+  "color": "yellow",
+  "seed": "#99a509",
+  "tone": "dark",
+  "source": {
+    "text": "Smithsonian National Museum of Natural History, Sulfur, Agrigento, Sicily, NMNH R16918",
+    "url": "https://n2t.net/ark:/65665/36cbf41a7-eaeb-4fdf-a322-678f2bbec0fc",
+    "rights": "https://api.si.edu/openaccess/api/v1.0/content/edanmdm:nmnhmineralsciences_1164463?api_key=DEMO_KEY"
+  }
+}

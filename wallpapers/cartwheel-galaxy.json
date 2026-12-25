@@ -1,0 +1,28 @@
+{
+  "name": {
+    "en": "Cartwheel galaxy",
+    "ar": "مجرة عجلة العربة",
+    "cs": "Galaxie Kolo od vozu",
+    "de": "Wagenradgalaxie",
+    "es": "Galaxia Rueda de Carro",
+    "fr": "Galaxie de la Roue de chariot",
+    "he": "גלקסיית גלגל העגלה",
+    "hu": "Kocsikerék-galaxis",
+    "it": "Galassia Ruota di Carro",
+    "nl": "Karrenwielstelsel",
+    "pl": "Galaktyka Koło Wozu",
+    "pt-BR": "Galáxia Roda de Carroça",
+    "sk": "Galaxia Koleso voza",
+    "tr": "Araba Tekeri Galaksisi",
+    "uk": "Галактика Колесо Воза"
+  },
+  "collection": "space",
+  "color": "pink",
+  "seed": "#de4f1b",
+  "tone": "dark",
+  "source": {
+    "text": "NASA, ESA, CSA, STScI, Webb ERO Production Team, Cartwheel Galaxy (James Webb Space Telescope), 2022",
+    "url": "https://science.nasa.gov/asset/webb/cartwheel-galaxy-nircam-and-miri-composite-image/",
+    "rights": "https://www.stsci.edu/copyright"
+  }
+}

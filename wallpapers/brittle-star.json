@@ -1,0 +1,27 @@
+{
+  "name": {
+    "en": "Brittle star",
+    "ar": "نجم البحر الهش",
+    "cs": "Hadice",
+    "de": "Schlangenstern",
+    "es": "Ofiura",
+    "fr": "Ophiure",
+    "he": "נחשון ים",
+    "hu": "Kígyókarú csillag",
+    "it": "Ofiura",
+    "nl": "Slangster",
+    "pl": "Wężowidło",
+    "pt-BR": "Ofiúro",
+    "sk": "Hadovica",
+    "tr": "Yılanyıldızı",
+    "uk": "Офіура"
+  },
+  "collection": "ocean",
+  "color": "orange",
+  "seed": "#061630",
+  "tone": "dark",
+  "source": {
+    "text": "G. P. Schmahl / NOAA, Ruby brittle star, Flower Garden Banks, 2006",
+    "url": "https://commons.wikimedia.org/wiki/File:FGBNMS_--_Brittle_Star_(35193815254).jpg"
+  }
+}

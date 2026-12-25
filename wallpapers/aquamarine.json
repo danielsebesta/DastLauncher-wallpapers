@@ -1,0 +1,28 @@
+{
+  "name": {
+    "en": "Aquamarine",
+    "ar": "أكوامارين",
+    "cs": "Akvamarín",
+    "de": "Aquamarin",
+    "es": "Aguamarina",
+    "fr": "Aigue-marine",
+    "he": "אקוומרין",
+    "hu": "Akvamarin",
+    "it": "Acquamarina",
+    "nl": "Aquamarijn",
+    "pl": "Akwamaryn",
+    "pt-BR": "Água-marinha",
+    "sk": "Akvamarín",
+    "tr": "Akuamarin",
+    "uk": "Аквамарин"
+  },
+  "collection": "minerals",
+  "color": "blue",
+  "seed": "#444b3e",
+  "tone": "dark",
+  "source": {
+    "text": "Smithsonian National Museum of Natural History, Beryl, Shigar Valley, Pakistan, NMNH R19580",
+    "url": "https://n2t.net/ark:/65665/3c7ea3c84-8cc6-4d06-a571-29d8bf24c4c9",
+    "rights": "https://api.si.edu/openaccess/api/v1.0/content/edanmdm:nmnhmineralsciences_1167451?api_key=DEMO_KEY"
+  }
+}

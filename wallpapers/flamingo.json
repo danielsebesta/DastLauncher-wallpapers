@@ -1,0 +1,28 @@
+{
+  "name": {
+    "en": "Flamingo",
+    "ar": "نحام",
+    "cs": "Plameňák",
+    "de": "Flamingo",
+    "es": "Flamenco",
+    "fr": "Flamant",
+    "he": "פלמינגו",
+    "hu": "Flamingó",
+    "it": "Fenicottero",
+    "nl": "Flamingo",
+    "pl": "Flaming",
+    "pt-BR": "Flamingo",
+    "sk": "Plameniak",
+    "tr": "Flamingo",
+    "uk": "Фламінго"
+  },
+  "collection": "birds",
+  "color": "pink",
+  "seed": "#e04d6a",
+  "tone": "dark",
+  "source": {
+    "text": "John James Audubon and Robert Havell, The Birds of America, 1838",
+    "url": "https://purl.org/nga/collection/artobject/32572",
+    "rights": "https://commons.wikimedia.org/wiki/File:Robert_Havell_after_John_James_Audubon,_American_Flamingo,_1838,_NGA_32572.jpg"
+  }
+}

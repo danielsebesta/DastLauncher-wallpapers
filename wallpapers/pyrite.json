@@ -1,0 +1,28 @@
+{
+  "name": {
+    "en": "Pyrite",
+    "ar": "بيريت",
+    "cs": "Pyrit",
+    "de": "Pyrit",
+    "es": "Pirita",
+    "fr": "Pyrite",
+    "he": "פיריט",
+    "hu": "Pirit",
+    "it": "Pirite",
+    "nl": "Pyriet",
+    "pl": "Piryt",
+    "pt-BR": "Pirita",
+    "sk": "Pyrit",
+    "tr": "Pirit",
+    "uk": "Пірит"
+  },
+  "collection": "minerals",
+  "color": "yellow",
+  "seed": "#074791",
+  "tone": "dark",
+  "source": {
+    "text": "Smithsonian National Museum of Natural History, Pyrite, Logroño, Spain, NMNH R18657",
+    "url": "https://n2t.net/ark:/65665/395f72aed-e74a-4fc6-9dbf-6286ea71df23",
+    "rights": "https://api.si.edu/openaccess/api/v1.0/content/edanmdm:nmnhmineralsciences_1166397?api_key=DEMO_KEY"
+  }
+}

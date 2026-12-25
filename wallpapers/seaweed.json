@@ -1,0 +1,28 @@
+{
+  "name": {
+    "en": "Seaweed",
+    "ar": "عشب بحري",
+    "cs": "Mořská řasa",
+    "de": "Seetang",
+    "es": "Alga marina",
+    "fr": "Algue marine",
+    "he": "אצת ים",
+    "hu": "Tengeri hínár",
+    "it": "Alga marina",
+    "nl": "Zeewier",
+    "pl": "Wodorost",
+    "pt-BR": "Alga marinha",
+    "sk": "Morská riasa",
+    "tr": "Deniz yosunu",
+    "uk": "Морська водорість"
+  },
+  "collection": "cyanotypes",
+  "color": "blue",
+  "seed": "#5685b3",
+  "tone": "dark",
+  "source": {
+    "text": "Anna Atkins, Halydrys siliquosa, c. 1853",
+    "url": "https://www.metmuseum.org/art/collection/search/291512",
+    "rights": "https://collectionapi.metmuseum.org/public/collection/v1/objects/291512"
+  }
+}

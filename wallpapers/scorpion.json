@@ -1,0 +1,27 @@
+{
+  "name": {
+    "en": "Scorpion",
+    "ar": "عقرب",
+    "cs": "Štír",
+    "de": "Skorpion",
+    "es": "Escorpión",
+    "fr": "Scorpion",
+    "he": "עקרב",
+    "hu": "Skorpió",
+    "it": "Scorpione",
+    "nl": "Schorpioen",
+    "pl": "Skorpion",
+    "pt-BR": "Escorpião",
+    "sk": "Škorpión",
+    "tr": "Akrep",
+    "uk": "Скорпіон"
+  },
+  "collection": "star-maps",
+  "color": "red",
+  "seed": "#9a1911",
+  "tone": "dark",
+  "source": {
+    "text": "Sidney Hall, Urania's Mirror, 1825",
+    "url": "https://commons.wikimedia.org/wiki/File:Sidney_Hall_-_Urania's_Mirror_-_Scorpio_-_original.tif"
+  }
+}

@@ -1,0 +1,27 @@
+{
+  "name": {
+    "en": "Blue irises",
+    "ar": "سوسن أزرق",
+    "cs": "Modré kosatce",
+    "de": "Blaue Schwertlilien",
+    "es": "Lirios azules",
+    "fr": "Iris bleus",
+    "he": "אירוסים כחולים",
+    "hu": "Kék nőszirmok",
+    "it": "Iris blu",
+    "nl": "Blauwe irissen",
+    "pl": "Niebieskie irysy",
+    "pt-BR": "Íris azuis",
+    "sk": "Modré kosatce",
+    "tr": "Mavi süsenler",
+    "uk": "Сині іриси"
+  },
+  "collection": "koson",
+  "color": "blue",
+  "seed": "#648aa4",
+  "tone": "light",
+  "source": {
+    "text": "Ohara Koson, Irises, 1925–1936",
+    "url": "https://www.rijksmuseum.nl/nl/collectie/object/RP-P-1999-553--b0ff424b65db0c39bafbdc039372a7db"
+  }
+}

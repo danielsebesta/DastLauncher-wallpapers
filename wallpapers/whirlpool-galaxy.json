@@ -1,0 +1,28 @@
+{
+  "name": {
+    "en": "Whirlpool galaxy",
+    "ar": "مجرة الدوامة",
+    "cs": "Vírová galaxie",
+    "de": "Whirlpool-Galaxie",
+    "es": "Galaxia Remolino",
+    "fr": "Galaxie du Tourbillon",
+    "he": "גלקסיית המערבולת",
+    "hu": "Örvény-galaxis",
+    "it": "Galassia Vortice",
+    "nl": "Draaikolkstelsel",
+    "pl": "Galaktyka Wir",
+    "pt-BR": "Galáxia do Redemoinho",
+    "sk": "Vírová galaxia",
+    "tr": "Girdap Gökadası",
+    "uk": "Галактика Вир"
+  },
+  "collection": "space",
+  "color": "white",
+  "seed": "#cd3c1f",
+  "tone": "dark",
+  "source": {
+    "text": "NASA, ESA, S. Beckwith (STScI), Hubble Heritage Team (STScI/AURA), Whirlpool Galaxy, 2005",
+    "url": "https://science.nasa.gov/asset/hubble/out-of-this-whirl-the-whirlpool-galaxy-m51-and-companion-galaxy/",
+    "rights": "https://www.stsci.edu/copyright"
+  }
+}

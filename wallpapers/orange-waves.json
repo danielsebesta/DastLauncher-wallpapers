@@ -1,0 +1,27 @@
+{
+  "name": {
+    "en": "Orange waves",
+    "ar": "أمواج برتقالية",
+    "cs": "Oranžové vlny",
+    "de": "Orange Wellen",
+    "es": "Olas naranjas",
+    "fr": "Vagues orange",
+    "he": "גלים כתומים",
+    "hu": "Narancssárga hullámok",
+    "it": "Onde arancioni",
+    "nl": "Oranje golven",
+    "pl": "Pomarańczowe fale",
+    "pt-BR": "Ondas laranja",
+    "sk": "Oranžové vlny",
+    "tr": "Turuncu dalgalar",
+    "uk": "Помаранчеві хвилі"
+  },
+  "collection": "patterns",
+  "color": "orange",
+  "seed": "#923c00",
+  "tone": "dark",
+  "source": {
+    "text": "Unknown maker, Japanese stencil (katagami) with stylised waves, 1800–1909, Rijksmuseum",
+    "url": "https://www.rijksmuseum.nl/en/collection/RP-D-2019-19"
+  }
+}

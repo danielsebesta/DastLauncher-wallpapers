@@ -1,0 +1,27 @@
+{
+  "name": {
+    "en": "Red Fuji",
+    "ar": "فوجي الأحمر",
+    "cs": "Červená Fudži",
+    "de": "Roter Fuji",
+    "es": "Fuji rojo",
+    "fr": "Fuji rouge",
+    "he": "פוג'י האדום",
+    "hu": "Vörös Fudzsi",
+    "it": "Fuji rosso",
+    "nl": "Rode Fuji",
+    "pl": "Czerwona Fudżi",
+    "pt-BR": "Fuji vermelho",
+    "sk": "Červená Fudži",
+    "tr": "Kızıl Fuji",
+    "uk": "Червона Фудзі"
+  },
+  "collection": "ukiyo-e",
+  "color": "red",
+  "seed": "#344d76",
+  "tone": "dark",
+  "source": {
+    "text": "Katsushika Hokusai, South Wind, Clear Sky, early 1830s",
+    "url": "https://clevelandart.org/art/1930.189"
+  }
+}

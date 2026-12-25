@@ -1,0 +1,27 @@
+{
+  "name": {
+    "en": "Scarlet macaw",
+    "ar": "مقو قرمزي",
+    "cs": "Ara arakanga",
+    "de": "Scharlachara",
+    "es": "Guacamayo rojo",
+    "fr": "Ara rouge",
+    "he": "ארה ארגמנית",
+    "hu": "Sárgaszárnyú ara",
+    "it": "Ara scarlatta",
+    "nl": "Geelvleugelara",
+    "pl": "Ara żółtoskrzydła",
+    "pt-BR": "Araracanga",
+    "sk": "Ara arakanga",
+    "tr": "Kızıl papağan",
+    "uk": "Араканга"
+  },
+  "collection": "birds",
+  "color": "red",
+  "seed": "#95181e",
+  "tone": "dark",
+  "source": {
+    "text": "Edward Lear, Illustrations of the Family of Psittacidae, or Parrots, 1832",
+    "url": "https://archive.org/details/Illustrationsfa00Lear"
+  }
+}

@@ -1,0 +1,27 @@
+{
+  "name": {
+    "en": "Ice triangle",
+    "ar": "مثلث الجليد",
+    "cs": "Ledový trojúhelník",
+    "de": "Eisdreieck",
+    "es": "Triángulo de hielo",
+    "fr": "Triangle de glace",
+    "he": "משולש קרח",
+    "hu": "Jégháromszög",
+    "it": "Triangolo di ghiaccio",
+    "nl": "IJsdriehoek",
+    "pl": "Lodowy trójkąt",
+    "pt-BR": "Triângulo de gelo",
+    "sk": "Ľadový trojuholník",
+    "tr": "Buz üçgeni",
+    "uk": "Крижаний трикутник"
+  },
+  "collection": "snowflakes",
+  "color": "green",
+  "seed": "#507c39",
+  "tone": "dark",
+  "source": {
+    "text": "Wilson A. Bentley, Photomicrograph of Lamellar Snowflake No. 801, c. 1890",
+    "url": "https://www.si.edu/object/wilson-bentley-photomicrograph-lamellar-snowflake-no-801:siris_arc_403541"
+  }
+}

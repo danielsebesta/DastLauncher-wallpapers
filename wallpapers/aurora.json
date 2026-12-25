@@ -1,0 +1,28 @@
+{
+  "name": {
+    "en": "Northern lights",
+    "ar": "الشفق القطبي",
+    "cs": "Polární záře",
+    "de": "Polarlicht",
+    "es": "Aurora boreal",
+    "fr": "Aurore boréale",
+    "he": "זוהר הקוטב",
+    "hu": "Sarki fény",
+    "it": "Aurora boreale",
+    "nl": "Noorderlicht",
+    "pl": "Zorza polarna",
+    "pt-BR": "Aurora boreal",
+    "sk": "Polárna žiara",
+    "tr": "Kuzey ışıkları",
+    "uk": "Полярне сяйво"
+  },
+  "collection": "star-maps",
+  "color": "pink",
+  "seed": "#b3387a",
+  "tone": "dark",
+  "source": {
+    "text": "Étienne Léopold Trouvelot, The Trouvelot Astronomical Drawings, 1881",
+    "url": "https://commons.wikimedia.org/wiki/File:Trouvelot_-_Aurora_Borealis_-_1872.jpg",
+    "rights": "https://digitalcollections.nypl.org/items/510d47dd-e6cd-a3d9-e040-e00a18064a99"
+  }
+}

@@ -1,0 +1,28 @@
+{
+  "name": {
+    "en": "Paper kite",
+    "ar": "فراشة بيضاء",
+    "cs": "Bílý motýl",
+    "de": "Weiße Baumnymphe",
+    "es": "Mariposa de papel",
+    "fr": "Grand planeur",
+    "he": "דנאית דואה",
+    "hu": "Fehér pillangó",
+    "it": "Farfalla bianca",
+    "nl": "Witte vlinder",
+    "pl": "Biały motyl",
+    "pt-BR": "Borboleta de papel",
+    "sk": "Biely motýľ",
+    "tr": "Beyaz kelebek",
+    "uk": "Білий метелик"
+  },
+  "collection": "butterflies",
+  "color": "white",
+  "seed": "#2c405a",
+  "tone": "dark",
+  "source": {
+    "text": "Jacob Hübner, Sammlung exotischer Schmetterlinge, vol. 1, 1806",
+    "url": "https://archive.org/details/sammlungexotisch11hb/page/n48/mode/1up",
+    "rights": "https://archive.org/details/sammlungexotisch11hb"
+  }
+}

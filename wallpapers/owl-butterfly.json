@@ -1,0 +1,28 @@
+{
+  "name": {
+    "en": "Owl butterfly",
+    "ar": "فراشة البومة",
+    "cs": "Soví motýl",
+    "de": "Bananenfalter",
+    "es": "Mariposa búho",
+    "fr": "Papillon hibou",
+    "he": "פרפר ינשוף",
+    "hu": "Bagolyszemű pillangó",
+    "it": "Farfalla civetta",
+    "nl": "Uilvlinder",
+    "pl": "Sowi motyl",
+    "pt-BR": "Borboleta-coruja",
+    "sk": "Soví motýľ",
+    "tr": "Baykuş kelebeği",
+    "uk": "Метелик-сова"
+  },
+  "collection": "butterflies",
+  "color": "violet",
+  "seed": "#b482e9",
+  "tone": "dark",
+  "source": {
+    "text": "Jacob Hübner, Sammlung exotischer Schmetterlinge, vol. 1, 1806",
+    "url": "https://archive.org/details/sammlungexotisch11hb/page/n166/mode/1up",
+    "rights": "https://archive.org/details/sammlungexotisch11hb"
+  }
+}

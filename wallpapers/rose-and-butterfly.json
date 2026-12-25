@@ -1,0 +1,27 @@
+{
+  "name": {
+    "en": "Rose and butterfly",
+    "ar": "وردة وفراشة",
+    "cs": "Růže a motýl",
+    "de": "Rose und Schmetterling",
+    "es": "Rosa y mariposa",
+    "fr": "Rose et papillon",
+    "he": "ורד ופרפר",
+    "hu": "Rózsa és pillangó",
+    "it": "Rosa e farfalla",
+    "nl": "Roos en vlinder",
+    "pl": "Róża i motyl",
+    "pt-BR": "Rosa e borboleta",
+    "sk": "Ruža a motýľ",
+    "tr": "Gül ve kelebek",
+    "uk": "Троянда і метелик"
+  },
+  "collection": "still-life",
+  "color": "orange",
+  "seed": "#88681f",
+  "tone": "dark",
+  "source": {
+    "text": "Elias van den Broeck, Still Life with Roses, 1670–1708",
+    "url": "https://www.rijksmuseum.nl/en/collection/SK-A-1463"
+  }
+}

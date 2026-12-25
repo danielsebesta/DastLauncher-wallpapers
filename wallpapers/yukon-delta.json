@@ -1,0 +1,28 @@
+{
+  "name": {
+    "en": "Yukon delta",
+    "ar": "دلتا يوكون",
+    "cs": "Delta Yukonu",
+    "de": "Yukon-Delta",
+    "es": "Delta del Yukón",
+    "fr": "Delta du Yukon",
+    "he": "דלתת היוקון",
+    "hu": "Yukon-delta",
+    "it": "Delta dello Yukon",
+    "nl": "Yukondelta",
+    "pl": "Delta Jukonu",
+    "pt-BR": "Delta do Yukon",
+    "sk": "Delta Yukonu",
+    "tr": "Yukon Deltası",
+    "uk": "Дельта Юкону"
+  },
+  "collection": "earth",
+  "color": "pink",
+  "seed": "#101999",
+  "tone": "dark",
+  "source": {
+    "text": "USGS EROS Center, Yukon Delta (Earth as Art 3, Landsat 7), 2002",
+    "url": "https://eros.usgs.gov/media-gallery/earth-as-art/3/yukon-delta",
+    "rights": "https://www.usgs.gov/media/images/yukon-delta-0"
+  }
+}

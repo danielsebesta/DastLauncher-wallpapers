@@ -1,0 +1,28 @@
+{
+  "name": {
+    "en": "Snowy owl",
+    "ar": "بومة ثلجية",
+    "cs": "Sovice sněžní",
+    "de": "Schneeeule",
+    "es": "Búho nival",
+    "fr": "Harfang des neiges",
+    "he": "אוח השלג",
+    "hu": "Hóbagoly",
+    "it": "Gufo delle nevi",
+    "nl": "Sneeuwuil",
+    "pl": "Puchacz śnieżny",
+    "pt-BR": "Coruja-das-neves",
+    "sk": "Belaňa tundrová",
+    "tr": "Kar baykuşu",
+    "uk": "Біла сова"
+  },
+  "collection": "birds",
+  "color": "white",
+  "seed": "#0e264f",
+  "tone": "dark",
+  "source": {
+    "text": "John James Audubon and Robert Havell, The Birds of America, 1831",
+    "url": "https://purl.org/nga/collection/artobject/32262",
+    "rights": "https://commons.wikimedia.org/wiki/File:Robert_Havell_after_John_James_Audubon,_Snowy_Owl,_1831,_NGA_32262.jpg"
+  }
+}

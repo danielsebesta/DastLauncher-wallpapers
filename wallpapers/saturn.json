@@ -1,0 +1,28 @@
+{
+  "name": {
+    "en": "Saturn",
+    "ar": "زحل",
+    "cs": "Saturn",
+    "de": "Saturn",
+    "es": "Saturno",
+    "fr": "Saturne",
+    "he": "שבתאי",
+    "hu": "Szaturnusz",
+    "it": "Saturno",
+    "nl": "Saturnus",
+    "pl": "Saturn",
+    "pt-BR": "Saturno",
+    "sk": "Saturn",
+    "tr": "Satürn",
+    "uk": "Сатурн"
+  },
+  "collection": "space",
+  "color": "white",
+  "seed": "#7fa7bc",
+  "tone": "dark",
+  "source": {
+    "text": "NASA, ESA, A. Simon (GSFC), M. H. Wong (UC Berkeley), OPAL Team, Saturn (Hubble Space Telescope), 2020",
+    "url": "https://science.nasa.gov/asset/hubble/saturn-2020/",
+    "rights": "https://www.stsci.edu/copyright"
+  }
+}

@@ -1,0 +1,27 @@
+{
+  "name": {
+    "en": "Peony",
+    "ar": "عود الصليب",
+    "cs": "Pivoňka",
+    "de": "Pfingstrose",
+    "es": "Peonía",
+    "fr": "Pivoine",
+    "he": "אדמונית",
+    "hu": "Bazsarózsa",
+    "it": "Peonia",
+    "nl": "Pioenroos",
+    "pl": "Piwonia",
+    "pt-BR": "Peônia",
+    "sk": "Pivonka",
+    "tr": "Şakayık",
+    "uk": "Півонія"
+  },
+  "collection": "koson",
+  "color": "pink",
+  "seed": "#a2bdbd",
+  "tone": "light",
+  "source": {
+    "text": "Ohara Koson, Peony with butterfly, 1925–1936",
+    "url": "https://www.rijksmuseum.nl/nl/collectie/object/RP-P-1999-384--6ef0c398e7691d1a28a49a0611619795"
+  }
+}

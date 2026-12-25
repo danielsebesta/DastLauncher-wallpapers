@@ -1,0 +1,27 @@
+{
+  "name": {
+    "en": "Ottoman velvet",
+    "ar": "مخمل عثماني",
+    "cs": "Osmanský samet",
+    "de": "Osmanischer Samt",
+    "es": "Terciopelo otomano",
+    "fr": "Velours ottoman",
+    "he": "קטיפה עות׳מאנית",
+    "hu": "Oszmán bársony",
+    "it": "Velluto ottomano",
+    "nl": "Ottomaans fluweel",
+    "pl": "Osmański aksamit",
+    "pt-BR": "Veludo otomano",
+    "sk": "Osmanský zamat",
+    "tr": "Osmanlı kadifesi",
+    "uk": "Османський оксамит"
+  },
+  "collection": "patterns",
+  "color": "yellow",
+  "seed": "#730814",
+  "tone": "dark",
+  "source": {
+    "text": "Ottoman workshop, Brocaded velvet with medallions in ogival lattice, late 1500s, Cleveland Museum of Art",
+    "url": "https://clevelandart.org/art/2001.3"
+  }
+}

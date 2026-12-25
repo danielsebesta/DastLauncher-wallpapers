@@ -1,0 +1,28 @@
+{
+  "name": {
+    "en": "Green birdwing",
+    "ar": "جناح الطائر الأخضر",
+    "cs": "Zelený ptakokřídlec",
+    "de": "Grüner Vogelfalter",
+    "es": "Alas de pájaro verde",
+    "fr": "Ornithoptère vert",
+    "he": "כנף-ציפור ירוקה",
+    "hu": "Zöld madárszárnyú lepke",
+    "it": "Ornitottera verde",
+    "nl": "Groene vogelvlinder",
+    "pl": "Zielony ptasioskrzydły",
+    "pt-BR": "Asa-de-pássaro verde",
+    "sk": "Zelený vtákokrídlovec",
+    "tr": "Yeşil kuşkanat",
+    "uk": "Зелений птахокрил"
+  },
+  "collection": "butterflies",
+  "color": "green",
+  "seed": "#245330",
+  "tone": "dark",
+  "source": {
+    "text": "Pieter Cramer, De uitlandsche kapellen, 1779",
+    "url": "https://archive.org/details/CUbiodiversity1277042-9692/page/n54/mode/1up",
+    "rights": "https://archive.org/details/CUbiodiversity1277042-9692"
+  }
+}

@@ -1,0 +1,27 @@
+{
+  "name": {
+    "en": "Winter night",
+    "ar": "ليلة شتوية",
+    "cs": "Zimní noc",
+    "de": "Winternacht",
+    "es": "Noche de invierno",
+    "fr": "Nuit d'hiver",
+    "he": "ליל חורף",
+    "hu": "Téli éjszaka",
+    "it": "Notte d'inverno",
+    "nl": "Winternacht",
+    "pl": "Zimowa noc",
+    "pt-BR": "Noite de inverno",
+    "sk": "Zimná noc",
+    "tr": "Kış gecesi",
+    "uk": "Зимова ніч"
+  },
+  "collection": "snowflakes",
+  "color": "violet",
+  "seed": "#7b52ca",
+  "tone": "dark",
+  "source": {
+    "text": "Wilson A. Bentley, Photomicrograph of Stellar Snowflake No. 815, c. 1890",
+    "url": "https://www.si.edu/object/wilson-bentley-photomicrograph-stellar-snowflake-no-815:siris_arc_403555"
+  }
+}

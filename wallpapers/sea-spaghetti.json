@@ -1,0 +1,28 @@
+{
+  "name": {
+    "en": "Sea spaghetti",
+    "ar": "سباغيتي البحر",
+    "cs": "Mořské špagety",
+    "de": "Riementang",
+    "es": "Espagueti de mar",
+    "fr": "Haricot de mer",
+    "he": "ספגטי ים",
+    "hu": "Tengeri spagetti",
+    "it": "Spaghetti di mare",
+    "nl": "Riemwier",
+    "pl": "Morskie spaghetti",
+    "pt-BR": "Espaguete-do-mar",
+    "sk": "Morské špagety",
+    "tr": "Deniz spagettisi",
+    "uk": "Морські спагеті"
+  },
+  "collection": "cyanotypes",
+  "color": "violet",
+  "seed": "#9da4db",
+  "tone": "dark",
+  "source": {
+    "text": "Anna Atkins, Himanthalia lorea, c. 1853",
+    "url": "https://www.metmuseum.org/art/collection/search/291507",
+    "rights": "https://collectionapi.metmuseum.org/public/collection/v1/objects/291507"
+  }
+}

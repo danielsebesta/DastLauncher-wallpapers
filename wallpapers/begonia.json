@@ -1,0 +1,27 @@
+{
+  "name": {
+    "en": "Begonia",
+    "ar": "بغونية",
+    "cs": "Begonie",
+    "de": "Begonie",
+    "es": "Begonia",
+    "fr": "Bégonia",
+    "he": "בגוניה",
+    "hu": "Begónia",
+    "it": "Begonia",
+    "nl": "Begonia",
+    "pl": "Begonia",
+    "pt-BR": "Begônia",
+    "sk": "Begónia",
+    "tr": "Begonya",
+    "uk": "Бегонія"
+  },
+  "collection": "koson",
+  "color": "green",
+  "seed": "#f3e9ca",
+  "tone": "light",
+  "source": {
+    "text": "Ohara Koson, Begonia in the rain, 1930–1945",
+    "url": "https://www.rijksmuseum.nl/nl/collectie/object/RP-P-1999-475--ec30c03825f574bf4b827dcfbcaab4af"
+  }
+}

@@ -1,0 +1,27 @@
+{
+  "name": {
+    "en": "Rose window",
+    "ar": "نافذة وردية",
+    "cs": "Rozeta",
+    "de": "Fensterrose",
+    "es": "Rosetón",
+    "fr": "Rosace",
+    "he": "חלון רוזטה",
+    "hu": "Rózsaablak",
+    "it": "Rosone",
+    "nl": "Roosvenster",
+    "pl": "Rozeta",
+    "pt-BR": "Rosácea",
+    "sk": "Okenná ružica",
+    "tr": "Gül pencere",
+    "uk": "Вікно-троянда"
+  },
+  "collection": "snowflakes",
+  "color": "orange",
+  "seed": "#e58934",
+  "tone": "dark",
+  "source": {
+    "text": "Wilson A. Bentley, Photomicrograph of Lamellar Snowflake No. 263, c. 1890",
+    "url": "https://www.si.edu/object/wilson-bentley-photomicrograph-lamellar-snowflake-no-263:siris_arc_403530"
+  }
+}

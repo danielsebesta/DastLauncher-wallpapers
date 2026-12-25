@@ -1,0 +1,28 @@
+{
+  "name": {
+    "en": "Fluorite",
+    "ar": "فلوريت",
+    "cs": "Fluorit",
+    "de": "Fluorit",
+    "es": "Fluorita",
+    "fr": "Fluorite",
+    "he": "פלואוריט",
+    "hu": "Fluorit",
+    "it": "Fluorite",
+    "nl": "Fluoriet",
+    "pl": "Fluoryt",
+    "pt-BR": "Fluorita",
+    "sk": "Fluorit",
+    "tr": "Florit",
+    "uk": "Флюорит"
+  },
+  "collection": "minerals",
+  "color": "green",
+  "seed": "#63a4a7",
+  "tone": "dark",
+  "source": {
+    "text": "Smithsonian National Museum of Natural History, Fluorite, Westmoreland, New Hampshire, NMNH 85113",
+    "url": "https://n2t.net/ark:/65665/3053ffa48-e1c4-49f0-9f76-6e124958e929",
+    "rights": "https://api.si.edu/openaccess/api/v1.0/content/edanmdm:nmnhmineralsciences_1117586?api_key=DEMO_KEY"
+  }
+}

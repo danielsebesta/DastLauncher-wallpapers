@@ -1,0 +1,28 @@
+{
+  "name": {
+    "en": "Atlas moth",
+    "ar": "عثة أطلس",
+    "cs": "Atlas velký",
+    "de": "Atlasspinner",
+    "es": "Mariposa atlas",
+    "fr": "Papillon atlas",
+    "he": "עש האטלס",
+    "hu": "Atlaszlepke",
+    "it": "Falena atlante",
+    "nl": "Atlasvlinder",
+    "pl": "Pawica atlas",
+    "pt-BR": "Mariposa-atlas",
+    "sk": "Motýľ atlas",
+    "tr": "Atlas güvesi",
+    "uk": "Павиноочка атлас"
+  },
+  "collection": "butterflies",
+  "color": "red",
+  "seed": "#f4591b",
+  "tone": "dark",
+  "source": {
+    "text": "Pieter Cramer, De uitlandsche kapellen, 1779",
+    "url": "https://archive.org/details/CUbiodiversity1277042-9692/page/n26/mode/1up",
+    "rights": "https://archive.org/details/CUbiodiversity1277042-9692"
+  }
+}

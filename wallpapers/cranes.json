@@ -1,0 +1,27 @@
+{
+  "name": {
+    "en": "Cranes",
+    "ar": "كراكي",
+    "cs": "Jeřábi",
+    "de": "Kraniche",
+    "es": "Grullas",
+    "fr": "Grues",
+    "he": "עגורים",
+    "hu": "Darvak",
+    "it": "Gru",
+    "nl": "Kraanvogels",
+    "pl": "Żurawie",
+    "pt-BR": "Grous",
+    "sk": "Žeriavy",
+    "tr": "Turnalar",
+    "uk": "Журавлі"
+  },
+  "collection": "koson",
+  "color": "orange",
+  "seed": "#e8c894",
+  "tone": "light",
+  "source": {
+    "text": "Ohara Koson, Two cranes, 1925–1936",
+    "url": "https://www.rijksmuseum.nl/nl/collectie/object/RP-P-2001-44--3fe334c52e6e67bce0dab2f79e7b99fd"
+  }
+}

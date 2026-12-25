@@ -1,0 +1,27 @@
+{
+  "name": {
+    "en": "Snow star",
+    "ar": "نجمة الثلج",
+    "cs": "Sněhová hvězda",
+    "de": "Schneestern",
+    "es": "Estrella de nieve",
+    "fr": "Étoile de neige",
+    "he": "כוכב שלג",
+    "hu": "Hócsillag",
+    "it": "Stella di neve",
+    "nl": "Sneeuwster",
+    "pl": "Śnieżna gwiazda",
+    "pt-BR": "Estrela de neve",
+    "sk": "Snehová hviezda",
+    "tr": "Kar yıldızı",
+    "uk": "Снігова зірка"
+  },
+  "collection": "snowflakes",
+  "color": "green",
+  "seed": "#4da4b3",
+  "tone": "dark",
+  "source": {
+    "text": "Wilson A. Bentley, Photomicrograph of Fernlike Stellar Snowflake No. 542A, c. 1890",
+    "url": "https://www.si.edu/object/wilson-bentley-photomicrograph-fernlike-stellar-snowflake-no-542a:siris_arc_403552"
+  }
+}

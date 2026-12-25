@@ -1,0 +1,27 @@
+{
+  "name": {
+    "en": "Ice crown",
+    "ar": "تاج الجليد",
+    "cs": "Ledová koruna",
+    "de": "Eiskrone",
+    "es": "Corona de hielo",
+    "fr": "Couronne de glace",
+    "he": "כתר קרח",
+    "hu": "Jégkorona",
+    "it": "Corona di ghiaccio",
+    "nl": "IJskroon",
+    "pl": "Lodowa korona",
+    "pt-BR": "Coroa de gelo",
+    "sk": "Ľadová koruna",
+    "tr": "Buz tacı",
+    "uk": "Крижана корона"
+  },
+  "collection": "snowflakes",
+  "color": "blue",
+  "seed": "#68b6dc",
+  "tone": "dark",
+  "source": {
+    "text": "Wilson A. Bentley, Photomicrograph of Stellar Snowflake No. 579A, c. 1890",
+    "url": "https://www.si.edu/object/wilson-bentley-photomicrograph-stellar-snowflake-no-579a:siris_arc_308065"
+  }
+}

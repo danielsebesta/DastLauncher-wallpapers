@@ -1,0 +1,27 @@
+{
+  "name": {
+    "en": "Fuji and lightning",
+    "ar": "فوجي والبرق",
+    "cs": "Fudži a blesk",
+    "de": "Fuji und Blitz",
+    "es": "Fuji y rayo",
+    "fr": "Fuji et éclair",
+    "he": "פוג'י וברק",
+    "hu": "Fudzsi és villám",
+    "it": "Fuji e fulmine",
+    "nl": "Fuji en bliksem",
+    "pl": "Fudżi i błyskawica",
+    "pt-BR": "Fuji e raio",
+    "sk": "Fudži a blesk",
+    "tr": "Fuji ve şimşek",
+    "uk": "Фудзі й блискавка"
+  },
+  "collection": "ukiyo-e",
+  "color": "blue",
+  "seed": "#233256",
+  "tone": "dark",
+  "source": {
+    "text": "Katsushika Hokusai, Rainstorm Beneath the Summit, 1829–1833",
+    "url": "https://www.rijksmuseum.nl/nl/collectie/object/RP-P-1956-728--4601ad26b6998f2103643e9d0262b5cc"
+  }
+}

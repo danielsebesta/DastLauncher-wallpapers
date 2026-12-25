@@ -1,0 +1,27 @@
+{
+  "name": {
+    "en": "The great wave",
+    "ar": "الموجة الكبيرة",
+    "cs": "Velká vlna",
+    "de": "Die große Welle",
+    "es": "La gran ola",
+    "fr": "La grande vague",
+    "he": "הגל הגדול",
+    "hu": "A nagy hullám",
+    "it": "La grande onda",
+    "nl": "De grote golf",
+    "pl": "Wielka fala",
+    "pt-BR": "A grande onda",
+    "sk": "Veľká vlna",
+    "tr": "Büyük dalga",
+    "uk": "Велика хвиля"
+  },
+  "collection": "ukiyo-e",
+  "color": "blue",
+  "seed": "#dabc8e",
+  "tone": "light",
+  "source": {
+    "text": "Katsushika Hokusai, Under the Wave off Kanagawa, 1829–1833",
+    "url": "https://www.rijksmuseum.nl/nl/collectie/object/RP-P-1956-733--8bd0ca806fd677ede90d092ed16e0370"
+  }
+}

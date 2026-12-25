@@ -1,0 +1,27 @@
+{
+  "name": {
+    "en": "New Zealand fern",
+    "ar": "سرخس نيوزيلندي",
+    "cs": "Novozélandská kapradina",
+    "de": "Neuseeländischer Farn",
+    "es": "Helecho neozelandés",
+    "fr": "Fougère néo-zélandaise",
+    "he": "שרך ניו זילנדי",
+    "hu": "Új-zélandi páfrány",
+    "it": "Felce neozelandese",
+    "nl": "Nieuw-Zeelandse varen",
+    "pl": "Paproć nowozelandzka",
+    "pt-BR": "Samambaia neozelandesa",
+    "sk": "Novozélandská papraď",
+    "tr": "Yeni Zelanda eğreltisi",
+    "uk": "Новозеландська папороть"
+  },
+  "collection": "cyanotypes",
+  "color": "blue",
+  "seed": "#3581bb",
+  "tone": "dark",
+  "source": {
+    "text": "Anna Atkins, New Zealand, c. 1853–54",
+    "url": "https://collections.artsmia.org/art/99168/new-zealand-anna-atkins"
+  }
+}

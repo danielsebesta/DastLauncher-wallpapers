@@ -1,0 +1,27 @@
+{
+  "name": {
+    "en": "First snow",
+    "ar": "أول ثلج",
+    "cs": "První sníh",
+    "de": "Erster Schnee",
+    "es": "Primera nieve",
+    "fr": "Première neige",
+    "he": "שלג ראשון",
+    "hu": "Első hó",
+    "it": "Prima neve",
+    "nl": "Eerste sneeuw",
+    "pl": "Pierwszy śnieg",
+    "pt-BR": "Primeira neve",
+    "sk": "Prvý sneh",
+    "tr": "İlk kar",
+    "uk": "Перший сніг"
+  },
+  "collection": "snowflakes",
+  "color": "blue",
+  "seed": "#655ab7",
+  "tone": "dark",
+  "source": {
+    "text": "Wilson A. Bentley, Photomicrograph of Stellar Snowflake No. 332, c. 1890",
+    "url": "https://www.si.edu/object/wilson-bentley-photomicrograph-stellar-snowflake-no-332:siris_arc_308075"
+  }
+}

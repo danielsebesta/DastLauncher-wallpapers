@@ -1,0 +1,28 @@
+{
+  "name": {
+    "en": "Bahamas",
+    "ar": "جزر البهاما",
+    "cs": "Bahamy",
+    "de": "Bahamas",
+    "es": "Bahamas",
+    "fr": "Bahamas",
+    "he": "איי בהאמה",
+    "hu": "Bahama-szigetek",
+    "it": "Bahamas",
+    "nl": "Bahama's",
+    "pl": "Bahamy",
+    "pt-BR": "Bahamas",
+    "sk": "Bahamy",
+    "tr": "Bahamalar",
+    "uk": "Багамські Острови"
+  },
+  "collection": "earth",
+  "color": "blue",
+  "seed": "#0138aa",
+  "tone": "dark",
+  "source": {
+    "text": "USGS EROS Center, Shoal Complex (Earth as Art 5, Landsat 8), 2016",
+    "url": "https://eros.usgs.gov/media-gallery/earth-as-art/5/shoal-complex",
+    "rights": "https://www.usgs.gov/media/images/shoal-complex"
+  }
+}

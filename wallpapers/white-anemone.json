@@ -1,0 +1,27 @@
+{
+  "name": {
+    "en": "White sea anemone",
+    "ar": "شقائق بحر بيضاء",
+    "cs": "Bílá mořská sasanka",
+    "de": "Weiße Seeanemone",
+    "es": "Anémona de mar blanca",
+    "fr": "Anémone de mer blanche",
+    "he": "שושנת ים לבנה",
+    "hu": "Fehér tengerirózsa",
+    "it": "Anemone di mare bianco",
+    "nl": "Witte zeeanemoon",
+    "pl": "Biały ukwiał",
+    "pt-BR": "Anêmona-do-mar branca",
+    "sk": "Biela morská sasanka",
+    "tr": "Beyaz denizşakayığı",
+    "uk": "Біла актинія"
+  },
+  "collection": "ocean",
+  "color": "white",
+  "seed": "#123535",
+  "tone": "dark",
+  "source": {
+    "text": "Chad King / NOAA, Sea anemone, Monterey Bay, 2016",
+    "url": "https://commons.wikimedia.org/wiki/File:MBNMS_-_anemone_(31356289925).jpg"
+  }
+}

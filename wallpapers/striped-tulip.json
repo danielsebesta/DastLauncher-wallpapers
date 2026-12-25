@@ -1,0 +1,27 @@
+{
+  "name": {
+    "en": "Striped tulip",
+    "ar": "توليب مخطط",
+    "cs": "Žíhaný tulipán",
+    "de": "Gestreifte Tulpe",
+    "es": "Tulipán rayado",
+    "fr": "Tulipe striée",
+    "he": "צבעוני מפוספס",
+    "hu": "Csíkos tulipán",
+    "it": "Tulipano striato",
+    "nl": "Gestreepte tulp",
+    "pl": "Pasiasty tulipan",
+    "pt-BR": "Tulipa listrada",
+    "sk": "Žíhaný tulipán",
+    "tr": "Çizgili lale",
+    "uk": "Смугастий тюльпан"
+  },
+  "collection": "still-life",
+  "color": "pink",
+  "seed": "#734603",
+  "tone": "dark",
+  "source": {
+    "text": "Rachel Ruysch, Still Life with Flowers in a Glass Vase, c. 1690–1720",
+    "url": "https://www.rijksmuseum.nl/en/collection/SK-A-354"
+  }
+}

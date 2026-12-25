@@ -1,0 +1,27 @@
+{
+  "name": {
+    "en": "Wild strawberries",
+    "ar": "فراولة برية",
+    "cs": "Lesní jahody",
+    "de": "Walderdbeeren",
+    "es": "Fresas silvestres",
+    "fr": "Fraises des bois",
+    "he": "תותי יער",
+    "hu": "Erdei szamóca",
+    "it": "Fragoline di bosco",
+    "nl": "Bosaardbeien",
+    "pl": "Poziomki",
+    "pt-BR": "Morangos silvestres",
+    "sk": "Lesné jahody",
+    "tr": "Yaban çileği",
+    "uk": "Суниці"
+  },
+  "collection": "still-life",
+  "color": "red",
+  "seed": "#a04107",
+  "tone": "dark",
+  "source": {
+    "text": "Adriaen Coorte, A Bowl of Strawberries on a Stone Plinth, 1696",
+    "url": "https://www.rijksmuseum.nl/en/collection/SK-A-5098"
+  }
+}

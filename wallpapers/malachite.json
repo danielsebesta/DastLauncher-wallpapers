@@ -1,0 +1,28 @@
+{
+  "name": {
+    "en": "Malachite",
+    "ar": "مالاكيت",
+    "cs": "Malachit",
+    "de": "Malachit",
+    "es": "Malaquita",
+    "fr": "Malachite",
+    "he": "מלכיט",
+    "hu": "Malachit",
+    "it": "Malachite",
+    "nl": "Malachiet",
+    "pl": "Malachit",
+    "pt-BR": "Malaquita",
+    "sk": "Malachit",
+    "tr": "Malahit",
+    "uk": "Малахіт"
+  },
+  "collection": "minerals",
+  "color": "green",
+  "seed": "#016b41",
+  "tone": "dark",
+  "source": {
+    "text": "Smithsonian National Museum of Natural History, Malachite, Congo, NMNH C6807",
+    "url": "https://n2t.net/ark:/65665/35a9d0218-266c-4d37-bc74-c92ff92f335e",
+    "rights": "https://api.si.edu/openaccess/api/v1.0/content/edanmdm:nmnhmineralsciences_1155989?api_key=DEMO_KEY"
+  }
+}

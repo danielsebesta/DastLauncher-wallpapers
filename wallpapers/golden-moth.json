@@ -1,0 +1,28 @@
+{
+  "name": {
+    "en": "Golden moth",
+    "ar": "عثة ذهبية",
+    "cs": "Zlatý martináč",
+    "de": "Goldener Nachtfalter",
+    "es": "Polilla dorada",
+    "fr": "Papillon doré",
+    "he": "עש זהוב",
+    "hu": "Aranyszínű lepke",
+    "it": "Falena dorata",
+    "nl": "Gouden nachtvlinder",
+    "pl": "Złota ćma",
+    "pt-BR": "Mariposa-dourada",
+    "sk": "Zlatý okáň",
+    "tr": "Altın güve",
+    "uk": "Золотий метелик"
+  },
+  "collection": "butterflies",
+  "color": "yellow",
+  "seed": "#efb426",
+  "tone": "dark",
+  "source": {
+    "text": "Pieter Cramer, De uitlandsche kapellen, 1779",
+    "url": "https://archive.org/details/CUbiodiversity1277042-9692/page/n304/mode/1up",
+    "rights": "https://archive.org/details/CUbiodiversity1277042-9692"
+  }
+}

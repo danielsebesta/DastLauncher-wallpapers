@@ -1,0 +1,28 @@
+{
+  "name": {
+    "en": "Fire opal",
+    "ar": "أوبال ناري",
+    "cs": "Ohnivý opál",
+    "de": "Feueropal",
+    "es": "Ópalo de fuego",
+    "fr": "Opale de feu",
+    "he": "אופאל אש",
+    "hu": "Tűzopál",
+    "it": "Opale di fuoco",
+    "nl": "Vuuropaal",
+    "pl": "Opal ognisty",
+    "pt-BR": "Opala de fogo",
+    "sk": "Ohnivý opál",
+    "tr": "Ateş opali",
+    "uk": "Вогняний опал"
+  },
+  "collection": "minerals",
+  "color": "orange",
+  "seed": "#5e6e61",
+  "tone": "dark",
+  "source": {
+    "text": "Smithsonian National Museum of Natural History, Fire opal, Jalisco, Mexico, NMNH G5393",
+    "url": "https://n2t.net/ark:/65665/36ea7baee-693c-4235-9d7f-b2eaf207b440",
+    "rights": "https://api.si.edu/openaccess/api/v1.0/content/edanmdm:nmnhmineralsciences_1002509?api_key=DEMO_KEY"
+  }
+}

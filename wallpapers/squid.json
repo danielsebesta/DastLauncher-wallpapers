@@ -1,0 +1,27 @@
+{
+  "name": {
+    "en": "Squid",
+    "ar": "حبار",
+    "cs": "Oliheň",
+    "de": "Kalmar",
+    "es": "Calamar",
+    "fr": "Calmar",
+    "he": "דיונון",
+    "hu": "Kalmár",
+    "it": "Calamaro",
+    "nl": "Pijlinktvis",
+    "pl": "Kałamarnica",
+    "pt-BR": "Lula",
+    "sk": "Kalmár",
+    "tr": "Kalamar",
+    "uk": "Кальмар"
+  },
+  "collection": "ocean",
+  "color": "blue",
+  "seed": "#4d6a7f",
+  "tone": "dark",
+  "source": {
+    "text": "Greg McFall / NOAA, Squid, Gray's Reef, 2007",
+    "url": "https://commons.wikimedia.org/wiki/File:GRNMS_-_Squid_(27618417731).jpg"
+  }
+}

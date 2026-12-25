@@ -1,0 +1,27 @@
+{
+  "name": {
+    "en": "Torii in mist",
+    "ar": "توري في الضباب",
+    "cs": "Torii v mlze",
+    "de": "Torii im Nebel",
+    "es": "Torii entre niebla",
+    "fr": "Torii embrumé",
+    "he": "טוריאי בערפל",
+    "hu": "Torii ködben",
+    "it": "Torii nella nebbia",
+    "nl": "Torii in mist",
+    "pl": "Torii we mgle",
+    "pt-BR": "Torii na névoa",
+    "sk": "Torii v hmle",
+    "tr": "Siste torii",
+    "uk": "Торії в тумані"
+  },
+  "collection": "koson",
+  "color": "white",
+  "seed": "#c2baa3",
+  "tone": "light",
+  "source": {
+    "text": "Ohara Koson, Landscape with a flock of birds and torii, 1887–1945",
+    "url": "https://www.rijksmuseum.nl/nl/collectie/object/AK-RAK-2000-3--d7eda8276a04422d5fe140a1cd961f3d"
+  }
+}

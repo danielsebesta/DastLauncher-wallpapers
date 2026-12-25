@@ -1,0 +1,28 @@
+{
+  "name": {
+    "en": "Louisiana coast",
+    "ar": "ساحل لويزيانا",
+    "cs": "Pobřeží Louisiany",
+    "de": "Küste von Louisiana",
+    "es": "Costa de Luisiana",
+    "fr": "Côte de Louisiane",
+    "he": "חוף לואיזיאנה",
+    "hu": "Louisiana partvidéke",
+    "it": "Costa della Louisiana",
+    "nl": "Kust van Louisiana",
+    "pl": "Wybrzeże Luizjany",
+    "pt-BR": "Costa da Luisiana",
+    "sk": "Pobrežie Louisiany",
+    "tr": "Louisiana kıyısı",
+    "uk": "Узбережжя Луїзіани"
+  },
+  "collection": "earth",
+  "color": "red",
+  "seed": "#022c40",
+  "tone": "dark",
+  "source": {
+    "text": "USGS EROS Center, Serene Expressions (Earth as Art 5, Landsat 8), 2016",
+    "url": "https://eros.usgs.gov/media-gallery/earth-as-art/5/serene-expressions",
+    "rights": "https://www.usgs.gov/media/images/serene-expressions"
+  }
+}

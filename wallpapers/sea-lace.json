@@ -1,0 +1,28 @@
+{
+  "name": {
+    "en": "Sea lace",
+    "ar": "خيوط البحر",
+    "cs": "Vlákna řasy",
+    "de": "Meersaite",
+    "es": "Hilos de alga",
+    "fr": "Lacet de mer",
+    "he": "חוטי אצה",
+    "hu": "Algafonalak",
+    "it": "Fili d'alga",
+    "nl": "Veterwier",
+    "pl": "Nitki wodorostu",
+    "pt-BR": "Fios de alga",
+    "sk": "Vlákna riasy",
+    "tr": "Yosun iplikleri",
+    "uk": "Нитки водорості"
+  },
+  "collection": "cyanotypes",
+  "color": "violet",
+  "seed": "#545391",
+  "tone": "dark",
+  "source": {
+    "text": "Anna Atkins, Chorda filum, c. 1853",
+    "url": "https://www.metmuseum.org/art/collection/search/291518",
+    "rights": "https://collectionapi.metmuseum.org/public/collection/v1/objects/291518"
+  }
+}

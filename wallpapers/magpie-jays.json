@@ -1,0 +1,28 @@
+{
+  "name": {
+    "en": "Magpie-jays",
+    "ar": "طيور القيق",
+    "cs": "Sojky",
+    "de": "Elsternhäher",
+    "es": "Urracas",
+    "fr": "Geais",
+    "he": "עורבנים",
+    "hu": "Szarkaszajkók",
+    "it": "Ghiandaie",
+    "nl": "Ekstergaaien",
+    "pl": "Sójki",
+    "pt-BR": "Gralhas",
+    "sk": "Sojky",
+    "tr": "Alakargalar",
+    "uk": "Сойки"
+  },
+  "collection": "birds",
+  "color": "blue",
+  "seed": "#335674",
+  "tone": "dark",
+  "source": {
+    "text": "John James Audubon and Robert Havell, The Birds of America, 1830",
+    "url": "https://purl.org/nga/collection/artobject/32237",
+    "rights": "https://commons.wikimedia.org/wiki/File:Robert_Havell_after_John_James_Audubon,_Columbia_Jay,_1830,_NGA_32237.jpg"
+  }
+}

@@ -1,0 +1,28 @@
+{
+  "name": {
+    "en": "Cat's Head nebula",
+    "ar": "سديم رأس القطة",
+    "cs": "Mlhovina Kočičí hlava",
+    "de": "Katzenkopfnebel",
+    "es": "Nebulosa Cabeza de Gato",
+    "fr": "Nébuleuse de la Tête de chat",
+    "he": "ערפילית ראש החתול",
+    "hu": "Macskafej-köd",
+    "it": "Nebulosa Testa di Gatto",
+    "nl": "Kattenkopnevel",
+    "pl": "Mgławica Głowa Kota",
+    "pt-BR": "Nebulosa Cabeça de Gato",
+    "sk": "Hmlovina Mačacia hlava",
+    "tr": "Kedi Başı Bulutsusu",
+    "uk": "Туманність Котяча Голова"
+  },
+  "collection": "space",
+  "color": "blue",
+  "seed": "#0280ab",
+  "tone": "dark",
+  "source": {
+    "text": "NASA, ESA, STScI, Cat's Head Nebula (Hubble Space Telescope), 2026",
+    "url": "https://science.nasa.gov/asset/hubble/cats-head-nebula-hubble-wfc3-image/",
+    "rights": "https://www.stsci.edu/copyright"
+  }
+}

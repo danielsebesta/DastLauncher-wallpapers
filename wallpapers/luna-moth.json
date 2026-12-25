@@ -1,0 +1,28 @@
+{
+  "name": {
+    "en": "Luna moth",
+    "ar": "عثة قمرية",
+    "cs": "Martináč měsíčitý",
+    "de": "Mondspinner",
+    "es": "Polilla luna",
+    "fr": "Papillon lune",
+    "he": "עש הירח",
+    "hu": "Holdasszövő",
+    "it": "Falena luna",
+    "nl": "Maanvlinder",
+    "pl": "Ćma księżycowa",
+    "pt-BR": "Mariposa-luna",
+    "sk": "Okáň mesačný",
+    "tr": "Ay güvesi",
+    "uk": "Місячний метелик"
+  },
+  "collection": "butterflies",
+  "color": "green",
+  "seed": "#345f4a",
+  "tone": "dark",
+  "source": {
+    "text": "Pieter Cramer, De uitlandsche kapellen, 1779",
+    "url": "https://archive.org/details/CUbiodiversity1277042-9692/page/n12/mode/1up",
+    "rights": "https://archive.org/details/CUbiodiversity1277042-9692"
+  }
+}

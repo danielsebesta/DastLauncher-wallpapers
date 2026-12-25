@@ -1,0 +1,27 @@
+{
+  "name": {
+    "en": "Dragon",
+    "ar": "تنين",
+    "cs": "Drak",
+    "de": "Drache",
+    "es": "Dragón",
+    "fr": "Dragon",
+    "he": "דרקון",
+    "hu": "Sárkány",
+    "it": "Drago",
+    "nl": "Draak",
+    "pl": "Smok",
+    "pt-BR": "Dragão",
+    "sk": "Drak",
+    "tr": "Ejderha",
+    "uk": "Дракон"
+  },
+  "collection": "star-maps",
+  "color": "green",
+  "seed": "#146144",
+  "tone": "dark",
+  "source": {
+    "text": "Sidney Hall, Urania's Mirror, 1825",
+    "url": "https://commons.wikimedia.org/wiki/File:Sidney_Hall_-_Urania's_Mirror_-_Draco_and_Ursa_Minor_-_Original.tif"
+  }
+}

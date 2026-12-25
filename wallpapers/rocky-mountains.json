@@ -1,0 +1,28 @@
+{
+  "name": {
+    "en": "Rocky Mountains",
+    "ar": "جبال روكي",
+    "cs": "Skalnaté hory",
+    "de": "Rocky Mountains",
+    "es": "Montañas Rocosas",
+    "fr": "Montagnes Rocheuses",
+    "he": "הרי הרוקי",
+    "hu": "Sziklás-hegység",
+    "it": "Montagne Rocciose",
+    "nl": "Rocky Mountains",
+    "pl": "Góry Skaliste",
+    "pt-BR": "Montanhas Rochosas",
+    "sk": "Skalnaté vrchy",
+    "tr": "Rocky Dağları",
+    "uk": "Скелясті гори"
+  },
+  "collection": "earth",
+  "color": "red",
+  "seed": "#130606",
+  "tone": "dark",
+  "source": {
+    "text": "USGS EROS Center, Rocky Mountain Trench (Earth as Art 3, Landsat 5), 2004",
+    "url": "https://eros.usgs.gov/media-gallery/earth-as-art/3/rocky-mountain-trench",
+    "rights": "https://www.usgs.gov/media/images/rocky-mountain-trench"
+  }
+}

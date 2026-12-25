@@ -1,0 +1,27 @@
+{
+  "name": {
+    "en": "Egrets",
+    "ar": "بلشونات بيضاء",
+    "cs": "Volavky",
+    "de": "Silberreiher",
+    "es": "Garcetas",
+    "fr": "Aigrettes",
+    "he": "לבניות",
+    "hu": "Kócsagok",
+    "it": "Garzette",
+    "nl": "Zilverreigers",
+    "pl": "Białe czaple",
+    "pt-BR": "Garças-brancas",
+    "sk": "Volavky",
+    "tr": "Ak balıkçıllar",
+    "uk": "Білі чаплі"
+  },
+  "collection": "koson",
+  "color": "white",
+  "seed": "#434c44",
+  "tone": "dark",
+  "source": {
+    "text": "Ohara Koson, Group of egrets in snow, 1925–1936",
+    "url": "https://www.rijksmuseum.nl/nl/collectie/object/RP-P-1999-550--4ec34b7fef8d0e59791672fbdcd7c738"
+  }
+}

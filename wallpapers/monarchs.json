@@ -1,0 +1,28 @@
+{
+  "name": {
+    "en": "Monarchs",
+    "ar": "فراشات ملكية",
+    "cs": "Monarchové",
+    "de": "Monarchfalter",
+    "es": "Mariposas monarca",
+    "fr": "Monarques",
+    "he": "פרפרי מונרך",
+    "hu": "Királylepkék",
+    "it": "Farfalle monarca",
+    "nl": "Monarchvlinders",
+    "pl": "Motyle monarchy",
+    "pt-BR": "Borboletas-monarca",
+    "sk": "Motýle monarchy",
+    "tr": "Kral kelebekleri",
+    "uk": "Монархи"
+  },
+  "collection": "butterflies",
+  "color": "orange",
+  "seed": "#f7770b",
+  "tone": "dark",
+  "source": {
+    "text": "Jacob Hübner, Sammlung exotischer Schmetterlinge, vol. 1, 1806",
+    "url": "https://archive.org/details/sammlungexotisch11hb/page/n52/mode/1up",
+    "rights": "https://archive.org/details/sammlungexotisch11hb"
+  }
+}

@@ -1,0 +1,27 @@
+{
+  "name": {
+    "en": "Waxwing",
+    "ar": "شمعي الجناح",
+    "cs": "Brkoslav",
+    "de": "Seidenschwanz",
+    "es": "Ampelis",
+    "fr": "Jaseur",
+    "he": "ציצנית",
+    "hu": "Csonttollú",
+    "it": "Beccofrusone",
+    "nl": "Pestvogel",
+    "pl": "Jemiołuszka",
+    "pt-BR": "Picoteiro",
+    "sk": "Chochláč",
+    "tr": "İpekkuyruk",
+    "uk": "Омелюх"
+  },
+  "collection": "koson",
+  "color": "red",
+  "seed": "#d1c09e",
+  "tone": "light",
+  "source": {
+    "text": "Ohara Koson, Japanese waxwing on a maple, 1900–1936",
+    "url": "https://www.rijksmuseum.nl/nl/collectie/object/RP-P-2005-487--e89638c8437e4a8036e8f81e541c7bf0"
+  }
+}

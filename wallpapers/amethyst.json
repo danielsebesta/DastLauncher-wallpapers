@@ -1,0 +1,28 @@
+{
+  "name": {
+    "en": "Amethyst",
+    "ar": "جمشت",
+    "cs": "Ametyst",
+    "de": "Amethyst",
+    "es": "Amatista",
+    "fr": "Améthyste",
+    "he": "אחלמה",
+    "hu": "Ametiszt",
+    "it": "Ametista",
+    "nl": "Amethist",
+    "pl": "Ametyst",
+    "pt-BR": "Ametista",
+    "sk": "Ametyst",
+    "tr": "Ametist",
+    "uk": "Аметист"
+  },
+  "collection": "minerals",
+  "color": "violet",
+  "seed": "#6246b3",
+  "tone": "dark",
+  "source": {
+    "text": "Smithsonian National Museum of Natural History, Amethyst, Guerrero, Mexico, NMNH 120609",
+    "url": "https://n2t.net/ark:/65665/3760272ff-e724-42f4-ab48-4f60f49fceca",
+    "rights": "https://api.si.edu/openaccess/api/v1.0/content/edanmdm:nmnhmineralsciences_1058136?api_key=DEMO_KEY"
+  }
+}

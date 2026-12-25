@@ -1,0 +1,27 @@
+{
+  "name": {
+    "en": "Dumbo octopus",
+    "ar": "أخطبوط دامبو",
+    "cs": "Chobotnice Dumbo",
+    "de": "Dumbo-Oktopus",
+    "es": "Pulpo dumbo",
+    "fr": "Pieuvre dumbo",
+    "he": "תמנון דמבו",
+    "hu": "Dumbo polip",
+    "it": "Polpo dumbo",
+    "nl": "Dumbo-octopus",
+    "pl": "Ośmiornica Dumbo",
+    "pt-BR": "Polvo-dumbo",
+    "sk": "Chobotnica Dumbo",
+    "tr": "Dumbo ahtapotu",
+    "uk": "Восьминіг Дамбо"
+  },
+  "collection": "ocean",
+  "color": "violet",
+  "seed": "#97a9e7",
+  "tone": "dark",
+  "source": {
+    "text": "NOAA Okeanos Explorer, Dumbo octopus, Gulf of Mexico, 2014",
+    "url": "https://commons.wikimedia.org/wiki/File:Dumbo-hires.jpg"
+  }
+}

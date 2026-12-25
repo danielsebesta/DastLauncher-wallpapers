@@ -1,0 +1,27 @@
+{
+  "name": {
+    "en": "Jellyfish and fish",
+    "ar": "قنديل بحر وسمكة",
+    "cs": "Medúza a ryba",
+    "de": "Qualle und Fisch",
+    "es": "Medusa y pez",
+    "fr": "Méduse et poisson",
+    "he": "מדוזה ודג",
+    "hu": "Medúza és hal",
+    "it": "Medusa e pesce",
+    "nl": "Kwal en vis",
+    "pl": "Meduza i ryba",
+    "pt-BR": "Água-viva e peixe",
+    "sk": "Medúza a ryba",
+    "tr": "Denizanası ve balık",
+    "uk": "Медуза і риба"
+  },
+  "collection": "ocean",
+  "color": "blue",
+  "seed": "#1755a7",
+  "tone": "dark",
+  "source": {
+    "text": "Greg McFall / NOAA, Jelly and Fish Swim Together, Pearl and Hermes Atoll, 2011",
+    "url": "https://commons.wikimedia.org/wiki/File:PMNM_Jelly_And_Fish_Swim_Together_(49743667252).jpg"
+  }
+}

@@ -1,0 +1,28 @@
+{
+  "name": {
+    "en": "Passionflower",
+    "ar": "زهرة الآلام",
+    "cs": "Mučenka",
+    "de": "Passionsblume",
+    "es": "Pasionaria",
+    "fr": "Passiflore",
+    "he": "שעונית",
+    "hu": "Golgotavirág",
+    "it": "Passiflora",
+    "nl": "Passiebloem",
+    "pl": "Męczennica",
+    "pt-BR": "Flor-de-maracujá",
+    "sk": "Mučenka",
+    "tr": "Çarkıfelek",
+    "uk": "Пасифлора"
+  },
+  "collection": "birds",
+  "color": "violet",
+  "seed": "#3a2181",
+  "tone": "dark",
+  "source": {
+    "text": "John Gould and Henry Constantine Richter, A Monograph of the Trochilidae, 1849–1861",
+    "url": "https://purl.org/nga/collection/artobject/53577",
+    "rights": "https://commons.wikimedia.org/wiki/File:John_Gould_and_H.C._Richter,_Spathura_underwoodi_(White-footed_Racket-Tail),_NGA_53577.jpg"
+  }
+}

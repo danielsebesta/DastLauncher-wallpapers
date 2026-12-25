@@ -1,0 +1,27 @@
+{
+  "name": {
+    "en": "Compass rose",
+    "ar": "وردة الرياح",
+    "cs": "Větrná růžice",
+    "de": "Windrose",
+    "es": "Rosa de los vientos",
+    "fr": "Rose des vents",
+    "he": "שושנת הרוחות",
+    "hu": "Szélrózsa",
+    "it": "Rosa dei venti",
+    "nl": "Windroos",
+    "pl": "Róża wiatrów",
+    "pt-BR": "Rosa dos ventos",
+    "sk": "Veterná ružica",
+    "tr": "Rüzgâr gülü",
+    "uk": "Роза вітрів"
+  },
+  "collection": "snowflakes",
+  "color": "red",
+  "seed": "#bf5633",
+  "tone": "dark",
+  "source": {
+    "text": "Wilson A. Bentley, Photomicrograph of Stellar Snowflake No. 134, c. 1890",
+    "url": "https://www.si.edu/object/wilson-bentley-photomicrograph-stellar-snowflake-no-134:siris_arc_403524"
+  }
+}

@@ -1,0 +1,27 @@
+{
+  "name": {
+    "en": "Seashells",
+    "ar": "أصداف بحرية",
+    "cs": "Mušle",
+    "de": "Muscheln",
+    "es": "Conchas",
+    "fr": "Coquillages",
+    "he": "צדפים",
+    "hu": "Kagylók",
+    "it": "Conchiglie",
+    "nl": "Schelpen",
+    "pl": "Muszle",
+    "pt-BR": "Conchas",
+    "sk": "Mušle",
+    "tr": "Deniz kabukları",
+    "uk": "Мушлі"
+  },
+  "collection": "still-life",
+  "color": "orange",
+  "seed": "#ccb274",
+  "tone": "dark",
+  "source": {
+    "text": "Adriaen Coorte, Shells on a Stone Plinth, 1698",
+    "url": "https://www.rijksmuseum.nl/en/collection/SK-C-1761"
+  }
+}
