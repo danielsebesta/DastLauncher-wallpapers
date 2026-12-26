@@ -27,6 +27,7 @@ export const COLLECTIONS = [
   'snowflakes',
   'star-maps',
   'patterns',
+  'cartography',
 ] as const;
 
 export type Collection = (typeof COLLECTIONS)[number];

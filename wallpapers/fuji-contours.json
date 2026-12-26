@@ -1,0 +1,28 @@
+{
+  "name": {
+    "en": "Fuji contours",
+    "ar": "خطوط ارتفاعات فوجي",
+    "cs": "Vrstevnice Fudži",
+    "de": "Fuji-Höhenlinien",
+    "es": "Curvas de nivel del Fuji",
+    "fr": "Courbes de niveau du Fuji",
+    "he": "קווי גובה של הר פוג'י",
+    "hu": "A Fuji szintvonalai",
+    "it": "Curve di livello del Fuji",
+    "nl": "Hoogtelijnen van de Fuji",
+    "pl": "Poziomice Fudżi",
+    "pt-BR": "Curvas de nível do Fuji",
+    "sk": "Vrstevnice Fudži",
+    "tr": "Fuji yükselti eğrileri",
+    "uk": "Горизонталі Фудзі"
+  },
+  "collection": "cartography",
+  "color": "orange",
+  "seed": "#412721",
+  "tone": "dark",
+  "source": {
+    "text": "NOAA ETOPO 2022 (CC0) + Natural Earth 10m (public domain), Fuji contours",
+    "url": "https://www.ncei.noaa.gov/products/etopo-global-relief-model",
+    "rights": "https://doi.org/10.25921/fd45-gt74"
+  }
+}

@@ -1,0 +1,27 @@
+{
+  "name": {
+    "en": "Šumava contours",
+    "ar": "خطوط ارتفاعات شومافا",
+    "cs": "Vrstevnice Šumavy",
+    "de": "Böhmerwald-Höhenlinien",
+    "es": "Curvas de nivel de Šumava",
+    "fr": "Courbes de niveau de la Šumava",
+    "he": "קווי גובה של שומאבה",
+    "hu": "A Šumava szintvonalai",
+    "it": "Curve di livello della Šumava",
+    "nl": "Hoogtelijnen van de Šumava",
+    "pl": "Poziomice Szumawy",
+    "pt-BR": "Curvas de nível de Šumava",
+    "sk": "Vrstevnice Šumavy",
+    "tr": "Šumava yükselti eğrileri",
+    "uk": "Горизонталі Шумави"
+  },
+  "collection": "cartography",
+  "color": "green",
+  "seed": "#38493a",
+  "tone": "dark",
+  "source": {
+    "text": "NASA/USGS SRTMGL1 30 m via ESA (public domain) + Natural Earth 10m, Šumava contours",
+    "url": "https://www.usgs.gov/centers/eros/science/usgs-eros-archive-digital-elevation-shuttle-radar-topography-mission-srtm-1"
+  }
+}

@@ -1,0 +1,28 @@
+{
+  "name": {
+    "en": "Kilimanjaro contours",
+    "ar": "خطوط ارتفاعات كليمنجارو",
+    "cs": "Vrstevnice Kilimanjara",
+    "de": "Kilimandscharo-Höhenlinien",
+    "es": "Curvas de nivel del Kilimanjaro",
+    "fr": "Courbes de niveau du Kilimandjaro",
+    "he": "קווי גובה של קילימנג'רו",
+    "hu": "A Kilimandzsáró szintvonalai",
+    "it": "Curve di livello del Kilimanjaro",
+    "nl": "Hoogtelijnen van de Kilimanjaro",
+    "pl": "Poziomice Kilimanjaro",
+    "pt-BR": "Curvas de nível do Kilimanjaro",
+    "sk": "Vrstevnice Kilimandžára",
+    "tr": "Kilimanjaro yükselti eğrileri",
+    "uk": "Горизонталі Кіліманджаро"
+  },
+  "collection": "cartography",
+  "color": "yellow",
+  "seed": "#5e583a",
+  "tone": "dark",
+  "source": {
+    "text": "NOAA ETOPO 2022 (CC0) + Natural Earth 10m (public domain), Kilimanjaro contours",
+    "url": "https://www.ncei.noaa.gov/products/etopo-global-relief-model",
+    "rights": "https://doi.org/10.25921/fd45-gt74"
+  }
+}

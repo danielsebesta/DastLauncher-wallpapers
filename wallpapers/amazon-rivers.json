@@ -1,0 +1,28 @@
+{
+  "name": {
+    "en": "Amazon river network",
+    "ar": "شبكة أنهار الأمازون",
+    "cs": "Říční síť Amazonky",
+    "de": "Amazonas-Flussnetz",
+    "es": "Red fluvial del Amazonas",
+    "fr": "Réseau fluvial de l’Amazone",
+    "he": "רשת נהרות האמזונס",
+    "hu": "Az Amazonas folyóhálózata",
+    "it": "Rete fluviale dell’Amazzonia",
+    "nl": "Riviernetwerk van de Amazone",
+    "pl": "Sieć rzeczna Amazonki",
+    "pt-BR": "Rede fluvial do Amazonas",
+    "sk": "Riečna sieť Amazonky",
+    "tr": "Amazon nehir ağı",
+    "uk": "Річкова мережа Амазонки"
+  },
+  "collection": "cartography",
+  "color": "green",
+  "seed": "#2f4d41",
+  "tone": "dark",
+  "source": {
+    "text": "Natural Earth 10m (public domain) + NOAA ETOPO 2022 (CC0), Amazon river network",
+    "url": "https://www.naturalearthdata.com/downloads/10m-physical-vectors/10m-rivers-lake-centerlines/",
+    "rights": "https://www.naturalearthdata.com/about/terms-of-use/"
+  }
+}

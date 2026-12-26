@@ -41,6 +41,7 @@
   "collection.snowflakes": "Hópelyhek",
   "collection.star-maps": "Éjszakai égbolt",
   "collection.patterns": "Minták",
+  "collection.cartography": "Kartográfia",
   "count": {
     "one": "{n} háttérkép",
     "other": "{n} háttérkép"

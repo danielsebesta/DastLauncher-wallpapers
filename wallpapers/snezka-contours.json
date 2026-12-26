@@ -1,0 +1,27 @@
+{
+  "name": {
+    "en": "Sněžka contours",
+    "ar": "خطوط ارتفاعات سنيجكا",
+    "cs": "Vrstevnice Sněžky",
+    "de": "Sněžka-Höhenlinien",
+    "es": "Curvas de nivel de Sněžka",
+    "fr": "Courbes de niveau de la Sněžka",
+    "he": "קווי גובה של סנייז'קה",
+    "hu": "A Sněžka szintvonalai",
+    "it": "Curve di livello della Sněžka",
+    "nl": "Hoogtelijnen van de Sněžka",
+    "pl": "Poziomice Śnieżki",
+    "pt-BR": "Curvas de nível de Sněžka",
+    "sk": "Vrstevnice Snežky",
+    "tr": "Sněžka yükselti eğrileri",
+    "uk": "Горизонталі Снєжки"
+  },
+  "collection": "cartography",
+  "color": "green",
+  "seed": "#253221",
+  "tone": "dark",
+  "source": {
+    "text": "NASA/USGS SRTMGL1 30 m via ESA (public domain) + Natural Earth 10m, Sněžka contours",
+    "url": "https://www.usgs.gov/centers/eros/science/usgs-eros-archive-digital-elevation-shuttle-radar-topography-mission-srtm-1"
+  }
+}
