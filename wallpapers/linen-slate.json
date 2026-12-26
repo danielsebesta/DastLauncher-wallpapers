@@ -1,0 +1,27 @@
+{
+  "name": {
+    "en": "Slate Linen",
+    "ar": "كتان أردواز",
+    "cs": "Břidlicové plátno",
+    "de": "Schiefer-Leinen",
+    "es": "Lino pizarra",
+    "fr": "Lin ardoise",
+    "he": "פשתן צפחה",
+    "hu": "Pala vászon",
+    "it": "Lino ardesia",
+    "nl": "Leien linnen",
+    "pl": "Łupkowe płótno",
+    "pt-BR": "Linho ardósia",
+    "sk": "Bridlicové plátno",
+    "tr": "Arduvaz keten",
+    "uk": "Сланцеве полотно"
+  },
+  "collection": "patterns",
+  "color": "blue",
+  "seed": "#22313f",
+  "tone": "dark",
+  "source": {
+    "text": "Poly Haven, Rough Linen",
+    "url": "https://polyhaven.com/a/rough_linen"
+  }
+}

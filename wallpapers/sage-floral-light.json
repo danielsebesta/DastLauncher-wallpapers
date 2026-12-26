@@ -1,0 +1,27 @@
+{
+  "name": {
+    "en": "Sage Floral",
+    "ar": "زهرة مريمية",
+    "cs": "Šalvějový květ",
+    "de": "Salbei-Blume",
+    "es": "Flor de salvia",
+    "fr": "Fleur de sauge",
+    "he": "פרח מרווה",
+    "hu": "Zsályavirág",
+    "it": "Fiore di salvia",
+    "nl": "Saliebloem",
+    "pl": "Kwiat szałwii",
+    "pt-BR": "Flor de sálvia",
+    "sk": "Šalviový kvet",
+    "tr": "Adaçayı çiçeği",
+    "uk": "Шавлієва квітка"
+  },
+  "collection": "patterns",
+  "color": "green",
+  "seed": "#9ba187",
+  "tone": "light",
+  "source": {
+    "text": "Art Institute of Chicago, Panel (Dress Fabric), 1775/1800",
+    "url": "https://www.artic.edu/artworks/1978"
+  }
+}

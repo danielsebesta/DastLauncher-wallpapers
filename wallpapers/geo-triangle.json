@@ -1,0 +1,27 @@
+{
+  "name": {
+    "en": "Bronze Triangle Lattice",
+    "ar": "شابورة مثلثات برونزية",
+    "cs": "Bronzová trojúhelníková mřížka",
+    "de": "Bronze-Dreiecksgitter",
+    "es": "Rejilla de triángulos de bronce",
+    "fr": "Trellis de triangles bronze",
+    "he": "סורג משולשים מברונזה",
+    "hu": "Bronz háromszögrács",
+    "it": "Graticcio di triangoli di bronzo",
+    "nl": "Bronzen driehoeksrooster",
+    "pl": "Brązowa krata trójkątów",
+    "pt-BR": "Treliça de triângulos de bronze",
+    "sk": "Bronzová trojuholníková mriežka",
+    "tr": "Bronz üçgen kafesi",
+    "uk": "Бронзова трикутна решітка"
+  },
+  "collection": "patterns",
+  "color": "blue",
+  "seed": "#111a24",
+  "tone": "dark",
+  "source": {
+    "text": "Openclipart, Seamless Geometric Monochrome Pattern 11",
+    "url": "https://openclipart.org/detail/260047/seamless-geometric-monochrome-pattern-11"
+  }
+}

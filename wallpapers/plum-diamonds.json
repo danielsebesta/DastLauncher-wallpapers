@@ -1,0 +1,27 @@
+{
+  "name": {
+    "en": "Plum Diamond Lattice",
+    "ar": "شابورة معينات بلون البرقوق",
+    "cs": "Švestková diamantová mřížka",
+    "de": "Pflaumen-Rautengitter",
+    "es": "Rejilla de rombos ciruela",
+    "fr": "Trellis de losanges prune",
+    "he": "סורג יהלומים בצבע שזיף",
+    "hu": "Szilva rombuszrács",
+    "it": "Graticcio di diamanti color prugna",
+    "nl": "Pruimen-ruitrooster",
+    "pl": "Śliwkowa krata rombów",
+    "pt-BR": "Treliça de losangos ameixa",
+    "sk": "Slivková diamantová mriežka",
+    "tr": "Erik rengi elmas kafesi",
+    "uk": "Сливова ромбічна решітка"
+  },
+  "collection": "patterns",
+  "color": "violet",
+  "seed": "#4f3c4e",
+  "tone": "dark",
+  "source": {
+    "text": "Openclipart, Seamless Geometric Monochrome Pattern 5",
+    "url": "https://openclipart.org/detail/260041/seamless-geometric-monochrome-pattern-5"
+  }
+}

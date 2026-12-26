@@ -1,0 +1,27 @@
+{
+  "name": {
+    "en": "Crimson Floral Panel",
+    "ar": "لوحة زهور قرمزية",
+    "cs": "Karmínový květinový panel",
+    "de": "Karmesinrotes Blumenpanel",
+    "es": "Panel floral carmesí",
+    "fr": "Panneau floral cramoisi",
+    "he": "פאנל פרחים ארגמן",
+    "hu": "Bíbor virágpanel",
+    "it": "Pannello floreale cremisi",
+    "nl": "Karmijnrood bloemenpaneel",
+    "pl": "Karmazynowy panel kwiatowy",
+    "pt-BR": "Painel floral carmim",
+    "sk": "Karmínový kvetinový panel",
+    "tr": "Kırmızı çiçek paneli",
+    "uk": "Карміновий квітковий панель"
+  },
+  "collection": "patterns",
+  "color": "red",
+  "seed": "#391714",
+  "tone": "dark",
+  "source": {
+    "text": "Art Institute of Chicago, Panel, 1750/75",
+    "url": "https://www.artic.edu/artworks/1979"
+  }
+}

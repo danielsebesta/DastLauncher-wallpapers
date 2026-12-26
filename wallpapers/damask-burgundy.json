@@ -1,0 +1,27 @@
+{
+  "name": {
+    "en": "Burgundy Damask",
+    "ar": "دامسك عنابي",
+    "cs": "Burgundský damašek",
+    "de": "Burgunderroter Damast",
+    "es": "Damasco burdeos",
+    "fr": "Damask bourgogne",
+    "he": "דמשק בורדו",
+    "hu": "Bordói damaszt",
+    "it": "Damascato borgogna",
+    "nl": "Bourgondische damast",
+    "pl": "Bordowy damast",
+    "pt-BR": "Damasco borgonha",
+    "sk": "Burgundská damaška",
+    "tr": "Bordo damask",
+    "uk": "Бургундський дамаск"
+  },
+  "collection": "patterns",
+  "color": "red",
+  "seed": "#2a1011",
+  "tone": "dark",
+  "source": {
+    "text": "Art Institute of Chicago, Panel, 16th century",
+    "url": "https://www.artic.edu/artworks/1895"
+  }
+}

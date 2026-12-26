@@ -1,0 +1,27 @@
+{
+  "name": {
+    "en": "Bronze Petal Lattice",
+    "ar": "شابورة بتلات برونزية",
+    "cs": "Bronzová květinová mřížka",
+    "de": "Bronze-Blütengitter",
+    "es": "Rejilla de pétalos de bronce",
+    "fr": "Trellis de pétales bronze",
+    "he": "סורג עלי כותרת מברונזה",
+    "hu": "Bronz szirmrács",
+    "it": "Graticcio di petali di bronzo",
+    "nl": "Bronzen bloembladrooster",
+    "pl": "Brązowa krata płatków",
+    "pt-BR": "Treliça de pétalas de bronze",
+    "sk": "Bronzová kvetinová mriežka",
+    "tr": "Bronz yaprak kafesi",
+    "uk": "Бронзова решітка пелюсток"
+  },
+  "collection": "patterns",
+  "color": "blue",
+  "seed": "#0e1d28",
+  "tone": "dark",
+  "source": {
+    "text": "Openclipart, Seamless Abstract Pattern 2",
+    "url": "https://openclipart.org/detail/249170/seamless-abstract-pattern-2"
+  }
+}

@@ -1,0 +1,27 @@
+{
+  "name": {
+    "en": "Sage Circle Lattice",
+    "ar": "شابورة دوائر مريمية",
+    "cs": "Šalvějová kruhová mřížka",
+    "de": "Salbei-Kreisgitter",
+    "es": "Rejilla de círculos de salvia",
+    "fr": "Trellis de cercles de sauge",
+    "he": "סורג מעגלים במרווה",
+    "hu": "Zsálya körrács",
+    "it": "Graticcio di cerchi di salvia",
+    "nl": "Salie-cirkelrooster",
+    "pl": "Szałwiowa krata kół",
+    "pt-BR": "Treliça de círculos de sálvia",
+    "sk": "Šalviová kruhová mriežka",
+    "tr": "Adaçayı daire kafesi",
+    "uk": "Шавлієва кругла решітка"
+  },
+  "collection": "patterns",
+  "color": "green",
+  "seed": "#384e43",
+  "tone": "dark",
+  "source": {
+    "text": "Openclipart, Seamless Abstract Geometric Frame Pattern 6",
+    "url": "https://openclipart.org/detail/258833/seamless-abstract-geometric-frame-pattern-6"
+  }
+}

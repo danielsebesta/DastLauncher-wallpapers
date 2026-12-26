@@ -1,0 +1,27 @@
+{
+  "name": {
+    "en": "Steel Grid",
+    "ar": "شابورة فولاذية",
+    "cs": "Ocelová mřížka",
+    "de": "Stahlgitter",
+    "es": "Rejilla de acero",
+    "fr": "Grille en acier",
+    "he": "סורג פלדה",
+    "hu": "Acélrács",
+    "it": "Griglia in acciaio",
+    "nl": "Stalen rooster",
+    "pl": "Stalowa krata",
+    "pt-BR": "Grade de aço",
+    "sk": "Oceľová mriežka",
+    "tr": "Çelik ızgara",
+    "uk": "Сталева решітка"
+  },
+  "collection": "patterns",
+  "color": "blue",
+  "seed": "#364358",
+  "tone": "dark",
+  "source": {
+    "text": "Openclipart, Seamless Geometric Monochrome Pattern 7",
+    "url": "https://openclipart.org/detail/260043/seamless-geometric-monochrome-pattern-7"
+  }
+}

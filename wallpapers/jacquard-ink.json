@@ -1,0 +1,27 @@
+{
+  "name": {
+    "en": "Ink Jacquard",
+    "ar": "جاكار حبري",
+    "cs": "Inkoustě žakár",
+    "de": "Tinten-Jacquard",
+    "es": "Jacquard tinta",
+    "fr": "Jacquard encre",
+    "he": "ז׳קארד דיו",
+    "hu": "Tinta jacquard",
+    "it": "Jacquard inchiostro",
+    "nl": "Inktjacquard",
+    "pl": "Atramentowy żakard",
+    "pt-BR": "Jacquard tinta",
+    "sk": "Inkoustový žakár",
+    "tr": "Mürekkep jakar",
+    "uk": "Чорнильний жакард"
+  },
+  "collection": "patterns",
+  "color": "blue",
+  "seed": "#32353a",
+  "tone": "dark",
+  "source": {
+    "text": "Poly Haven, Floral Jacquard",
+    "url": "https://polyhaven.com/a/floral_jacquard"
+  }
+}
