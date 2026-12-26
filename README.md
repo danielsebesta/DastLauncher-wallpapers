@@ -1,14 +1,14 @@
-# DastLauncher Wallpapers
+# DastLauncher
 
-The official wallpapers for [DastLauncher](https://github.com/danielsebesta/DastLauncher), a list-first Android launcher, in a static gallery.
+The website and official wallpaper gallery for [DastLauncher](https://github.com/danielsebesta/DastLauncher), a list-first Android launcher.
 
-**[Open the gallery](https://dast.ovh/DastLauncher-wallpapers/)**
+**[Open the launcher](https://dastlauncher.sebesta.dev/)** · **[Open the gallery](https://dastlauncher.sebesta.dev/wallpapers/)**
 
 ![Sixteen wallpapers with flowers and plants on dark backgrounds](docs/wallpapers.webp)
 
 ## Use a wallpaper
 
-1. Open the gallery on your phone, choose a picture and tap **Download**.
+1. Open [the gallery](https://dastlauncher.sebesta.dev/wallpapers/) on your phone, choose a picture and tap **Download**.
 2. Touch and hold an empty spot on the DastLauncher home screen and choose **Wallpaper**.
 3. Pick the picture in the app that opens.
 
@@ -25,10 +25,19 @@ npm run dev
 
 | Command | What it does |
 |---|---|
-| `npm run dev` | Starts the site and reloads it as you edit |
+| `npm run dev` | Starts the site at `http://localhost:4321/` and reloads it as you edit |
 | `npm test` | Checks the wallpapers and translations, checks the types, builds the site and checks the result |
 | `npm run build` | Builds the site into `dist/` |
 | `npm run preview` | Serves the built site |
+
+| Address | Content |
+|---|---|
+| `/` | Launcher language choice |
+| `/<locale>/` | Localized launcher landing page |
+| `/wallpapers/` | Gallery language choice |
+| `/wallpapers/<locale>/` | Localized wallpaper gallery |
+| `/wallpapers/<locale>/<slug>/` | Wallpaper detail |
+| `/wallpapers/download/<file>.webp` | Byte-identical wallpaper download |
 
 ## Add a wallpaper
 
@@ -65,9 +74,9 @@ Names in other languages go into the same JSON file. A language without a name s
 
 ## Publishing
 
-Every push to `main` runs [the Pages workflow](.github/workflows/pages.yml): it tests the site, builds it and publishes it to GitHub Pages. Pull requests are only tested.
+Every push to `main` runs [the Pages workflow](.github/workflows/pages.yml): it tests the site, builds it and publishes it to GitHub Pages at `https://dastlauncher.sebesta.dev/`. Pull requests are only tested. The custom domain is stored in `public/CNAME`.
 
-A new copy of the repository needs one setting: **Settings > Pages > Source: GitHub Actions**. If its address differs, change it in `astro.config.mjs` and `scripts/lib/site.mjs`, and the link to the repository in `src/lib/links.ts`.
+A new copy of the repository needs **Settings > Pages > Source: GitHub Actions** and the custom domain setting. If its address differs, change it in `astro.config.mjs`, `scripts/lib/site.mjs` and `public/CNAME`, and the link to the repository in `src/lib/links.ts`.
 
 ## Languages
 

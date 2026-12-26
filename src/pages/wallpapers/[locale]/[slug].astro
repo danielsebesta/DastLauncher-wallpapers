@@ -1,16 +1,16 @@
 ---
 import { getImage } from 'astro:assets';
-import DownloadButton from '../../components/DownloadButton.astro';
-import HowTo from '../../components/HowTo.astro';
-import Icon from '../../components/Icon.astro';
-import Preview from '../../components/Preview.astro';
-import Switch from '../../components/Switch.astro';
-import Page from '../../layouts/Page.astro';
-import { pageLink } from '../../lib/links';
-import { localePaths, type Locale } from '../../lib/locale';
-import { stringsFor } from '../../lib/strings';
-import { nameIn, variantsOf, wallpapers, type Wallpaper } from '../../lib/wallpapers';
-import chooseVariant from '../../scripts/variant.js?raw';
+import DownloadButton from '../../../components/DownloadButton.astro';
+import HowTo from '../../../components/HowTo.astro';
+import Icon from '../../../components/Icon.astro';
+import Preview from '../../../components/Preview.astro';
+import Switch from '../../../components/Switch.astro';
+import Page from '../../../layouts/Page.astro';
+import { pageLink } from '../../../lib/links';
+import { localePaths, type Locale } from '../../../lib/locale';
+import { stringsFor } from '../../../lib/strings';
+import { nameIn, variantsOf, wallpapers, type Wallpaper } from '../../../lib/wallpapers';
+import chooseVariant from '../../../scripts/variant.js?raw';
 
 export const getStaticPaths = () =>
   localePaths().flatMap(({ params, props }) =>
@@ -60,7 +60,7 @@ const shared = await getImage({
   >
     <Icon name="back" />
   </a>
-  <main>
+  <main id="top">
     <h1>{name}</h1>
     <Preview locale={locale} strings={strings} wallpaper={wallpaper} />
     <div class="actions">

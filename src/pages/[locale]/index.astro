@@ -1,11 +1,11 @@
 ---
-import CollectionLinks from '../../components/CollectionLinks.astro';
-import ColorFilter from '../../components/ColorFilter.astro';
-import WallpaperGrid from '../../components/WallpaperGrid.astro';
+import { Image } from 'astro:assets';
 import Page from '../../layouts/Page.astro';
-import { COLLECTIONS } from '../../lib/collections';
-import { COLORS } from '../../lib/colors';
-import { file } from '../../lib/links';
+import homeImage from '../../assets/launcher/home-portrait.png';
+import listImage from '../../assets/launcher/home-list.png';
+import searchImage from '../../assets/launcher/search.png';
+import galleryImage from '../../../docs/wallpapers.webp';
+import { LAUNCHER, file, pageLink } from '../../lib/links';
 import { localePaths, type Locale } from '../../lib/locale';
 import { stringsFor } from '../../lib/strings';
 import { wallpapers } from '../../lib/wallpapers';
@@ -18,73 +18,487 @@ interface Props {
 
 const { locale } = Astro.props;
 const strings = stringsFor(locale);
-const title = strings.text('site.title');
-const collections = COLLECTIONS.map((id) => ({
-  id,
-  members: wallpapers.filter((wallpaper) => wallpaper.collection === id),
-})).filter(({ members }) => members.length > 0);
-const hidden = COLORS.flatMap((color) => {
-  const filtered = `main:has(#color-${color}:checked)`;
-  const empty = collections.filter(({ members }) => members.every((wallpaper) => wallpaper.color !== color));
-  return [
-    `${filtered} .grid li:not([data-color=${color}])`,
-    ...empty.map(({ id }) => `${filtered} [data-collection=${id}]`),
-  ];
-});
+const title = strings.text('launcher.title');
 ---
 
 <Page
   locale={locale}
   strings={strings}
   title={title}
-  description={strings.text('site.description')}
-  image={{ src: file('og/gallery.jpg'), alt: title }}
+  description={strings.text('launcher.description')}
+  image={{ src: file('og/launcher.jpg'), alt: strings.text('launcher.homeAlt') }}
+  section="launcher"
 >
-  <style is:inline slot="head" set:html={`${hidden}{display:none}`}></style>
-  <Fragment slot="bar">
-    <img src={file('icon.svg')} alt="DastLauncher" width="32" height="32" />
-    <h1>{strings.text('gallery.heading')}</h1>
-  </Fragment>
-  <main>
-    {
-      wallpapers.length > 0 ? (
-        <>
-          <ColorFilter strings={strings} wallpapers={wallpapers} />
-          <CollectionLinks strings={strings} collections={collections.map(({ id }) => id)} />
-          {collections.map(({ id, members }, index) => (
-            <section aria-labelledby={id} data-collection={id}>
-              <h2 id={id}>{strings.text(`collection.${id}`)}</h2>
-              <WallpaperGrid locale={locale} wallpapers={members} isFirst={index === 0} />
-            </section>
-          ))}
-        </>
-      ) : (
-        <p>{strings.count(0)}</p>
-      )
-    }
+  <a
+    slot="bar"
+    class="brand state"
+    href={pageLink(locale, '', 'launcher')}
+    aria-label="DastLauncher"
+  >
+    <img src={file('icon.svg')} alt="" width="32" height="32" />
+    <span>DastLauncher</span>
+  </a>
+  <main id="top">
+    <section class="hero" data-enter aria-labelledby="hero-title">
+      <div class="wrap hero-grid">
+        <div class="hero-copy">
+          <h1 id="hero-title">{strings.text('launcher.heading')}</h1>
+          <p class="lead">{strings.text('launcher.intro')}</p>
+          <p class="fact">{strings.text('launcher.fact')}</p>
+          <div class="actions">
+            <a class="button primary" href={LAUNCHER}>{strings.text('launcher.primary')}</a>
+            <a class="button secondary" href={pageLink(locale)}>{strings.text('launcher.secondary')}</a>
+          </div>
+        </div>
+        <div class="hero-media">
+          <Image
+            src={homeImage}
+            alt={strings.text('launcher.homeAlt')}
+            widths={[240, 360, 540]}
+            sizes="(min-width: 800px) 320px, calc(100vw - 48px)"
+            format="webp"
+            loading="eager"
+          />
+        </div>
+      </div>
+    </section>
+
+    <section id="features" class="features" aria-labelledby="features-title">
+      <div class="wrap">
+        <h2 id="features-title">{strings.text('launcher.featuresTitle')}</h2>
+        <div class="feature-row">
+          <p class="lead">{strings.text('launcher.featuresBody')}</p>
+          <div class="screen-frame">
+            <Image
+              src={listImage}
+              alt={strings.text('launcher.listAlt')}
+              widths={[240, 360, 540]}
+              sizes="(min-width: 800px) 320px, calc(100vw - 48px)"
+              format="webp"
+              loading="lazy"
+            />
+          </div>
+        </div>
+        <div class="feature-row">
+          <div>
+            <h3>{strings.text('launcher.searchTitle')}</h3>
+            <p class="lead">{strings.text('launcher.searchBody')}</p>
+          </div>
+          <div class="screen-frame">
+            <Image
+              src={searchImage}
+              alt={strings.text('launcher.searchAlt')}
+              widths={[240, 360, 540]}
+              sizes="(min-width: 800px) 320px, calc(100vw - 48px)"
+              format="webp"
+              loading="lazy"
+            />
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="privacy" class="privacy" aria-labelledby="privacy-title">
+      <div class="wrap">
+        <h2 id="privacy-title">{strings.text('launcher.privacyTitle')}</h2>
+        <div class="privacy-grid">
+          <p class="zero">0</p>
+          <div>
+            <p class="privacy-label">{strings.text('launcher.privacyLabel')}</p>
+            <p class="lead">{strings.text('launcher.privacyBody')}</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="install" class="install" aria-labelledby="install-title">
+      <div class="wrap">
+        <h2 id="install-title">{strings.text('launcher.installTitle')}</h2>
+        <div class="install-grid">
+          <img class="install-icon" src={file('icon.svg')} alt="" width="96" height="96" />
+          <div class="install-copy">
+            <p class="lead">{strings.text('launcher.installBody')}</p>
+            <pre dir="ltr"><code>{strings.text('launcher.installCommand')}</code></pre>
+            <a class="button primary" href={`${LAUNCHER}#install`}>
+              {strings.text('launcher.installAction')}
+            </a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="wallpapers" class="wallpapers" aria-labelledby="wallpapers-title">
+      <div class="wrap">
+        <div class="gallery-head">
+          <div>
+            <h2 id="wallpapers-title">{strings.text('launcher.wallpapersTitle')}</h2>
+            <p class="lead">{strings.text('launcher.wallpapersBody')}</p>
+            <p class="fact">{strings.count(wallpapers.length)} · CC0 · 1440 × 3200</p>
+          </div>
+          <a class="button secondary" href={pageLink(locale)}>{strings.text('launcher.secondary')}</a>
+        </div>
+        <a
+          class="gallery-frame state"
+          href={pageLink(locale)}
+          aria-label={strings.text('launcher.secondary')}
+        >
+          <Image
+            src={galleryImage}
+            alt={strings.text('launcher.wallpapersAlt')}
+            widths={[480, 960, 1580]}
+            sizes="(min-width: 1248px) 1200px, calc(100vw - 48px)"
+            format="webp"
+            loading="lazy"
+          />
+        </a>
+      </div>
+    </section>
   </main>
 </Page>
 
 <style>
-  h1 {
-    font: var(--title-large);
+  .brand {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    min-block-size: var(--target);
+    padding-inline: 8px;
+    border-radius: 16px;
+    color: var(--md-on-surface);
+    font: var(--title-medium);
+    text-decoration: none;
   }
 
-  main {
-    max-inline-size: calc(var(--page, 1200px) + 2 * var(--margin));
+  .brand img {
+    border-radius: 8px;
+  }
+
+  section {
+    padding-block: 64px;
+  }
+
+  .wrap {
+    max-inline-size: calc(1200px + 2 * var(--margin));
     margin-inline: auto;
     padding-inline: var(--margin);
   }
 
-  h2 {
-    margin-block: 20px 12px;
-    scroll-margin-block-start: 68px;
-    font: var(--title-medium);
+  h1,
+  h2,
+  h3 {
+    text-wrap: balance;
   }
 
-  @media (min-width: 600px) {
-    h2 {
-      scroll-margin-block-start: 16px;
+  h1 {
+    max-inline-size: 12ch;
+    font: var(--display-hero);
+    letter-spacing: -0.035em;
+  }
+
+  h2 {
+    font: var(--display-section);
+    letter-spacing: -0.025em;
+  }
+
+  h3 {
+    margin-block-end: 12px;
+    font: var(--headline-large);
+  }
+
+  .lead {
+    max-inline-size: 38rem;
+    font: var(--body-landing);
+  }
+
+  .fact {
+    color: var(--md-on-surface-variant);
+    font: var(--label-large);
+  }
+
+  .hero {
+    display: grid;
+    align-items: center;
+    min-block-size: calc(100svh - var(--bar));
+    padding-block: 48px 64px;
+  }
+
+  .hero-grid {
+    display: grid;
+    grid-template-columns: minmax(0, 1fr) auto;
+    align-items: center;
+    gap: 48px;
+    inline-size: 100%;
+  }
+
+  .hero-copy {
+    display: grid;
+    justify-items: start;
+    gap: 24px;
+  }
+
+  .actions {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 12px;
+  }
+
+  .button {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    min-block-size: 56px;
+    padding: 8px 24px;
+    border-radius: 28px;
+    font: var(--title-medium);
+    text-align: center;
+    text-decoration: none;
+    transition:
+      transform var(--spring-standard-fast-spatial-duration) var(--spring-standard-fast-spatial),
+      background-color var(--spring-default-effects-duration) var(--spring-default-effects);
+  }
+
+  .primary {
+    background: var(--md-primary);
+    color: var(--md-on-primary);
+  }
+
+  .secondary {
+    background: var(--md-secondary-container);
+    color: var(--md-on-secondary-container);
+  }
+
+  .button:hover {
+    transform: translateY(-1px);
+  }
+
+  .button:active {
+    transform: translateY(1px) scale(0.985);
+  }
+
+  .hero-media,
+  .screen-frame {
+    inline-size: min(100%, 320px);
+    overflow: hidden;
+    border: 1px solid var(--md-outline-variant);
+    border-radius: 28px;
+    background: var(--md-surface-container-high);
+  }
+
+  .hero-media {
+    justify-self: end;
+  }
+
+  .hero-media :global(img),
+  .screen-frame :global(img) {
+    inline-size: 100%;
+    block-size: auto;
+  }
+
+  [data-enter] .hero-copy {
+    animation: hero-copy 700ms var(--spring-standard-default-spatial) both;
+  }
+
+  [data-enter] .hero-media {
+    animation: hero-media 900ms var(--spring-standard-default-spatial) both;
+  }
+
+  .features .wrap {
+    display: grid;
+    gap: 48px;
+  }
+
+  .feature-row {
+    display: grid;
+    grid-template-columns: minmax(0, 1fr) auto;
+    align-items: center;
+    gap: 48px;
+    min-block-size: 70svh;
+  }
+
+  .feature-row .screen-frame {
+    justify-self: end;
+  }
+
+  .privacy {
+    background: var(--md-surface-container-high);
+  }
+
+  .privacy .wrap {
+    display: grid;
+    gap: 48px;
+  }
+
+  .privacy-grid {
+    display: grid;
+    grid-template-columns: auto minmax(0, 1fr);
+    align-items: center;
+    gap: 48px;
+    min-block-size: 48svh;
+  }
+
+  .zero {
+    color: var(--md-primary);
+    font: var(--display-stat);
+    letter-spacing: -0.05em;
+  }
+
+  .privacy-label {
+    margin-block-end: 16px;
+    font: var(--headline-large);
+  }
+
+  .install .wrap {
+    display: grid;
+    gap: 48px;
+  }
+
+  .install-grid {
+    display: grid;
+    grid-template-columns: auto minmax(0, 1fr);
+    align-items: start;
+    gap: 32px;
+    min-block-size: 42svh;
+  }
+
+  .install-icon {
+    border-radius: 24px;
+  }
+
+  .install-copy {
+    display: grid;
+    justify-items: start;
+    gap: 24px;
+    max-inline-size: 46rem;
+  }
+
+  pre {
+    max-inline-size: 100%;
+    margin: 0;
+    padding: 16px 20px;
+    border-radius: 16px;
+    background: var(--md-surface-container-high);
+    color: var(--md-on-surface);
+    font: var(--body-code);
+    overflow: auto;
+  }
+
+  .gallery-head {
+    display: flex;
+    align-items: end;
+    justify-content: space-between;
+    gap: 32px;
+    margin-block-end: 32px;
+  }
+
+  .gallery-head > div {
+    display: grid;
+    gap: 16px;
+  }
+
+  .gallery-head .button {
+    flex: none;
+  }
+
+  .gallery-frame {
+    display: block;
+    overflow: hidden;
+    border-radius: 28px;
+    background: var(--md-surface-container-high);
+    transition: transform var(--spring-standard-fast-spatial-duration)
+      var(--spring-standard-fast-spatial);
+  }
+
+  .gallery-frame :global(img) {
+    inline-size: 100%;
+    block-size: auto;
+    transition: transform 600ms var(--spring-standard-default-spatial);
+  }
+
+  .gallery-frame:hover {
+    transform: translateY(-2px);
+  }
+
+  .gallery-frame:hover :global(img) {
+    transform: scale(1.02);
+  }
+
+  @keyframes hero-copy {
+    from {
+      opacity: 0;
+      transform: translateY(12px);
+    }
+  }
+
+  @keyframes hero-media {
+    from {
+      transform: scale(0.98);
+    }
+  }
+
+  @media (max-width: 799px) {
+    .hero-grid,
+    .feature-row {
+      grid-template-columns: minmax(0, 1fr);
+    }
+
+    .hero-media,
+    .feature-row .screen-frame {
+      justify-self: center;
+    }
+
+    .feature-row {
+      min-block-size: 0;
+    }
+
+    .gallery-head {
+      align-items: start;
+      flex-direction: column;
+    }
+  }
+
+  @media (max-width: 520px) {
+    section {
+      padding-block: 48px;
+    }
+
+    .hero {
+      padding-block: 32px 48px;
+    }
+
+    .hero-grid,
+    .features .wrap,
+    .privacy .wrap,
+    .install .wrap {
+      gap: 32px;
+    }
+
+    .actions,
+    .button {
+      inline-size: 100%;
+    }
+
+    .privacy-grid,
+    .install-grid {
+      grid-template-columns: minmax(0, 1fr);
+      gap: 24px;
+    }
+
+    .zero {
+      font: var(--display-stat-small);
+    }
+  }
+
+  @media (prefers-reduced-motion: reduce) {
+    [data-enter] .hero-copy,
+    [data-enter] .hero-media {
+      animation: none;
+    }
+
+    .button:hover,
+    .button:active,
+    .gallery-frame:hover,
+    .gallery-frame:hover :global(img) {
+      transform: none;
     }
   }
 </style>

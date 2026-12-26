@@ -1,65 +1,10 @@
 ---
-import Alternates from '../components/Alternates.astro';
-import Document from '../layouts/Document.astro';
-import { absoluteFile, file, pageLink } from '../lib/links';
-import { LOCALES } from '../lib/locales.mjs';
-import chooseLanguage from '../scripts/language.js?raw';
-
-const names = LOCALES.map((locale) => locale.name).join(', ');
-const paths = LOCALES.map((locale) => locale.path).join(' ');
+import LanguageIndex from '../components/LanguageIndex.astro';
 ---
 
-<Document
-  lang="en"
-  title="Language – DastLauncher Wallpapers"
-  description={`Official wallpapers for DastLauncher in ${LOCALES.length} languages: ${names}.`}
->
-  <Fragment slot="head">
-    <Alternates canonical={absoluteFile(import.meta.env.BASE_URL)} />
-    <script is:inline data-locales={paths} set:html={chooseLanguage}></script>
-  </Fragment>
-  <main>
-    <img src={file('icon.svg')} alt="" width="48" height="48" />
-    <h1>DastLauncher Wallpapers</h1>
-    <ul class="rows">
-      {
-        LOCALES.map(({ lang, name }, index) => (
-          <li>
-            <a href={pageLink(LOCALES[index]!)} lang={lang} hreflang={lang}>
-              <bdi>{name}</bdi>
-            </a>
-          </li>
-        ))
-      }
-    </ul>
-  </main>
-</Document>
-
-<style>
-  main {
-    display: grid;
-    gap: 16px;
-    max-inline-size: 440px;
-    margin-inline: auto;
-    padding: 32px 16px;
-  }
-
-  h1 {
-    font: var(--title-large);
-  }
-
-  li {
-    padding: 0;
-  }
-
-  a {
-    display: flex;
-    align-items: center;
-    flex: 1;
-    min-block-size: 56px;
-    padding-inline: 16px;
-    border-radius: inherit;
-    color: var(--md-on-surface);
-    text-decoration: none;
-  }
-</style>
+<LanguageIndex
+  section="launcher"
+  title="DastLauncher – Android launcher"
+  description="DastLauncher, a list-first Android launcher, in 15 languages:"
+  heading="DastLauncher"
+/>

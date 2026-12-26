@@ -4,6 +4,7 @@
   --font-text: 'Allo', system-ui, sans-serif;
   --font-display: 'Allo Display', 'Allo', system-ui, sans-serif;
   --font-clock: 'Allo Clock', system-ui, sans-serif;
+  --font-mono: ui-monospace, monospace;
 
   --headline-large: 600 2rem / 2.5rem var(--font-display);
   --title-large: 500 1.25rem / 1.625rem var(--font-text);
@@ -11,6 +12,12 @@
   --body-large: 400 0.9375rem / 1.375rem var(--font-text);
   --body-medium: 400 0.875rem / 1.25rem var(--font-text);
   --label-large: 500 0.875rem / 1.25rem var(--font-text);
+  --display-hero: 600 clamp(2.5rem, 6vw, 4.5rem) / 1.05 var(--font-display);
+  --display-section: 600 clamp(2rem, 4vw, 3rem) / 1.1 var(--font-display);
+  --display-stat: 600 clamp(6rem, 14vw, 12rem) / 0.85 var(--font-display);
+  --display-stat-small: 600 8rem / 0.85 var(--font-display);
+  --body-landing: 400 1rem / 1.6 var(--font-text);
+  --body-code: 400 1rem / 1.5 var(--font-mono);
 
   --target: 48px;
   --bar: 64px;

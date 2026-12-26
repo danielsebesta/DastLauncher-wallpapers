@@ -1,0 +1,72 @@
+---
+import Alternates from './Alternates.astro';
+import Document from '../layouts/Document.astro';
+import { absoluteFile, file, pageLink, type Section } from '../lib/links';
+import { LOCALES } from '../lib/locales.mjs';
+import chooseLanguage from '../scripts/language.js?raw';
+
+interface Props {
+  section: Section;
+  title: string;
+  description: string;
+  heading: string;
+}
+
+const { section, title, description, heading } = Astro.props;
+const names = LOCALES.map((locale) => locale.name).join(', ');
+const paths = LOCALES.map((locale) => locale.path).join(' ');
+const canonical = absoluteFile(
+  section === 'wallpapers' ? file('wallpapers/') : import.meta.env.BASE_URL,
+);
+---
+
+<Document lang="en" title={title} description={`${description} ${names}.`}>
+  <Fragment slot="head">
+    <Alternates canonical={canonical} section={section} />
+    <script is:inline data-locales={paths} set:html={chooseLanguage}></script>
+  </Fragment>
+  <main id="top">
+    <img src={file('icon.svg')} alt="" width="48" height="48" />
+    <h1>{heading}</h1>
+    <ul class="rows">
+      {
+        LOCALES.map((locale) => (
+          <li>
+            <a href={pageLink(locale, '', section)} lang={locale.lang} hreflang={locale.lang}>
+              <bdi>{locale.name}</bdi>
+            </a>
+          </li>
+        ))
+      }
+    </ul>
+  </main>
+</Document>
+
+<style>
+  main {
+    display: grid;
+    gap: 16px;
+    max-inline-size: 440px;
+    margin-inline: auto;
+    padding: 32px 16px;
+  }
+
+  h1 {
+    font: var(--title-large);
+  }
+
+  li {
+    padding: 0;
+  }
+
+  a {
+    display: flex;
+    align-items: center;
+    flex: 1;
+    min-block-size: 56px;
+    padding-inline: 16px;
+    border-radius: inherit;
+    color: var(--md-on-surface);
+    text-decoration: none;
+  }
+</style>

@@ -1,19 +1,21 @@
 ---
 import Document from '../layouts/Document.astro';
-import { file, pageLink } from '../lib/links';
-import { LOCALES } from '../lib/locales.mjs';
+import { file } from '../lib/links';
 ---
 
 <Document
   lang="en"
-  title="Page not found – DastLauncher Wallpapers"
-  description="This page does not exist. All wallpapers are on the home page."
+  title="Page not found – DastLauncher"
+  description="This page does not exist. Open DastLauncher or the wallpaper gallery."
 >
   <meta slot="head" name="robots" content="noindex" />
   <main>
     <img src={file('icon.svg')} alt="" width="48" height="48" />
     <h1>Page not found</h1>
-    <a class="state" href={pageLink(LOCALES[0]!)}>All wallpapers</a>
+    <div class="links">
+      <a class="state" href={file('')}>DastLauncher</a>
+      <a class="state" href={file('wallpapers/')}>All wallpapers</a>
+    </div>
   </main>
 </Document>
 
@@ -30,6 +32,13 @@ import { LOCALES } from '../lib/locales.mjs';
 
   h1 {
     font: var(--title-large);
+  }
+
+  .links {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 12px;
   }
 
   a {

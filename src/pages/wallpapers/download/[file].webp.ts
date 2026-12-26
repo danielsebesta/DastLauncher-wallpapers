@@ -1,6 +1,6 @@
 import { readFile } from 'node:fs/promises';
 import type { APIRoute, GetStaticPaths } from 'astro';
-import { variantsOf, wallpapers } from '../../lib/wallpapers';
+import { variantsOf, wallpapers } from '../../../lib/wallpapers';
 
 export const getStaticPaths = (() =>
   wallpapers.flatMap(variantsOf).map(({ download, original }) => ({

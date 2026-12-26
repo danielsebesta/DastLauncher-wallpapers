@@ -1,0 +1,90 @@
+---
+import CollectionLinks from '../../../components/CollectionLinks.astro';
+import ColorFilter from '../../../components/ColorFilter.astro';
+import WallpaperGrid from '../../../components/WallpaperGrid.astro';
+import Page from '../../../layouts/Page.astro';
+import { COLLECTIONS } from '../../../lib/collections';
+import { COLORS } from '../../../lib/colors';
+import { file } from '../../../lib/links';
+import { localePaths, type Locale } from '../../../lib/locale';
+import { stringsFor } from '../../../lib/strings';
+import { wallpapers } from '../../../lib/wallpapers';
+
+export const getStaticPaths = localePaths;
+
+interface Props {
+  locale: Locale;
+}
+
+const { locale } = Astro.props;
+const strings = stringsFor(locale);
+const title = strings.text('site.title');
+const collections = COLLECTIONS.map((id) => ({
+  id,
+  members: wallpapers.filter((wallpaper) => wallpaper.collection === id),
+})).filter(({ members }) => members.length > 0);
+const hidden = COLORS.flatMap((color) => {
+  const filtered = `main:has(#color-${color}:checked)`;
+  const empty = collections.filter(({ members }) => members.every((wallpaper) => wallpaper.color !== color));
+  return [
+    `${filtered} .grid li:not([data-color=${color}])`,
+    ...empty.map(({ id }) => `${filtered} [data-collection=${id}]`),
+  ];
+});
+---
+
+<Page
+  locale={locale}
+  strings={strings}
+  title={title}
+  description={strings.text('site.description')}
+  image={{ src: file('wallpapers/og/gallery.jpg'), alt: title }}
+>
+  <style is:inline slot="head" set:html={`${hidden}{display:none}`}></style>
+  <Fragment slot="bar">
+    <img src={file('icon.svg')} alt="DastLauncher" width="32" height="32" />
+    <h1>{strings.text('gallery.heading')}</h1>
+  </Fragment>
+  <main id="top">
+    {
+      wallpapers.length > 0 ? (
+        <>
+          <ColorFilter strings={strings} wallpapers={wallpapers} />
+          <CollectionLinks strings={strings} collections={collections.map(({ id }) => id)} />
+          {collections.map(({ id, members }, index) => (
+            <section aria-labelledby={id} data-collection={id}>
+              <h2 id={id}>{strings.text(`collection.${id}`)}</h2>
+              <WallpaperGrid locale={locale} wallpapers={members} isFirst={index === 0} />
+            </section>
+          ))}
+        </>
+      ) : (
+        <p>{strings.count(0)}</p>
+      )
+    }
+  </main>
+</Page>
+
+<style>
+  h1 {
+    font: var(--title-large);
+  }
+
+  main {
+    max-inline-size: calc(var(--page, 1200px) + 2 * var(--margin));
+    margin-inline: auto;
+    padding-inline: var(--margin);
+  }
+
+  h2 {
+    margin-block: 20px 12px;
+    scroll-margin-block-start: 68px;
+    font: var(--title-medium);
+  }
+
+  @media (min-width: 600px) {
+    h2 {
+      scroll-margin-block-start: 16px;
+    }
+  }
+</style>

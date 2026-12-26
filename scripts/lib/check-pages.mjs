@@ -7,10 +7,24 @@ const NOT_FOUND = '404.html';
 const HOME = 'index.html';
 
 export function expectedPages(slugs) {
-  const localized = LOCALES.flatMap(({ path, lang, dir }) =>
-    ['', ...slugs.map((slug) => `${slug}/`)].map((rest) => ({ file: `${path}/${rest}index.html`, rest, lang, dir })),
-  );
-  return [{ file: HOME, rest: '', lang: 'en', dir: 'ltr' }, { file: NOT_FOUND, lang: 'en', dir: 'ltr' }, ...localized];
+  const localized = LOCALES.flatMap(({ path, lang, dir }) => [
+    { file: `${path}/index.html`, section: 'launcher', slug: '', lang, dir, social: true },
+    { file: `wallpapers/${path}/index.html`, section: 'wallpapers', slug: '', lang, dir, social: true },
+    ...slugs.map((slug) => ({
+      file: `wallpapers/${path}/${slug}/index.html`,
+      section: 'wallpapers',
+      slug,
+      lang,
+      dir,
+      social: true,
+    })),
+  ]);
+  return [
+    { file: HOME, section: 'launcher', slug: '', lang: 'en', dir: 'ltr', social: false },
+    { file: 'wallpapers/index.html', section: 'wallpapers', slug: '', lang: 'en', dir: 'ltr', social: false },
+    { file: NOT_FOUND, section: 'launcher', slug: '', lang: 'en', dir: 'ltr', social: false },
+    ...localized,
+  ];
 }
 
 export function readPage(expected, html) {
@@ -37,7 +51,7 @@ export function checkPages(pages, report) {
     const add = (sentence) => report.add(page.file, sentence);
     checkLanguage(page, add);
     checkImages(page, add);
-    if (page.file.includes('/') && page.shared !== 1) add(`The page has ${page.shared} og:image tags instead of one.`);
+    if (page.social && page.shared !== 1) add(`The page has ${page.shared} og:image tags instead of one.`);
     if (page.file !== NOT_FOUND) checkAddresses(page, pages, add);
   }
   checkUnique(pages, 'title', report);
@@ -64,7 +78,7 @@ function checkImages({ images }, add) {
   }
 }
 
-function checkAddresses({ file, rest, canonicals, alternates }, pages, add) {
+function checkAddresses({ file, section, slug, canonicals, alternates }, pages, add) {
   const own = addressOf(file);
   if (canonicals.length !== 1 || canonicals[0] !== own) {
     add(`The canonical address is "${canonicals.join('", "')}" instead of "${own}".`);
@@ -72,7 +86,7 @@ function checkAddresses({ file, rest, canonicals, alternates }, pages, add) {
   const listed = Object.fromEntries(alternates);
   if (alternates.length !== Object.keys(listed).length) add('A language is listed twice in the hreflang links.');
   for (const { path, lang } of LOCALES) {
-    const expected = addressOf(`${path}/${rest}index.html`);
+    const expected = addressOf(alternateFile(path, section, slug));
     if (listed[lang] === undefined) add(`The hreflang link for "${lang}" is missing.`);
     else if (listed[lang] !== expected) {
       add(`The hreflang link for "${lang}" is "${listed[lang]}" instead of "${expected}".`);
@@ -86,6 +100,12 @@ function checkAddresses({ file, rest, canonicals, alternates }, pages, add) {
   else if (describe(fallback.alternates) !== describe(alternates)) {
     add(`The hreflang link for "${DEFAULT_LANGUAGE}" leads to ${fallback.file}, which lists other versions.`);
   }
+}
+
+function alternateFile(path, section, slug) {
+  const prefix = section === 'wallpapers' ? 'wallpapers/' : '';
+  const detail = slug ? `${slug}/` : '';
+  return `${prefix}${path}/${detail}index.html`;
 }
 
 function checkUnique(pages, field, report) {

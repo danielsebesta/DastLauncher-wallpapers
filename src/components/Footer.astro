@@ -1,26 +1,43 @@
 ---
 import Origin from './Origin.astro';
-import { LAUNCHER, REPOSITORY, file } from '../lib/links';
+import { LAUNCHER, REPOSITORY, file, pageLink, type Section } from '../lib/links';
+import type { Locale } from '../lib/locale';
 import type { Source } from '../lib/sources';
 import type { Translator } from '../lib/strings';
 
 interface Props {
+  locale: Locale;
   strings: Translator;
   source?: Source;
+  section?: Section;
 }
 
-const { strings, source } = Astro.props;
-const links = [
-  { href: LAUNCHER, text: strings.text('footer.launcher') },
-  { href: REPOSITORY, text: strings.text('footer.source') },
-  { href: file('fonts/allo-OFL.txt'), text: strings.text('footer.font') },
-];
+const { locale, strings, source, section = 'wallpapers' } = Astro.props;
+const links =
+  section === 'launcher'
+    ? [
+        { href: LAUNCHER, text: strings.text('footer.source') },
+        { href: pageLink(locale), text: strings.text('gallery.heading') },
+        { href: REPOSITORY, text: strings.text('footer.website') },
+        { href: file('fonts/allo-OFL.txt'), text: strings.text('footer.font') },
+      ]
+    : [
+        { href: pageLink(locale, '', 'launcher'), text: strings.text('footer.launcher') },
+        { href: REPOSITORY, text: strings.text('footer.source') },
+        { href: file('fonts/allo-OFL.txt'), text: strings.text('footer.font') },
+      ];
 ---
 
 <footer>
   <p>
-    {source ? <Origin strings={strings} source={source} /> : strings.text('footer.origin')}
-    {strings.text('footer.licence')}
+    {
+      section === 'launcher'
+        ? strings.text('launcher.footer')
+        : source
+          ? <Origin strings={strings} source={source} />
+          : strings.text('footer.origin')
+    }
+    {section === 'wallpapers' && strings.text('footer.licence')}
   </p>
   <ul>
     {links.map(({ href, text }) => <li><a href={href}>{text}</a></li>)}
@@ -46,7 +63,9 @@ const links = [
   li a {
     display: flex;
     align-items: center;
+    justify-content: center;
     min-block-size: var(--target);
+    min-inline-size: var(--target);
     font: var(--label-large);
     text-decoration: none;
   }

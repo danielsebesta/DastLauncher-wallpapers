@@ -49,7 +49,7 @@ async function readExpectedPages() {
   const published = await readAll('.html');
   const expected = expectedPages(slugs);
   for (const { file } of published.filter((page) => !expected.some(({ file }) => file === page.file))) {
-    report.add(file, 'The page belongs to no language and no wallpaper.');
+    report.add(file, 'The page belongs to no expected page.');
   }
   return expected.flatMap((page) => {
     const text = published.find(({ file }) => file === page.file)?.text;
@@ -63,9 +63,10 @@ async function sourceOf(slug) {
 }
 
 function checkSources(pages) {
-  for (const { file, elements } of pages) {
+  for (const { file, elements, section, slug } of pages) {
+    if (section !== 'wallpapers' || !slug) continue;
     const linked = elements.flatMap(referencesOf).map(({ address }) => address).filter((address) => sourceAddresses.has(address));
-    const expected = [sources.get(file.split('/')[1])?.url].filter(Boolean);
+    const expected = [sources.get(slug)?.url].filter(Boolean);
     if (linked.join() !== expected.join()) {
       report.add(file, `The page links to the sources [${linked.join(', ')}] instead of [${expected.join(', ')}].`);
     }

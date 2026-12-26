@@ -1,13 +1,14 @@
 ---
-import { alternates } from '../lib/links';
+import { alternates, type Section } from '../lib/links';
 
 interface Props {
   canonical: string;
   slug?: string;
+  section?: Section;
 }
 
-const { canonical, slug = '' } = Astro.props;
+const { canonical, slug = '', section = 'wallpapers' } = Astro.props;
 ---
 
 <link rel="canonical" href={canonical} />
-{alternates(slug).map(({ lang, href }) => <link rel="alternate" hreflang={lang} href={href} />)}
+{alternates(slug, section).map(({ lang, href }) => <link rel="alternate" hreflang={lang} href={href} />)}

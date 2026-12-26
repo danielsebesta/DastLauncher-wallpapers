@@ -1,6 +1,6 @@
 ---
 import Icon from './Icon.astro';
-import { pageLink } from '../lib/links';
+import { pageLink, type Section } from '../lib/links';
 import type { Locale } from '../lib/locale';
 import { LOCALES } from '../lib/locales.mjs';
 
@@ -8,9 +8,10 @@ interface Props {
   current: Locale;
   slug: string;
   label: string;
+  section?: Section;
 }
 
-const { current, slug, label } = Astro.props;
+const { current, slug, label, section = 'wallpapers' } = Astro.props;
 ---
 
 <button class="icon-button state" type="button" popovertarget="languages" aria-label={label}>
@@ -23,7 +24,7 @@ const { current, slug, label } = Astro.props;
         <li>
           <a
             class="state"
-            href={pageLink(locale, slug)}
+            href={pageLink(locale, slug, section)}
             lang={locale.lang}
             hreflang={locale.lang}
             aria-current={locale.path === current.path ? 'page' : undefined}

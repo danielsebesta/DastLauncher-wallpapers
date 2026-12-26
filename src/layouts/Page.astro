@@ -4,7 +4,7 @@ import Alternates from '../components/Alternates.astro';
 import Footer from '../components/Footer.astro';
 import LanguageMenu from '../components/LanguageMenu.astro';
 import OpenGraph from '../components/OpenGraph.astro';
-import { absolutePage } from '../lib/links';
+import { absolutePage, type Section } from '../lib/links';
 import type { Locale } from '../lib/locale';
 import type { Source } from '../lib/sources';
 import type { Translator } from '../lib/strings';
@@ -20,18 +20,29 @@ interface Props {
   slug?: string;
   seed?: string;
   source?: Source;
+  section?: Section;
 }
 
-const { locale, strings, title, description, image, slug = '', seed, source } = Astro.props;
-const url = absolutePage(locale, slug);
+const {
+  locale,
+  strings,
+  title,
+  description,
+  image,
+  slug = '',
+  seed,
+  source,
+  section = 'wallpapers',
+} = Astro.props;
+const url = absolutePage(locale, slug, section);
 ---
 
 <Document lang={locale.lang} dir={locale.dir} title={title} description={description} {...seed && { seed }}>
   <Fragment slot="head">
-    <Alternates canonical={url} slug={slug} />
+    <Alternates canonical={url} slug={slug} section={section} />
     <OpenGraph
       locale={locale}
-      siteName={strings.text('site.title')}
+      siteName={section === 'launcher' ? 'DastLauncher' : strings.text('site.title')}
       title={title}
       description={description}
       url={url}
@@ -42,11 +53,12 @@ const url = absolutePage(locale, slug);
     <slot name="head" />
   </Fragment>
   <header class="bar">
+    <a class="skip-link" href="#top">{strings.text('skip.link')}</a>
     <slot name="bar" />
-    <LanguageMenu current={locale} slug={slug} label={strings.text('language.label')} />
+    <LanguageMenu current={locale} slug={slug} section={section} label={strings.text('language.label')} />
   </header>
   <slot />
-  <Footer strings={strings} {...source && { source }} />
+  <Footer locale={locale} strings={strings} section={section} {...source && { source }} />
 </Document>
 
 <style>

@@ -19,10 +19,19 @@ const textFont = textFontUrl(lang);
 ---
 
 <!doctype html>
-<html lang={lang} dir={dir}>
+<html
+  lang={lang}
+  dir={dir}
+  data-type="software"
+  data-radius="round"
+  data-buttons="pill"
+  data-motion="expressive"
+>
   <head>
     <meta charset="utf-8" />
-    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+    <meta name="page-type" content="software" />
+    <meta name="site-kind" content="software" />
     <style is:inline set:html={schemeCss(seed) + fontCss}></style>
     <title>{title}</title>
     <meta name="description" content={description} />

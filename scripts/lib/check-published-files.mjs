@@ -7,7 +7,7 @@ const FONT_LICENCE_TITLE = 'SIL OPEN FONT LICENSE';
 
 export async function checkDownloads({ dist, files, originals, pictures }, report) {
   for (const picture of pictures) {
-    const file = `download/dastlauncher-${picture.replace(DARK, '-dark')}.webp`;
+    const file = `wallpapers/download/dastlauncher-${picture.replace(DARK, '-dark')}.webp`;
     if (!files.has(file)) {
       report.add(file, 'The download is missing.');
       continue;

@@ -124,3 +124,24 @@ img {
   border-end-start-radius: 20px;
   border-end-end-radius: 20px;
 }
+
+.skip-link {
+  position: fixed;
+  inset-block-start: 8px;
+  inset-inline-start: var(--margin);
+  z-index: 100;
+  display: flex;
+  align-items: center;
+  min-block-size: var(--target);
+  padding: 8px 16px;
+  border-radius: 24px;
+  background: var(--md-primary);
+  color: var(--md-on-primary);
+  font: var(--label-large);
+  text-decoration: none;
+  transform: translateY(-200%);
+}
+
+.skip-link:focus-visible {
+  transform: translateY(0);
+}
