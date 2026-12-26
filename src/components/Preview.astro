@@ -1,5 +1,5 @@
 ---
-import { Picture } from 'astro:assets';
+import { Image } from 'astro:assets';
 import HomeScreen from './HomeScreen.astro';
 import type { Locale } from '../lib/locale';
 import type { Translator } from '../lib/strings';
@@ -22,14 +22,13 @@ const sizes = `(min-width: 720px) min(342px, 40vw, 45vh - 50px), min(306px, 100v
   {
     variants.map(({ tone, image }) => (
       <div class="variant" data-variant={tone}>
-        <Picture
+        <Image
           src={image}
           alt={alt}
           width={720}
-          widths={[320, 480, 640, 720, 960]}
+          widths={[480, 720]}
           sizes={sizes}
-          formats={['avif']}
-          fallbackFormat="webp"
+          format="webp"
           quality={65}
           loading="eager"
           fetchpriority="high"
