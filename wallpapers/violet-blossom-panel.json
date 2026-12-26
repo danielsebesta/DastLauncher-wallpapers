@@ -1,0 +1,28 @@
+{
+  "name": {
+    "en": "Violet Blossom Panel",
+    "ar": "لوحة بأزهار بنفسجية",
+    "cs": "Panel s fialovými květy",
+    "de": "Paneel mit violetten Blüten",
+    "es": "Panel con flores violetas",
+    "fr": "Panneau aux fleurs violettes",
+    "he": "פאנל עם פרחים סגולים",
+    "hu": "Panel lila virágokkal",
+    "it": "Pannello con fiori viola",
+    "nl": "Paneel met violette bloemen",
+    "pl": "Panel z fioletowymi kwiatami",
+    "pt-BR": "Painel com flores violetas",
+    "sk": "Panel s fialovými kvetmi",
+    "tr": "Menekşe çiçekli panel",
+    "uk": "Панно з фіалковими квітами"
+  },
+  "collection": "art-nouveau",
+  "color": "violet",
+  "seed": "#4c3f53",
+  "tone": "dark",
+  "source": {
+    "text": "Alphonse Mucha, Documents Decoratifs: Plate 41, 1901–1902; digitally cropped and recoloured. CC0, Cleveland Museum of Art",
+    "url": "https://clevelandart.org/art/1969.239",
+    "rights": "https://www.clevelandart.org/open-access"
+  }
+}

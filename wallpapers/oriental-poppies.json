@@ -1,0 +1,28 @@
+{
+  "name": {
+    "en": "Oriental Poppies",
+    "ar": "الخشخاش الشرقي",
+    "cs": "Orientální máky",
+    "de": "Orient-Mohn",
+    "es": "Amapolas orientales",
+    "fr": "Pavots orientaux",
+    "he": "פרג מזרחי",
+    "hu": "Keleti pipacsok",
+    "it": "Papaveri orientali",
+    "nl": "Oosterse klaprozen",
+    "pl": "Maki orientalne",
+    "pt-BR": "Papoulas orientais",
+    "sk": "Orientálne maky",
+    "tr": "Oryantal gelincikler",
+    "uk": "Східні маки"
+  },
+  "collection": "art-nouveau",
+  "color": "orange",
+  "seed": "#b06a0d",
+  "tone": "dark",
+  "source": {
+    "text": "Alphonse Mucha, Documents Decoratifs: Oriental Poppies, 1901–1902; digitally cropped and recoloured. CC0, Cleveland Museum of Art",
+    "url": "https://clevelandart.org/art/1969.236",
+    "rights": "https://www.clevelandart.org/open-access"
+  }
+}

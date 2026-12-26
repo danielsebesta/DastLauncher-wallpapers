@@ -1,0 +1,28 @@
+{
+  "name": {
+    "en": "Starry Night Swirls",
+    "ar": "دوامات الليلة المرصعة بالنجوم",
+    "cs": "Víry hvězdné noci",
+    "de": "Wirbel der Sternennacht",
+    "es": "Remolinos de la noche estrellada",
+    "fr": "Tourbillons de la Nuit étoilée",
+    "he": "מערבולות לילה זרוע כוכבים",
+    "hu": "A Csillagos éj örvényei",
+    "it": "Vortici della notte stellata",
+    "nl": "Wervelingen van de sterrennacht",
+    "pl": "Wiry gwiaździstej nocy",
+    "pt-BR": "Redemoinhos da noite estrelada",
+    "sk": "Víry hviezdnej noci",
+    "tr": "Yıldızlı Gece girdapları",
+    "uk": "Вири зоряної ночі"
+  },
+  "collection": "skies",
+  "color": "blue",
+  "seed": "#335da0",
+  "tone": "dark",
+  "source": {
+    "text": "Vincent van Gogh, The Starry Night, 1889; digitally cropped, recoloured and depth/relief styled. Public domain, Google Art Project / Wikimedia Commons",
+    "url": "https://commons.wikimedia.org/wiki/File:Van_Gogh_-_Starry_Night_-_Google_Art_Project.jpg",
+    "rights": "https://creativecommons.org/publicdomain/mark/1.0/"
+  }
+}

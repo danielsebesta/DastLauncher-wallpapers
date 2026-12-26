@@ -1,0 +1,28 @@
+{
+  "name": {
+    "en": "Pink Ornament",
+    "ar": "زخرفة وردية",
+    "cs": "Růžový ornament",
+    "de": "Rosa Ornament",
+    "es": "Ornamento rosa",
+    "fr": "Ornement rose",
+    "he": "עיטור ורוד",
+    "hu": "Rózsaszín ornamentika",
+    "it": "Ornamento rosa",
+    "nl": "Roos ornament",
+    "pl": "Różowy ornament",
+    "pt-BR": "Ornamento rosa",
+    "sk": "Ružový ornament",
+    "tr": "Pembe ornament",
+    "uk": "Рожевий орнамент"
+  },
+  "collection": "art-nouveau",
+  "color": "pink",
+  "seed": "#6d6144",
+  "tone": "dark",
+  "source": {
+    "text": "Alphonse Mucha, Ornament, 1901–1902; digitally cropped and recoloured. CC0, Cleveland Museum of Art",
+    "url": "https://clevelandart.org/art/1992.35",
+    "rights": "https://www.clevelandart.org/open-access"
+  }
+}

@@ -1,0 +1,28 @@
+{
+  "name": {
+    "en": "Starry Night Moon",
+    "ar": "قمر الليلة المرصعة بالنجوم",
+    "cs": "Měsíc hvězdné noci",
+    "de": "Mond der Sternennacht",
+    "es": "Luna de la noche estrellada",
+    "fr": "Lune de la Nuit étoilée",
+    "he": "ירח לילה זרוע כוכבים",
+    "hu": "A Csillagos éj holdja",
+    "it": "Luna della notte stellata",
+    "nl": "Maan van de sterrennacht",
+    "pl": "Księżyc gwiaździstej nocy",
+    "pt-BR": "Lua da noite estrelada",
+    "sk": "Mesiac hviezdnej noci",
+    "tr": "Yıldızlı Gece ayı",
+    "uk": "Місяць зоряної ночі"
+  },
+  "collection": "skies",
+  "color": "blue",
+  "seed": "#315fa3",
+  "tone": "dark",
+  "source": {
+    "text": "Vincent van Gogh, The Starry Night, 1889; digitally cropped, recoloured and depth/relief styled. Public domain, Google Art Project / Wikimedia Commons",
+    "url": "https://commons.wikimedia.org/wiki/File:Van_Gogh_-_Starry_Night_-_Google_Art_Project.jpg",
+    "rights": "https://creativecommons.org/publicdomain/mark/1.0/"
+  }
+}

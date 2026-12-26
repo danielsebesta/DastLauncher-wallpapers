@@ -1,0 +1,28 @@
+{
+  "name": {
+    "en": "Sweet Peas",
+    "ar": "بازلاء عطرية",
+    "cs": "Hrách vonný",
+    "de": "Duftwicken",
+    "es": "Guisantes de olor",
+    "fr": "Pois de senteur",
+    "he": "אפונת ריח",
+    "hu": "Illatos lednek",
+    "it": "Piselli odorosi",
+    "nl": "Pronkerwten",
+    "pl": "Groszek pachnący",
+    "pt-BR": "Ervilhas-de-cheiro",
+    "sk": "Hrach voňavý",
+    "tr": "Kokulu bezelye",
+    "uk": "Запашний горошок"
+  },
+  "collection": "art-nouveau",
+  "color": "pink",
+  "seed": "#50725a",
+  "tone": "dark",
+  "source": {
+    "text": "Alphonse Mucha, Documents Decoratifs: Sweet Peas, 1901–1902; digitally cropped and recoloured. CC0, Cleveland Museum of Art",
+    "url": "https://clevelandart.org/art/1969.238",
+    "rights": "https://www.clevelandart.org/open-access"
+  }
+}

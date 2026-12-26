@@ -1,0 +1,28 @@
+{
+  "name": {
+    "en": "Red Poppies on Black",
+    "ar": "خشخاش أحمر على خلفية سوداء",
+    "cs": "Červené máky na černé",
+    "de": "Rote Mohnblumen auf Schwarz",
+    "es": "Amapolas rojas sobre negro",
+    "fr": "Pavots rouges sur fond noir",
+    "he": "פרגים אדומים על רקע שחור",
+    "hu": "Vörös pipacsok fekete alapon",
+    "it": "Papaveri rossi su nero",
+    "nl": "Rode klaprozen op zwart",
+    "pl": "Czerwone maki na czarnym tle",
+    "pt-BR": "Papoulas vermelhas sobre fundo preto",
+    "sk": "Červené maky na čiernom pozadí",
+    "tr": "Siyah üzerinde kırmızı gelincikler",
+    "uk": "Червоні маки на чорному тлі"
+  },
+  "collection": "art-nouveau",
+  "color": "red",
+  "seed": "#c56b4b",
+  "tone": "dark",
+  "source": {
+    "text": "Alphonse Mucha, Documents Decoratifs: Plate 38, 1901–1902; digitally cropped and recoloured. CC0, Cleveland Museum of Art",
+    "url": "https://clevelandart.org/art/1969.237",
+    "rights": "https://www.clevelandart.org/open-access"
+  }
+}

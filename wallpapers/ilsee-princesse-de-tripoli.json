@@ -1,0 +1,28 @@
+{
+  "name": {
+    "en": "Ilsee, Princess of Tripoli",
+    "ar": "إلسي، أميرة طرابلس",
+    "cs": "Ilsee, princezna z Tripolisu",
+    "de": "Ilsee, Prinzessin von Tripolis",
+    "es": "Ilsee, princesa de Trípoli",
+    "fr": "Ilsee, princesse de Tripoli",
+    "he": "אילסי, נסיכת טריפולי",
+    "hu": "Ilsee, Tripoli hercegnője",
+    "it": "Ilsee, principessa di Tripoli",
+    "nl": "Ilsee, prinses van Tripoli",
+    "pl": "Ilsee, księżniczka Trypolisu",
+    "pt-BR": "Ilsee, princesa de Trípoli",
+    "sk": "Ilsee, princezná z Tripolisu",
+    "tr": "Ilsee, Trablus Prensesi",
+    "uk": "Ілзе, принцеса Триполі"
+  },
+  "collection": "art-nouveau",
+  "color": "blue",
+  "seed": "#9c9584",
+  "tone": "dark",
+  "source": {
+    "text": "Alphonse Mucha, Ilsee, Princesse de Tripoli, 1897; digitally cropped and recoloured. CC0, Cleveland Museum of Art",
+    "url": "https://clevelandart.org/art/1977.1018",
+    "rights": "https://www.clevelandart.org/open-access"
+  }
+}
